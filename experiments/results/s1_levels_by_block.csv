@@ -1,0 +1,9 @@
+,experiments,experiments,experiments,experiments,default_filter,default_filter,default_filter,default_filter,value_ok,value_ok,value_ok,value_ok
+,rows,papers,compounds,ie_median,rows,papers,compounds,ie_median,rows,papers,compounds,ie_median
+block,,,,,,,,,,,,
+cordata,2640.0,100.0,168.0,69.07,2651.0,100.0,168.0,69.01,2906.0,103.0,169.0,71.0
+excorr_added,981.0,149.0,277.0,84.66,982.0,150.0,278.0,84.675,982.0,150.0,278.0,84.675
+excorr_v1,4193.0,268.0,1015.0,57.2,4203.0,268.0,1015.0,57.4,4222.0,275.0,1018.0,57.7
+mined,48068.0,2211.0,3217.0,79.0,48319.0,2216.0,3217.0,79.0,49723.0,2353.0,3319.0,79.0
+mined_search,885.0,26.0,370.0,40.0,885.0,26.0,370.0,40.0,890.0,26.0,370.0,40.0
+all,56767.0,2597.0,4221.0,77.6,57040.0,2602.0,4221.0,77.54,58723.0,2748.0,4316.0,77.7

@@ -1,0 +1,5 @@
+scope,kind,concordance_pooled,concordance_per_compound_pair,compound_pairs,cell_pairs
+steel,two cells of the same paper,0.8931,0.8559,2652,162383
+steel,"two cells of different papers, same family",0.6794,0.6471,149,3278
+all,two cells of the same paper,0.8791,0.844,3920,222695
+all,"two cells of different papers, same family",0.6692,0.6763,182,5732

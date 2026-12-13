@@ -1,0 +1,8 @@
+share,arm,ref,draws,d_r2c_all,d_r2c_all_lo,d_r2c_all_hi,d_pairs_all,d_pairs_all_lo,d_pairs_all_hi
+0.05,share 0.05 headline,share 0.05 new paper,20,0.0085551,-0.018619,0.033593,0.0085449,-0.012591,0.030253
+0.1,share 0.1 headline,share 0.1 new paper,20,-0.0097827,-0.040283,0.021809,-0.0026611,-0.025117,0.023197
+0.2,share 0.2 headline,share 0.2 new paper,20,-0.0065336,-0.037828,0.024845,0.0037354,-0.016838,0.024042
+0.3,share 0.3 headline,share 0.3 new paper,20,-0.014524,-0.046585,0.012934,-0.0051514,-0.024744,0.012587
+0.5,share 0.5 headline,share 0.5 new paper,20,-0.01332,-0.034435,0.010489,-0.00024414,-0.017129,0.014216
+0.7,share 0.7 headline,share 0.7 new paper,20,-0.0032933,-0.028463,0.019851,-0.0029907,-0.021236,0.015206
+1,share 1 headline,share 1 new paper,20,-0.020496,-0.044342,0.0015632,-0.011462,-0.032318,0.0051099

@@ -1,0 +1,96 @@
+CELL-RULE CHECK (n_cellrule.py; build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp; run 2026-12-12 19:53; final run: hold-outs 20 repetitions where the folds vary, 20 model seeds on fixed folds; test set 20 seeds). Cached predictions rescored, no fit. Rules: a = as is (>= 2 compounds), b = only cells whose label SD exceeds 0.08 IP, c = only cells with >= 3 compounds; failing cells are set to 'no cell' for every arm alike (score.CellScorer, unchanged). Hold-outs: development rows, steel, cell x held-out fold as n_holdouts.py, intervals only where the folds vary; test set: the 10 steel test papers, whole cells. Kept = share of rows in cells / of within-cell SST against rule a (mean over repetitions). A sensitivity: the rule selects on the measured labels.
+
+scope | arm | rule: R2 inside cells [95 %], pairs right [95 %]; cells, rows in cells, pairs; kept rows, kept SST
+rows at random (20 reps)
+  compact model    a: R2c 0.444 [0.401, 0.485], pairs 0.769 [0.745, 0.793]; 3,989 cells, 8,993 rows, 6,282 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.463 [0.420, 0.505], pairs 0.810 [0.787, 0.834]; 2,022 cells, 4,774 rows, 3,753 pairs; kept rows 53.1%, SST 97.7%
+  compact model    c: R2c 0.404 [0.333, 0.474], pairs 0.739 [0.692, 0.782]; 524 cells, 1,904 rows, 2,661 pairs; kept rows 21.2%, SST 34.2%
+  conditions only  a: R2c 0.008 [-0.008, 0.028], pairs 0.512 [0.495, 0.529]; 3,989 cells, 8,993 rows, 6,282 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c 0.011 [-0.005, 0.032], pairs 0.517 [0.495, 0.541]; 2,022 cells, 4,774 rows, 3,753 pairs; kept rows 53.1%, SST 97.7%
+  conditions only  c: R2c 0.001 [-0.026, 0.028], pairs 0.520 [0.485, 0.552]; 524 cells, 1,904 rows, 2,661 pairs; kept rows 21.2%, SST 34.2%
+compound (20 reps)
+  compact model    a: R2c 0.136 [0.083, 0.186], pairs 0.617 [0.589, 0.643]; 3,732 cells, 8,475 rows, 6,277 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.163 [0.110, 0.214], pairs 0.634 [0.597, 0.671]; 1,871 cells, 4,488 rows, 3,841 pairs; kept rows 53.0%, SST 97.6%
+  compact model    c: R2c 0.110 [0.017, 0.197], pairs 0.598 [0.565, 0.635]; 433 cells, 1,479 rows, 2,050 pairs; kept rows 17.5%, SST 26.0%
+  conditions only  a: R2c -0.015 [-0.024, -0.006], pairs 0.495 [0.481, 0.508]; 3,732 cells, 8,475 rows, 6,277 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.012 [-0.021, -0.003], pairs 0.493 [0.477, 0.509]; 1,871 cells, 4,488 rows, 3,841 pairs; kept rows 53.0%, SST 97.6%
+  conditions only  c: R2c -0.017 [-0.037, -0.003], pairs 0.497 [0.474, 0.516]; 433 cells, 1,479 rows, 2,050 pairs; kept rows 17.5%, SST 26.0%
+compound with its parent (20 reps)
+  compact model    a: R2c 0.107 [0.064, 0.152], pairs 0.598 [0.573, 0.623]; 3,798 cells, 8,844 rows, 7,185 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.132 [0.089, 0.178], pairs 0.614 [0.583, 0.646]; 1,941 cells, 4,789 rows, 4,529 pairs; kept rows 54.1%, SST 97.6%
+  compact model    c: R2c 0.087 [0.015, 0.165], pairs 0.579 [0.546, 0.613]; 525 cells, 1,927 rows, 3,071 pairs; kept rows 21.8%, SST 30.3%
+  conditions only  a: R2c -0.020 [-0.032, -0.009], pairs 0.487 [0.472, 0.503]; 3,798 cells, 8,844 rows, 7,185 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.016 [-0.027, -0.006], pairs 0.481 [0.463, 0.499]; 1,941 cells, 4,789 rows, 4,529 pairs; kept rows 54.1%, SST 97.6%
+  conditions only  c: R2c -0.021 [-0.041, -0.007], pairs 0.482 [0.457, 0.504]; 525 cells, 1,927 rows, 3,071 pairs; kept rows 21.8%, SST 30.3%
+scaffold (20 reps)
+  compact model    a: R2c 0.094 [0.055, 0.134], pairs 0.593 [0.575, 0.614]; 6,161 cells, 16,550 rows, 19,584 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.114 [0.075, 0.155], pairs 0.600 [0.577, 0.628]; 3,286 cells, 9,498 rows, 13,476 pairs; kept rows 57.4%, SST 97.4%
+  compact model    c: R2c 0.100 [0.043, 0.155], pairs 0.591 [0.569, 0.617]; 2,337 cells, 8,524 rows, 14,910 pairs; kept rows 51.5%, SST 55.5%
+  conditions only  a: R2c -0.016 [-0.025, -0.009], pairs 0.489 [0.477, 0.502]; 6,161 cells, 16,550 rows, 19,584 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.013 [-0.021, -0.007], pairs 0.484 [0.473, 0.495]; 3,286 cells, 9,498 rows, 13,476 pairs; kept rows 57.4%, SST 97.4%
+  conditions only  c: R2c -0.018 [-0.028, -0.009], pairs 0.488 [0.473, 0.504]; 2,337 cells, 8,524 rows, 14,910 pairs; kept rows 51.5%, SST 55.5%
+Butina cluster (20 reps)
+  compact model    a: R2c 0.097 [0.060, 0.135], pairs 0.600 [0.581, 0.621]; 6,761 cells, 18,319 rows, 22,026 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.120 [0.082, 0.159], pairs 0.610 [0.589, 0.638]; 3,562 cells, 10,495 rows, 15,401 pairs; kept rows 57.3%, SST 97.4%
+  compact model    c: R2c 0.097 [0.050, 0.144], pairs 0.599 [0.578, 0.626]; 2,665 cells, 9,639 rows, 16,758 pairs; kept rows 52.6%, SST 59.3%
+  conditions only  a: R2c -0.017 [-0.024, -0.010], pairs 0.486 [0.476, 0.496]; 6,761 cells, 18,319 rows, 22,026 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.014 [-0.020, -0.008], pairs 0.485 [0.475, 0.495]; 3,562 cells, 10,495 rows, 15,401 pairs; kept rows 57.3%, SST 97.4%
+  conditions only  c: R2c -0.017 [-0.026, -0.009], pairs 0.483 [0.471, 0.494]; 2,665 cells, 9,639 rows, 16,758 pairs; kept rows 52.6%, SST 59.3%
+paper (20 reps)
+  compact model    a: R2c 0.119 [0.081, 0.160], pairs 0.617 [0.600, 0.636]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.142 [0.102, 0.183], pairs 0.631 [0.611, 0.654]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.138 [0.099, 0.179], pairs 0.621 [0.601, 0.643]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.021 [-0.028, -0.014], pairs 0.486 [0.475, 0.496]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.018 [-0.025, -0.012], pairs 0.481 [0.471, 0.490]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.019 [-0.027, -0.011], pairs 0.486 [0.473, 0.498]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+author group (>= 3 shared) (20 reps)
+  compact model    a: R2c 0.112 [0.075, 0.151], pairs 0.611 [0.593, 0.630]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.134 [0.095, 0.174], pairs 0.623 [0.602, 0.648]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.129 [0.092, 0.170], pairs 0.613 [0.593, 0.636]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.021 [-0.029, -0.015], pairs 0.487 [0.477, 0.497]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.019 [-0.026, -0.013], pairs 0.483 [0.473, 0.492]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.019 [-0.026, -0.012], pairs 0.489 [0.477, 0.499]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+alloy family (20 reps)
+  compact model    a: R2c 0.114, pairs 0.600; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.138, pairs 0.617; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.145, pairs 0.602; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.017, pairs 0.486; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.015, pairs 0.483; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.018, pairs 0.486; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+base metal (20 reps)
+  compact model    a: R2c 0.059, pairs 0.565; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.085, pairs 0.580; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.090, pairs 0.564; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.025, pairs 0.481; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.021, pairs 0.476; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.032, pairs 0.478; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+time, rolling origin (20 reps)
+  compact model    a: R2c 0.148, pairs 0.622; 5,151 cells, 14,003 rows, 16,666 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.175, pairs 0.635; 2,740 cells, 8,094 rows, 11,623 pairs; kept rows 57.8%, SST 97.2%
+  compact model    c: R2c 0.157, pairs 0.625; 2,127 cells, 7,585 rows, 12,784 pairs; kept rows 54.2%, SST 64.6%
+  conditions only  a: R2c -0.018, pairs 0.487; 5,151 cells, 14,003 rows, 16,666 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.014, pairs 0.494; 2,740 cells, 8,094 rows, 11,623 pairs; kept rows 57.8%, SST 97.2%
+  conditions only  c: R2c -0.016, pairs 0.487; 2,127 cells, 7,585 rows, 12,784 pairs; kept rows 54.2%, SST 64.6%
+time, cut 2020 (20 reps)
+  compact model    a: R2c 0.139, pairs 0.626; 2,629 cells, 6,737 rows, 6,510 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.179, pairs 0.640; 1,307 cells, 3,637 rows, 4,234 pairs; kept rows 54.0%, SST 96.3%
+  compact model    c: R2c 0.123, pairs 0.634; 950 cells, 3,181 rows, 4,350 pairs; kept rows 47.2%, SST 56.5%
+  conditions only  a: R2c -0.013, pairs 0.487; 2,629 cells, 6,737 rows, 6,510 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.008, pairs 0.492; 1,307 cells, 3,637 rows, 4,234 pairs; kept rows 54.0%, SST 96.3%
+  conditions only  c: R2c -0.011, pairs 0.481; 950 cells, 3,181 rows, 4,350 pairs; kept rows 47.2%, SST 56.5%
+steel test set [new paper and new compounds] (20 reps)
+  compact          a: R2c 0.158 [0.002, 0.282], pairs 0.569 [0.493, 0.676]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  compact          b: R2c 0.159 [0.005, 0.283], pairs 0.568 [0.492, 0.677]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  compact          c: R2c 0.151 [-0.013, 0.278], pairs 0.569 [0.493, 0.675]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+  conditions only  a: R2c 0.001 [-0.025, 0.020], pairs 0.497 [0.465, 0.547]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c 0.002 [-0.024, 0.020], pairs 0.500 [0.470, 0.550]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  conditions only  c: R2c 0.001 [-0.025, 0.020], pairs 0.497 [0.465, 0.546]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+steel test set [new paper] (20 reps)
+  compact          a: R2c 0.179 [0.028, 0.305], pairs 0.581 [0.510, 0.681]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  compact          b: R2c 0.180 [0.031, 0.306], pairs 0.580 [0.510, 0.684]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  compact          c: R2c 0.173 [0.015, 0.300], pairs 0.580 [0.510, 0.681]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+  conditions only  a: R2c -0.001 [-0.028, 0.014], pairs 0.498 [0.468, 0.543]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.001 [-0.027, 0.015], pairs 0.500 [0.474, 0.546]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  conditions only  c: R2c -0.001 [-0.028, 0.014], pairs 0.498 [0.468, 0.543]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+
+Rule a reproduces n_holdouts (22 rows checked), g_main (4 rows checked); 514 s

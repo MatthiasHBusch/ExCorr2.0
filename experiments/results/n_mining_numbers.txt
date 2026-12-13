@@ -1,0 +1,5 @@
+MINING FLOW CHART (n_mining.py; dataset file excorr_v2_0.parquet). Counts of the rows of the blocks mined and mined_search.
+papers of the collection of Gong et al. read: 3,647; papers of the literature search in the two passes: 37
+mined 51,964 values from 2,426 papers; mined_search 890 values from 26 sources
+values of the two passes 51,488: accepted 44.64 %, corrected 46.09 % (only other_condition and/or inferred changed: 9.95 % of the values; efficiency changed in 755 values), added 7.553 %, included 1.72 %
+later pass over coating tests (mined_run coating:*): 1,035 values of 118 papers; taken by script (mined_run n01x, n03x): 331

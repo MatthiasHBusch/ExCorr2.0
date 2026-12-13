@@ -1,0 +1,52 @@
+alloy,rows,papers,compounds,base,few_papers
+Ag,81,5,12,Ag,True
+Al 1xxx,629,30,41,Al,False
+Al 2xxx,581,39,161,Al,False
+Al 3xxx,131,5,15,Al,True
+Al 5xxx,179,15,23,Al,False
+Al 6xxx,801,24,34,Al,False
+Al 7xxx,74,6,38,Al,True
+Al alloy (other),586,21,45,Al,False
+Co,31,3,3,Co,True
+Fe-base intermetallic,10,1,2,Fe,True
+Fe-base metallic glass,173,2,6,Fe,True
+In,24,3,3,In,True
+Li,6,1,1,Li,True
+Mg AM50,182,2,121,Mg,True
+Mg AM60,11,3,5,Mg,True
+Mg AZ21,1,1,1,Mg,True
+Mg AZ31,421,7,263,Mg,True
+Mg AZ31B,83,2,4,Mg,True
+Mg AZ33,8,1,2,Mg,True
+Mg AZ61,16,2,2,Mg,True
+Mg AZ71,2,1,2,Mg,True
+Mg AZ91,180,8,133,Mg,True
+Mg AZ91D,95,8,11,Mg,True
+Mg AZ91E,15,1,1,Mg,True
+Mg E21,139,1,117,Mg,True
+Mg MGCA,58,2,51,Mg,True
+Mg WE43,156,3,123,Mg,True
+Mg ZE41,250,3,137,Mg,True
+Mg alloy (other),46,8,17,Mg,True
+Mo,7,2,5,Mo,True
+Ni,376,14,33,Ni,False
+Pb,54,6,13,Pb,True
+Sn,77,5,7,Sn,True
+Ti,68,6,11,Ti,True
+V,22,1,6,V,True
+aluminium,2468,108,589,Al,False
+brass,652,39,63,Cu,False
+bronze,159,15,23,Cu,False
+carbon steel,7034,341,575,Fe,False
+cast iron,358,7,11,Fe,True
+copper,4241,265,397,Cu,False
+copper-nickel,212,14,22,Cu,False
+iron,1118,57,141,Fe,False
+magnesium,582,13,202,Mg,False
+mild steel,25551,1170,2033,Fe,False
+other,3,1,3,other,True
+pipeline / OCTG steel,4102,194,342,Fe,False
+reinforcing steel,269,26,23,Fe,False
+stainless steel,1355,60,128,Fe,False
+steel (other),1380,73,116,Fe,False
+zinc,1007,55,127,Zn,False

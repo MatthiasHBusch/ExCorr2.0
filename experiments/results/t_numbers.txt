@@ -1,0 +1,32 @@
+Transfer chapter numbers (development rows, target IP, material base+comp). Intervals: 95 %, 2,000 bootstrap draws; papers and seeds (draws, repetitions) resampled. Differences are PAIRED: matched seeds, the same paper weights and the same seed indices for both arms in every draw; a deterministic baseline is used as is.
+
+## cells per family (t_cells.py)
+STEEL, NEW PAPER AND NEW COMPOUNDS (paper CV over the development rows, every training row of a compound of the held-out fold removed; 867 papers with scored cells, 24198 rows in cells): R2c 0.095 [0.052, 0.136], pairs 0.607 [0.590, 0.627]; minus new paper R2c -0.024 [-0.040, -0.008]; minus conditions only +0.117 [+0.070, +0.159]
+Training rows lost per fold by the compound removal (compact, 20 reps x 5 folds): median 9888, range 8680-12080
+
+Paper CV over the development rows, 20 repetitions; 95 % bootstrap of papers (inside each family) and repetitions; differences on matched repetitions. Pairs: row pairs of different compounds inside a cell (score.py).
+family: rows in cells / cells / pairs / papers with scored cells; compact R2c [CI], pairs [CI]; conditions only R2c, pairs; heavy atoms pairs; compact - conditions only R2c [CI]; extras: compact R2 with level, MAE (IP)
+steel, iron       24198 /  8512 /  31417 /  867; R2c 0.119 [0.081, 0.160], pairs 0.617 [0.600, 0.636]; cond -0.021, 0.486; HA pairs 0.639; d +0.140 [+0.101, +0.179]; R2 0.217, MAE 0.303
+stainless           822 /   259 /   1316 /   24; R2c 0.058 [-0.033, 0.126], pairs 0.603 [0.555, 0.651]; cond 0.003, 0.512; HA pairs 0.613; d +0.055 [-0.037, +0.110]; R2 -0.111, MAE 0.390
+copper             2107 /   675 /   3480 /   97; R2c 0.162 [0.095, 0.236], pairs 0.668 [0.578, 0.749]; cond -0.006, 0.469; HA pairs 0.676; d +0.168 [+0.102, +0.237]; R2 0.167, MAE 0.362
+Cu alloys           630 /   181 /    971 /   27; R2c -0.019 [-0.177, 0.094], pairs 0.502 [0.436, 0.621]; cond -0.023, 0.523; HA pairs 0.475; d +0.004 [-0.161, +0.169]; R2 0.134, MAE 0.399
+Al unalloyed       1675 /   429 /  91417 /   52; R2c -0.068 [-0.317, 0.270], pairs 0.544 [0.540, 0.735]; cond -0.005, 0.500; HA pairs 0.560; d -0.064 [-0.314, +0.277]; R2 -0.167, MAE 0.353
+Al 2xxx/7xxx        383 /    57 /   6998 /   16; R2c 0.148 [0.037, 0.176], pairs 0.639 [0.561, 0.715]; cond 0.012, 0.511; HA pairs 0.463; d +0.137 [-0.023, +0.172]; R2 -0.128, MAE 0.507
+Al alloys, other    731 /   186 /   1323 /   18; R2c 0.012 [-0.223, 0.139], pairs 0.624 [0.496, 0.755]; cond -0.003, 0.518; HA pairs 0.573; d +0.015 [-0.229, +0.139]; R2 0.259, MAE 0.302
+Mg                 1732 /   181 /  52239 /   27; R2c 0.020 [-0.016, 0.239], pairs 0.580 [0.497, 0.619]; cond 0.000, 0.500; HA pairs 0.492; d +0.019 [-0.020, +0.232]; R2 -0.266, MAE 0.455
+zinc                554 /   152 /   1210 /   25; R2c -0.228 [-0.424, -0.003], pairs 0.514 [0.397, 0.621]; cond -0.002, 0.529; HA pairs 0.532; d -0.226 [-0.430, +0.007]; R2 0.145, MAE 0.637
+all               32832 / 10632 / 190371 / 1153; R2c 0.073 [0.033, 0.115], pairs 0.572 [0.555, 0.624]; cond -0.012, 0.498; HA pairs 0.553; d +0.085 [+0.044, +0.129]; R2 0.223, MAE 0.329
+other metals        758 /   196 /   1251 /   27; R2c -0.062 [-0.231, 0.067], pairs 0.588 [0.531, 0.671]; cond 0.003, 0.499; HA pairs 0.617; d -0.066 [-0.233, +0.057]; R2 0.218, MAE 0.283
+
+Both variants per family (20 repetitions of the new variant): R2c [new paper and new compounds] [CI] | R2c [new paper] | difference new - new paper [CI] | pairs new / new paper | conditions only [new] R2c | compact [new] - conditions only [new] [CI]
+steel, iron      0.095 [0.052, 0.136] | 0.119 | -0.024 [-0.040, -0.008] | 0.607 / 0.617 | -0.022 | +0.117 [+0.070, +0.159]
+stainless        0.021 [-0.078, 0.076] | 0.058 | -0.037 [-0.141, +0.031] | 0.592 / 0.603 | 0.009 | +0.012 [-0.090, +0.065]
+copper           0.071 [0.009, 0.136] | 0.162 | -0.092 [-0.150, -0.022] | 0.631 / 0.668 | -0.008 | +0.079 [+0.017, +0.145]
+Cu alloys        -0.005 [-0.138, 0.087] | -0.019 | +0.014 [-0.069, +0.124] | 0.509 / 0.502 | -0.031 | +0.027 [-0.115, +0.186]
+Al unalloyed     -0.046 [-0.219, 0.200] | -0.068 | +0.022 [-0.099, +0.102] | 0.542 / 0.544 | -0.008 | -0.038 [-0.212, +0.211]
+Al 2xxx/7xxx     0.095 [-0.034, 0.131] | 0.148 | -0.053 [-0.097, -0.018] | 0.610 / 0.639 | -0.004 | +0.100 [-0.011, +0.134]
+Al alloys, other -0.047 [-0.364, 0.059] | 0.012 | -0.059 [-0.200, +0.018] | 0.635 / 0.624 | -0.004 | -0.042 [-0.373, +0.059]
+Mg               -0.018 [-0.128, 0.137] | 0.020 | -0.038 [-0.176, -0.010] | 0.532 / 0.580 | -0.004 | -0.014 [-0.106, +0.149]
+zinc             -0.190 [-0.335, -0.008] | -0.228 | +0.038 [-0.072, +0.159] | 0.521 / 0.514 | -0.015 | -0.175 [-0.339, +0.007]
+all              0.044 [0.008, 0.083] | 0.073 | -0.028 [-0.044, -0.012] | 0.555 / 0.572 | -0.015 | +0.060 [+0.020, +0.101]
+other metals     -0.098 [-0.301, 0.060] | -0.062 | -0.036 [-0.104, +0.014] | 0.569 / 0.588 | -0.003 | -0.095 [-0.290, +0.065]

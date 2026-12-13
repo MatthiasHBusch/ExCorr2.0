@@ -1,0 +1,201 @@
+Main-text numbers on the steel test set (g_ scripts). Target ip_cap99.99_neg (IP), material base+comp, build f51ccae9a5cf.
+Intervals: 95 %, 2,000 bootstrap draws; papers and seeds (draws, repetitions) resampled. Differences are PAIRED: matched seeds, the same paper weights and the same seed indices for both arms in every draw; a deterministic baseline is used as is.
+
+## D1 main model and baselines (g_main.py)
+test set: {'papers': 10, 'papers_any_row': 10, 'rows': 684, 'rows_in_cells': 603, 'cells': 84, 'pairs': 2048}; training: new paper 56064 rows, new paper and new compounds 55622 rows (442 rows of the test compounds removed); test rows of compounds seen in development 171
+HEADLINE: [new paper and new compounds]; comparison: [new paper].
+slopes of the size baselines (IP per unit, fitted inside the cells of the training rows of each variant): heavy atoms [new paper and new compounds] 0.009634, heavy atoms [new paper] 0.00952, molar mass [new paper and new compounds] 0.0006236, molar mass [new paper] 0.0006228
+
+Share of the test set's within-cell variance (SST inside cells, IP scale, cap 99.99) and of its pairs per test paper (all 10, largest first; g_main_variance_shares.csv); pooled R2 inside cells and pair shares lean on the first ones:
+  10.1016/j.corsci.2017.02.011: SST 31.5%, pairs 6.4%, 43 rows in cells, accelerator rows 4 (min IE -15 %)
+  10.1260/0263617001493378: SST 18.3%, pairs 4.9%, 50 rows in cells, accelerator rows 0 (min IE 10 %)
+  10.1080/01694243.2020.1794357: SST 16.4%, pairs 19.2%, 120 rows in cells, accelerator rows 0 (min IE 24 %)
+  10.1002/jhet.3752: SST 11.6%, pairs 24.6%, 144 rows in cells, accelerator rows 0 (min IE 35 %)
+  10.1002/bkcs.10090: SST 7.4%, pairs 1.9%, 28 rows in cells, accelerator rows 0 (min IE 26 %)
+  10.1016/j.jallcom.2018.06.241: SST 5.1%, pairs 5.1%, 35 rows in cells, accelerator rows 9 (min IE -194 %)
+  10.1016/j.corsci.2016.02.036: SST 4.1%, pairs 21.7%, 76 rows in cells, accelerator rows 0 (min IE 12 %)
+  10.1007/s007060170134: SST 4.1%, pairs 6.2%, 44 rows in cells, accelerator rows 0 (min IE 11 %)
+  10.1134/s1070427209010121: SST 0.8%, pairs 3.5%, 33 rows in cells, accelerator rows 0 (min IE 4 %)
+  10.1002/slct.201904320: SST 0.7%, pairs 6.5%, 30 rows in cells, accelerator rows 0 (min IE 23 %)
+
+compact [new paper and new compounds] (20 seeds)
+    R2 inside cells: all 0.158 [0.002, 0.282]
+    pairs right: all 0.569 [0.493, 0.676]
+    mean over papers: all R2c 0.041 pairs 0.624
+    extras (all test rows): R2 with level 0.134, MAE 0.381 IP, 20.0 IE points
+conditions only [new paper and new compounds] (20 seeds)
+    R2 inside cells: all 0.001 [-0.025, 0.020]
+    pairs right: all 0.497 [0.465, 0.547]
+    mean over papers: all R2c -0.032 pairs 0.500
+    extras (all test rows): R2 with level 0.020, MAE 0.406 IP, 21.3 IE points
+compact, steel only [new paper and new compounds] (20 seeds)
+    R2 inside cells: all 0.158 [-0.027, 0.304]
+    pairs right: all 0.572 [0.491, 0.681]
+    mean over papers: all R2c 0.016 pairs 0.622
+    extras (all test rows): R2 with level 0.181, MAE 0.369 IP, 19.2 IE points
+conditions only, steel only [new paper and new compounds] (20 seeds)
+    R2 inside cells: all -0.008 [-0.030, 0.004]
+    pairs right: all 0.491 [0.463, 0.519]
+    mean over papers: all R2c -0.043 pairs 0.475
+    extras (all test rows): R2 with level 0.050, MAE 0.398 IP, 20.7 IE points
+compact [new paper] (20 seeds)
+    R2 inside cells: all 0.179 [0.028, 0.305]
+    pairs right: all 0.581 [0.510, 0.681]
+    mean over papers: all R2c 0.058 pairs 0.630
+    extras (all test rows): R2 with level 0.148, MAE 0.378 IP, 19.9 IE points
+conditions only [new paper] (20 seeds)
+    R2 inside cells: all -0.001 [-0.028, 0.014]
+    pairs right: all 0.498 [0.468, 0.543]
+    mean over papers: all R2c -0.032 pairs 0.499
+    extras (all test rows): R2 with level 0.020, MAE 0.400 IP, 21.0 IE points
+compact, steel only [new paper] (20 seeds)
+    R2 inside cells: all 0.161 [-0.021, 0.303]
+    pairs right: all 0.571 [0.492, 0.679]
+    mean over papers: all R2c 0.017 pairs 0.626
+    extras (all test rows): R2 with level 0.181, MAE 0.368 IP, 19.1 IE points
+conditions only, steel only [new paper] (20 seeds)
+    R2 inside cells: all -0.005 [-0.028, 0.010]
+    pairs right: all 0.491 [0.465, 0.525]
+    mean over papers: all R2c -0.041 pairs 0.483
+    extras (all test rows): R2 with level 0.039, MAE 0.395 IP, 20.4 IE points
+heavy atoms (scaled) [new paper and new compounds] (1 seeds)
+    R2 inside cells: all 0.042 [0.017, 0.086]
+    pairs right: all 0.593 [0.543, 0.651]
+    mean over papers: all R2c 0.049 pairs 0.625
+    extras (all test rows): R2 with level -1.450, MAE 0.626 IP, 47.1 IE points
+heavy atoms (scaled) [new paper] (1 seeds)
+    R2 inside cells: all 0.041 [0.017, 0.086]
+    pairs right: all 0.593 [0.543, 0.651]
+    mean over papers: all R2c 0.049 pairs 0.625
+    extras (all test rows): R2 with level -1.457, MAE 0.628 IP, 47.4 IE points
+heavy atoms (raw) (1 seeds)
+    R2 inside cells: all nan [nan, nan]
+    pairs right: all 0.593 [0.543, 0.651]
+    mean over papers: all R2c nan pairs 0.625
+    extras (all test rows): R2 with level nan, MAE nan IP, nan IE points
+molar mass (scaled) [new paper and new compounds] (1 seeds)
+    R2 inside cells: all 0.034 [0.013, 0.072]
+    pairs right: all 0.585 [0.531, 0.646]
+    mean over papers: all R2c 0.035 pairs 0.617
+    extras (all test rows): R2 with level -1.508, MAE 0.638 IP, 48.9 IE points
+molar mass (scaled) [new paper] (1 seeds)
+    R2 inside cells: all 0.034 [0.013, 0.072]
+    pairs right: all 0.585 [0.531, 0.646]
+    mean over papers: all R2c 0.035 pairs 0.617
+    extras (all test rows): R2 with level -1.508, MAE 0.638 IP, 48.9 IE points
+molar mass (raw) (1 seeds)
+    R2 inside cells: all nan [nan, nan]
+    pairs right: all 0.585 [0.531, 0.646]
+    mean over papers: all R2c nan pairs 0.617
+    extras (all test rows): R2 with level nan, MAE nan IP, nan IE points
+
+Paired differences (matched seeds; 95 % bootstrap of papers and seeds; baselines are deterministic):
+compact [new paper and new compounds] - conditions only [new paper and new compounds] (seeds 20 / 20): r2c +0.157 [+0.028, +0.266]; pairs +0.072 [+0.015, +0.141]
+compact [new paper and new compounds] - compact, steel only [new paper and new compounds] (seeds 20 / 20): r2c +0.000 [-0.035, +0.054]; pairs -0.003 [-0.025, +0.015]
+compact [new paper and new compounds] - heavy atoms (scaled) [new paper and new compounds] (seeds 20 / 1): r2c +0.116 [-0.051, +0.257]; pairs -0.024 [-0.100, +0.095]
+compact [new paper and new compounds] - molar mass (scaled) [new paper and new compounds] (seeds 20 / 1): r2c +0.124 [-0.040, +0.265]; pairs -0.016 [-0.085, +0.101]
+compact, steel only [new paper and new compounds] - conditions only, steel only [new paper and new compounds] (seeds 20 / 20): r2c +0.165 [+0.001, +0.304]; pairs +0.081 [+0.010, +0.175]
+compact [new paper] - conditions only [new paper] (seeds 20 / 20): r2c +0.180 [+0.053, +0.294]; pairs +0.083 [+0.026, +0.150]
+compact [new paper] - compact, steel only [new paper] (seeds 20 / 20): r2c +0.017 [-0.015, +0.067]; pairs +0.010 [-0.012, +0.029]
+compact [new paper] - heavy atoms (scaled) [new paper] (seeds 20 / 1): r2c +0.137 [-0.029, +0.281]; pairs -0.012 [-0.086, +0.099]
+compact [new paper] - molar mass (scaled) [new paper] (seeds 20 / 1): r2c +0.144 [-0.017, +0.289]; pairs -0.005 [-0.073, +0.109]
+compact, steel only [new paper] - conditions only, steel only [new paper] (seeds 20 / 20): r2c +0.166 [+0.009, +0.298]; pairs +0.080 [+0.016, +0.169]
+compact [new paper and new compounds] - compact [new paper] (seeds 20 / 20): r2c -0.020 [-0.043, -0.001]; pairs -0.011 [-0.032, +0.004]
+
+The [new paper] model on the test rows of compounds seen / not seen in its training (cells restricted):
+  compounds seen: 171 rows, 63 in 12 cells of 2 papers, 91 pairs; compact [new paper] R2c 0.267 [0.130, 0.300], pairs 0.745 [0.623, 1.000]; conditions only R2c 0.005; compact [new paper and new compounds] R2c 0.236, pairs 0.768; heavy atoms pairs 0.588
+  compounds not seen: 513 rows, 503 in 83 cells of 10 papers, 1399 pairs; compact [new paper] R2c 0.063 [-0.058, 0.149], pairs 0.548 [0.488, 0.619]; conditions only R2c -0.017; compact [new paper and new compounds] R2c 0.046, pairs 0.540; heavy atoms pairs 0.592
+
+
+
+## D3 earlier collections on the steel test set (g_compare.py)
+HEADLINE: [new paper and new compounds] (every row of a test compound, by compound key or InChIKey skeleton, left out of every arm's training); comparison: [new paper]. Differences on matched seeds, papers and seeds resampled.
+  [new paper and new compounds] (20 seeds)
+    as published (released): R2c 0.028 [-0.117, 0.107] | pairs 0.531 [0.443, 0.627]
+    ExCorr 2.0 (v2): R2c 0.158 [0.006, 0.283] | pairs 0.569 [0.490, 0.677]
+    v2 - as published (matched seeds 20): r2c +0.130 [+0.015, +0.226]; pairs +0.039 [-0.004, +0.084]
+    other arms (R2c / pairs): released 0.028 / 0.531; released: kept 0.028 / 0.548; v1 0.042 / 0.534; v1+added 0.046 / 0.529; +10 % 0.062 / 0.541; +25 % 0.098 / 0.557; +50 % 0.134 / 0.569; +75 % 0.146 / 0.575; v2 0.158 / 0.569
+ExCorr 1: the collection holds 1 of the 10 test papers (76 of 684 rows in these papers; the measurement itself for 60 rows); none of these rows is trained on in any arm
+  [new paper] (20 seeds)
+    as published (released): R2c 0.002 [-0.156, 0.100] | pairs 0.517 [0.426, 0.614]
+    ExCorr 2.0 (v2): R2c 0.179 [0.031, 0.305] | pairs 0.581 [0.510, 0.683]
+    v2 - as published (matched seeds 20): r2c +0.177 [+0.026, +0.293]; pairs +0.063 [+0.007, +0.125]
+    other arms (R2c / pairs): released 0.002 / 0.517; released: kept 0.036 / 0.549; v1 0.042 / 0.535; v1+added 0.034 / 0.524; +10 % 0.072 / 0.545; +25 % 0.105 / 0.553; +50 % 0.135 / 0.580; +75 % 0.151 / 0.577; v2 0.179 / 0.581
+  [new paper and new compounds] (20 seeds)
+    as published (cordata, all): R2c -0.033 [-0.187, 0.068] | pairs 0.478 [0.435, 0.539]
+    ExCorr 2.0 (v2): R2c 0.158 [0.006, 0.284] | pairs 0.569 [0.492, 0.679]
+    v2 - as published (matched seeds 20): r2c +0.191 [+0.088, +0.292]; pairs +0.091 [+0.047, +0.145]
+    other arms (R2c / pairs): cordata, all -0.033 / 0.478; pairs: as published 0.034 / 0.505; pairs: our structures 0.052 / 0.516; pairs: recorded fields corrected 0.018 / 0.496; pairs: + medium 0.012 / 0.502; pairs: corrected 0.017 / 0.487; v2 0.158 / 0.569
+CORDATA: the collection holds 1 of the 10 test papers (111 of 684 rows in these papers; the measurement itself for 111 rows); none of these rows is trained on in any arm
+  [new paper] (20 seeds)
+    as published (cordata, all): R2c -0.026 [-0.219, 0.107] | pairs 0.482 [0.437, 0.554]
+    ExCorr 2.0 (v2): R2c 0.179 [0.031, 0.306] | pairs 0.581 [0.509, 0.680]
+    v2 - as published (matched seeds 20): r2c +0.204 [+0.110, +0.300]; pairs +0.098 [+0.057, +0.141]
+    other arms (R2c / pairs): cordata, all -0.026 / 0.482; pairs: as published 0.052 / 0.504; pairs: our structures 0.058 / 0.510; pairs: recorded fields corrected 0.028 / 0.489; pairs: + medium 0.016 / 0.498; pairs: corrected 0.022 / 0.495; v2 0.179 / 0.581
+  [new paper and new compounds] (20 seeds)
+    as published (mendeley, all papers): R2c 0.039 [-0.035, 0.094] | pairs 0.556 [0.480, 0.632]
+    ExCorr 2.0 (v2): R2c 0.161 [0.000, 0.292] | pairs 0.572 [0.495, 0.676]
+    v2 - as published (matched seeds 20): r2c +0.122 [+0.009, +0.229]; pairs +0.016 [-0.014, +0.073]
+    other arms (R2c / pairs): mendeley, all papers 0.039 / 0.556; mendeley, same papers 0.050 / 0.569; pairs: as published 0.039 / 0.563; pairs: our structures 0.093 / 0.583; pairs: corrected 0.098 / 0.576; linked 0.094 / 0.557; mined 0.145 / 0.576; v2 0.161 / 0.572
+Gong et al.: the collection holds 7 of the 10 test papers (344 of 684 rows in these papers; the measurement itself for 39 rows); none of these rows is trained on in any arm
+  [new paper] (20 seeds)
+    as published (mendeley, all papers): R2c 0.051 [-0.025, 0.105] | pairs 0.559 [0.486, 0.635]
+    ExCorr 2.0 (v2): R2c 0.179 [0.031, 0.306] | pairs 0.581 [0.508, 0.681]
+    v2 - as published (matched seeds 20): r2c +0.127 [+0.021, +0.229]; pairs +0.021 [-0.010, +0.080]
+    other arms (R2c / pairs): mendeley, all papers 0.051 / 0.559; mendeley, same papers 0.043 / 0.557; pairs: as published 0.039 / 0.572; pairs: our structures 0.067 / 0.574; pairs: corrected 0.084 / 0.565; linked 0.109 / 0.567; mined 0.148 / 0.582; v2 0.179 / 0.581
+
+
+## D4 learning curve (g_curve.py)
+LEARNING CURVE, 20 draws (nested subsamples of the 2558 development paper groups), main model, both training variants (headline first; the same paper groups, the headline also without the rows of the test compounds); 95 % bootstrap of papers and draws (mean over draws). The course over the size is the result; steps are not tested.
+[new paper and new compounds]
+  share 0.05 (128 groups, 2651 rows, steel 1926): R2c 0.035 [-0.048, 0.089] | pairs 0.555 [0.521, 0.599]
+  share 0.1  (256 groups, 5396 rows, steel 3936): R2c 0.059 [-0.024, 0.122] | pairs 0.552 [0.515, 0.607]
+  share 0.2  (512 groups, 10937 rows, steel 7862): R2c 0.084 [-0.019, 0.163] | pairs 0.565 [0.509, 0.638]
+  share 0.3  (767 groups, 16644 rows, steel 11776): R2c 0.092 [-0.034, 0.199] | pairs 0.563 [0.507, 0.645]
+  share 0.5  (1279 groups, 27777 rows, steel 19761): R2c 0.119 [-0.016, 0.228] | pairs 0.571 [0.501, 0.667]
+  share 0.7  (1791 groups, 38906 rows, steel 27664): R2c 0.145 [0.006, 0.258] | pairs 0.574 [0.513, 0.670]
+  share 1    (2558 groups, 55622 rows, steel 39452): R2c 0.158 [0.006, 0.282] | pairs 0.569 [0.493, 0.674]
+[new paper]
+  share 0.05 (128 groups, 2674 rows, steel 1948): R2c 0.027 [-0.055, 0.079] | pairs 0.547 [0.514, 0.587]
+  share 0.1  (256 groups, 5439 rows, steel 3976): R2c 0.069 [-0.018, 0.134] | pairs 0.555 [0.516, 0.606]
+  share 0.2  (512 groups, 11032 rows, steel 7951): R2c 0.090 [-0.026, 0.180] | pairs 0.561 [0.505, 0.635]
+  share 0.3  (767 groups, 16783 rows, steel 11900): R2c 0.106 [-0.013, 0.201] | pairs 0.568 [0.515, 0.648]
+  share 0.5  (1279 groups, 28010 rows, steel 19958): R2c 0.132 [-0.008, 0.251] | pairs 0.572 [0.510, 0.664]
+  share 0.7  (1791 groups, 39223 rows, steel 27927): R2c 0.148 [0.007, 0.265] | pairs 0.577 [0.517, 0.670]
+  share 1    (2558 groups, 56064 rows, steel 39822): R2c 0.179 [0.031, 0.305] | pairs 0.581 [0.510, 0.680]
+headline minus new paper per share (matched draws): 0.05: R2c +0.009 [-0.019, +0.034]; 0.1: R2c -0.010 [-0.040, +0.022]; 0.2: R2c -0.007 [-0.038, +0.025]; 0.3: R2c -0.015 [-0.047, +0.013]; 0.5: R2c -0.013 [-0.034, +0.010]; 0.7: R2c -0.003 [-0.028, +0.020]; 1: R2c -0.020 [-0.044, +0.002]
+
+## D5 model families and descriptions (g_arms.py)
+MODEL FAMILIES AND DESCRIPTIONS on the steel test set (fits on the development rows; HEADLINE [new paper and new compounds], comparison [new paper]). Difference to the main model of the same variant on matched seeds, 95 % bootstrap of papers and seeds.
+check [new paper and new compounds]: fm_run.py --split final lgbm_sar against g_main's main model, max |difference| 0.00e+00 over seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+check [new paper]: fm_run.py --split final lgbm_sar against g_main's main model, max |difference| 0.00e+00 over seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+main model: LightGBM, compact (g_main) [new paper and new compounds] (20 seeds): R2c 0.158 [0.007, 0.283]; pairs 0.569 [0.493, 0.676]
+LightGBM, compact (fm_run) [new paper and new compounds] (20 seeds): R2c 0.158 [0.006, 0.282]; pairs 0.569 [0.493, 0.674]; minus main (matched seeds 20): R2c +0.000 [+0.000, +0.000], pairs +0.000 [+0.000, +0.000]
+LightGBM, full description [new paper and new compounds] (20 seeds): R2c 0.165 [-0.008, 0.291]; pairs 0.571 [0.505, 0.676]; minus main (matched seeds 20): R2c +0.007 [-0.057, +0.064], pairs +0.002 [-0.020, +0.030]
+LightGBM, compact, tuned [new paper and new compounds] (20 seeds): R2c 0.159 [0.035, 0.259]; pairs 0.583 [0.521, 0.679]; minus main (matched seeds 20): R2c +0.001 [-0.028, +0.035], pairs +0.014 [-0.007, +0.037]
+LightGBM, compact + CheMeleon PCA32 [new paper and new compounds] (20 seeds): R2c 0.162 [0.011, 0.287]; pairs 0.582 [0.495, 0.688]; minus main (matched seeds 20): R2c +0.004 [-0.024, +0.032], pairs +0.013 [-0.018, +0.035]
+LightGBM, Mordred [new paper and new compounds] (20 seeds): R2c 0.154 [-0.015, 0.275]; pairs 0.583 [0.535, 0.660]; minus main (matched seeds 20): R2c -0.004 [-0.098, +0.071], pairs +0.014 [-0.028, +0.064]
+MLP, full [new paper and new compounds] (20 seeds): R2c 0.135 [-0.140, 0.302]; pairs 0.565 [0.484, 0.676]; minus main (matched seeds 20): R2c -0.023 [-0.176, +0.096], pairs -0.004 [-0.030, +0.026]
+MLP, compact [new paper and new compounds] (20 seeds): R2c 0.150 [-0.068, 0.320]; pairs 0.571 [0.498, 0.672]; minus main (matched seeds 20): R2c -0.008 [-0.105, +0.059], pairs +0.002 [-0.034, +0.027]
+MLP, full, tuned [new paper and new compounds] (20 seeds): R2c 0.141 [-0.133, 0.312]; pairs 0.582 [0.513, 0.692]; minus main (matched seeds 20): R2c -0.017 [-0.172, +0.089], pairs +0.013 [-0.013, +0.047]
+MLP, compact, tuned [new paper and new compounds] (20 seeds): R2c 0.150 [-0.085, 0.338]; pairs 0.563 [0.489, 0.675]; minus main (matched seeds 20): R2c -0.008 [-0.115, +0.068], pairs -0.006 [-0.033, +0.019]
+D-MPNN [new paper and new compounds] (20 seeds): R2c 0.116 [-0.026, 0.230]; pairs 0.516 [0.420, 0.634]; minus main (matched seeds 20): R2c -0.042 [-0.100, +0.012], pairs -0.053 [-0.098, -0.015]
+D-MPNN, tuned [new paper and new compounds] (20 seeds): R2c 0.114 [-0.060, 0.249]; pairs 0.509 [0.410, 0.636]; minus main (matched seeds 20): R2c -0.044 [-0.104, +0.006], pairs -0.060 [-0.102, -0.021]
+TabPFN, full [new paper and new compounds] (20 seeds): R2c 0.169 [0.108, 0.216]; pairs 0.631 [0.589, 0.680]; minus main (matched seeds 20): R2c +0.011 [-0.073, +0.122], pairs +0.062 [-0.014, +0.134]
+TabPFN, compact [new paper and new compounds] (20 seeds): R2c 0.114 [0.029, 0.182]; pairs 0.579 [0.502, 0.679]; minus main (matched seeds 20): R2c -0.044 [-0.112, +0.038], pairs +0.010 [-0.029, +0.037]
+CheMeleon fine-tuned [new paper and new compounds] (20 seeds): R2c 0.153 [-0.122, 0.328]; pairs 0.546 [0.405, 0.685]; minus main (matched seeds 20): R2c -0.005 [-0.151, +0.083], pairs -0.023 [-0.097, +0.039]
+main model: LightGBM, compact (g_main) [new paper] (20 seeds): R2c 0.179 [0.026, 0.306]; pairs 0.581 [0.509, 0.681]
+LightGBM, compact (fm_run) [new paper] (20 seeds): R2c 0.179 [0.031, 0.303]; pairs 0.581 [0.510, 0.682]; minus main (matched seeds 20): R2c +0.000 [+0.000, +0.000], pairs +0.000 [+0.000, +0.000]
+LightGBM, full description [new paper] (20 seeds): R2c 0.181 [-0.003, 0.299]; pairs 0.587 [0.533, 0.672]; minus main (matched seeds 20): R2c +0.002 [-0.080, +0.076], pairs +0.006 [-0.026, +0.043]
+LightGBM, compact, tuned [new paper] (20 seeds): R2c 0.162 [0.031, 0.268]; pairs 0.582 [0.519, 0.674]; minus main (matched seeds 20): R2c -0.017 [-0.044, +0.011], pairs +0.001 [-0.019, +0.026]
+LightGBM, compact + CheMeleon PCA32 [new paper] (20 seeds): R2c 0.186 [0.045, 0.311]; pairs 0.602 [0.544, 0.685]; minus main (matched seeds 20): R2c +0.008 [-0.021, +0.047], pairs +0.021 [-0.020, +0.059]
+LightGBM, Mordred [new paper] (20 seeds): R2c 0.167 [-0.046, 0.318]; pairs 0.585 [0.537, 0.664]; minus main (matched seeds 20): R2c -0.012 [-0.131, +0.051], pairs +0.005 [-0.037, +0.047]
+MLP, full [new paper] (20 seeds): R2c 0.249 [-0.113, 0.498]; pairs 0.604 [0.559, 0.696]; minus main (matched seeds 20): R2c +0.070 [-0.169, +0.216], pairs +0.023 [-0.013, +0.067]
+MLP, compact [new paper] (20 seeds): R2c 0.173 [-0.082, 0.383]; pairs 0.572 [0.503, 0.670]; minus main (matched seeds 20): R2c -0.006 [-0.133, +0.083], pairs -0.008 [-0.046, +0.025]
+MLP, full, tuned [new paper] (20 seeds): R2c 0.218 [-0.117, 0.458]; pairs 0.584 [0.524, 0.691]; minus main (matched seeds 20): R2c +0.039 [-0.172, +0.175], pairs +0.003 [-0.026, +0.039]
+MLP, compact, tuned [new paper] (20 seeds): R2c 0.169 [-0.089, 0.371]; pairs 0.568 [0.494, 0.672]; minus main (matched seeds 20): R2c -0.009 [-0.128, +0.081], pairs -0.013 [-0.039, +0.013]
+D-MPNN [new paper] (20 seeds): R2c 0.125 [-0.015, 0.240]; pairs 0.532 [0.441, 0.637]; minus main (matched seeds 20): R2c -0.053 [-0.102, -0.004], pairs -0.049 [-0.098, -0.007]
+D-MPNN, tuned [new paper] (20 seeds): R2c 0.125 [-0.018, 0.246]; pairs 0.542 [0.467, 0.644]; minus main (matched seeds 20): R2c -0.054 [-0.100, -0.010], pairs -0.039 [-0.083, -0.002]
+TabPFN, full [new paper] (20 seeds): R2c 0.202 [0.110, 0.282]; pairs 0.632 [0.582, 0.690]; minus main (matched seeds 20): R2c +0.023 [-0.037, +0.102], pairs +0.051 [-0.024, +0.129]
+TabPFN, compact [new paper] (20 seeds): R2c 0.124 [0.016, 0.215]; pairs 0.574 [0.492, 0.677]; minus main (matched seeds 20): R2c -0.055 [-0.107, +0.012], pairs -0.007 [-0.042, +0.024]
+CheMeleon fine-tuned [new paper] (20 seeds): R2c 0.210 [-0.043, 0.401]; pairs 0.561 [0.440, 0.684]; minus main (matched seeds 20): R2c +0.032 [-0.083, +0.117], pairs -0.019 [-0.083, +0.032]

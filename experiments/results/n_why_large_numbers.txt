@@ -1,0 +1,15 @@
+THE 10 TEST PAPERS (n_why_large.py; build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp).
+
+(c) THE 10 TEST PAPERS (cap 99.99; g_main_variance_shares.csv, g_main_papers.csv, headline compact model): share of the within-cell SST, share of the pairs, rows in cells, per-paper R2c, pairs right
+  10.1016/j.corsci.2017.02.011           SST  31.5%  pairs   6.4%    43 rows in cells  R2c +0.369  pairs 0.946
+  10.1260/0263617001493378               SST  18.3%  pairs   4.9%    50 rows in cells  R2c +0.091  pairs 0.605
+  10.1080/01694243.2020.1794357          SST  16.4%  pairs  19.2%   120 rows in cells  R2c +0.086  pairs 0.573
+  10.1002/jhet.3752                      SST  11.6%  pairs  24.6%   144 rows in cells  R2c -0.128  pairs 0.424
+  10.1002/bkcs.10090                     SST   7.4%  pairs   1.9%    28 rows in cells  R2c +0.259  pairs 0.933
+  10.1016/j.jallcom.2018.06.241          SST   5.1%  pairs   5.1%    35 rows in cells  R2c +0.015  pairs 0.551
+  10.1016/j.corsci.2016.02.036           SST   4.1%  pairs  21.7%    76 rows in cells  R2c +0.195  pairs 0.616
+  10.1007/s007060170134                  SST   4.1%  pairs   6.2%    44 rows in cells  R2c +0.046  pairs 0.521
+  10.1134/s1070427209010121              SST   0.8%  pairs   3.5%    33 rows in cells  R2c -0.443  pairs 0.551
+  10.1002/slct.201904320                 SST   0.7%  pairs   6.5%    30 rows in cells  R2c -0.082  pairs 0.516
+  the two largest SST shares together: 49.8%
+  totals of the scored test rows: 684 values, 603 rows in cells, 84 cells, 78 compounds, 2048 pairs (n_why_large_testpapers.csv)

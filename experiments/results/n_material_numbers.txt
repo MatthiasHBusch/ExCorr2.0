@@ -1,0 +1,17 @@
+MATERIAL DESCRIPTION (n_material.py; paper CV over the development rows, 5 folds over paper groups, 20 repetitions; target ip_cap99.99_neg, build f51ccae9a5cf; 95 % bootstrap of papers and repetitions; differences to base+comp paired; an interval end within 0.01 of 0 'touches 0'; the base+comp steel interval is the one of t_cells.py, the same predictions). A cell holds one alloy, so the material input changes R2 inside cells only through its interactions with the molecule. Not run yet: none
+
+  base+comp          steel R2c 0.119 [0.081, 0.160], pairs 0.617, R2 0.217 | nine families R2c 0.073 [0.034, 0.116], pairs 0.572
+  family             steel R2c 0.096 [0.054, 0.140], pairs 0.604, R2 0.200 | nine families R2c 0.051 [0.011, 0.099], pairs 0.570
+  base               steel R2c 0.087 [0.045, 0.132], pairs 0.599, R2 0.195 | nine families R2c 0.039 [-0.001, 0.089], pairs 0.568
+  base+comp_stated   steel R2c 0.121 [0.082, 0.161], pairs 0.619, R2 0.217 | nine families R2c 0.076 [0.037, 0.118], pairs 0.575
+  base+comp_rounded  steel R2c 0.117 [0.080, 0.157], pairs 0.617, R2 0.220 | nine families R2c 0.069 [0.029, 0.114], pairs 0.570
+  family+comp        steel R2c 0.120 [0.081, 0.160], pairs 0.616, R2 0.218 | nine families R2c 0.077 [0.039, 0.118], pairs 0.576
+  none               steel R2c 0.076 [0.032, 0.122], pairs 0.599, R2 0.189 | nine families R2c 0.025 [-0.024, 0.081], pairs 0.557
+  base+block         steel R2c 0.088 [0.046, 0.133], pairs 0.602, R2 0.198 | nine families R2c 0.042 [0.002, 0.091], pairs 0.569
+  family             - base+comp: steel R2c -0.024 [-0.038, -0.009] (touches 0), pairs -0.013 [-0.026, +0.000] (touches 0); nine families R2c -0.021 [-0.036, -0.003] (touches 0), R2 -0.005 [-0.018, +0.008] (touches 0)
+  base               - base+comp: steel R2c -0.032 [-0.049, -0.017] (below 0), pairs -0.018 [-0.034, -0.004] (touches 0); nine families R2c -0.034 [-0.053, -0.012] (below 0), R2 -0.010 [-0.026, +0.006] (touches 0)
+  base+comp_stated   - base+comp: steel R2c +0.002 [-0.004, +0.007] (touches 0), pairs +0.001 [-0.005, +0.008] (touches 0); nine families R2c +0.003 [-0.003, +0.009] (touches 0), R2 -0.002 [-0.007, +0.003] (touches 0)
+  base+comp_rounded  - base+comp: steel R2c -0.002 [-0.008, +0.004] (touches 0), pairs +0.000 [-0.007, +0.008] (touches 0); nine families R2c -0.003 [-0.008, +0.003] (touches 0), R2 +0.001 [-0.004, +0.007] (touches 0)
+  family+comp        - base+comp: steel R2c +0.001 [-0.005, +0.007] (touches 0), pairs -0.001 [-0.009, +0.007] (touches 0); nine families R2c +0.005 [-0.001, +0.011] (touches 0), R2 -0.006 [-0.015, +0.002] (touches 0)
+  none               - base+comp: steel R2c -0.043 [-0.060, -0.027] (below 0), pairs -0.019 [-0.037, -0.003] (touches 0); nine families R2c -0.048 [-0.078, -0.014] (below 0), R2 -0.038 [-0.058, -0.019] (below 0)
+  base+block         - base+comp: steel R2c -0.032 [-0.048, -0.017] (below 0), pairs -0.016 [-0.031, -0.000] (touches 0); nine families R2c -0.031 [-0.048, -0.011] (below 0), R2 -0.002 [-0.018, +0.013] (includes 0)

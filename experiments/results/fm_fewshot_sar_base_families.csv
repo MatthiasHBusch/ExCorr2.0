@@ -1,0 +1,17 @@
+alloy,rows,papers,compounds,base,few_papers
+Ag,81,5,12,Ag,True
+Al,5449,240,812,Al,False
+Co,31,3,3,Co,True
+Cu,5264,330,466,Cu,False
+Fe,41350,1900,3006,Fe,False
+In,24,3,3,In,True
+Li,6,1,1,Li,True
+Mg,2245,58,342,Mg,False
+Mo,7,2,5,Mo,True
+Ni,376,14,33,Ni,False
+Pb,54,6,13,Pb,True
+Sn,77,5,7,Sn,True
+Ti,68,6,11,Ti,True
+V,22,1,6,V,True
+Zn,1007,55,127,Zn,False
+other,3,1,3,other,True

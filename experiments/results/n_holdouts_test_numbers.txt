@@ -1,0 +1,73 @@
+HOLD-OUTS SCORED ON THE 10 STEEL TEST PAPERS (n_holdouts_test.py; build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp; run 2026-12-12 19:41; 20 repetitions per arm, model seeds on the fixed folds of alloy and metal). Frame: all rows (development rows and the rows of the test papers' paper groups); folds of each hold-out drawn over all rows; THE TEST PAPERS ARE IN TRAINING FOLDS (analysis only, nothing is chosen on it). Scored: the 684 test rows, each with the prediction of the model for which it was held out; cells complete and POOLED OVER FOLDS (603 rows in 84 cells, 2048 pairs, 10 papers; the same set as the main result): under the random, compound, scaffold and cluster hold-outs the compounds of one cell can be predicted by different models. Intervals: 95 % bootstrap of the test papers and repetitions (also on fixed folds: papers and model seeds); differences paired on matched repetitions. Time hold-outs left out (2 of the 10 papers after 2020; 4 before 2016).
+Under the random, compound, compound-with-parent, scaffold and Butina-cluster hold-outs the rows of one cell are predicted by different fold models (their level differences enter R2 inside cells; n_holdouts.py scores cell x fold instead, so the ordering of the hold-outs differs from that table).
+
+Main result for comparison (g_main.csv, final fits on the development rows, test papers in no training set): compact [new paper and new compounds] R2c 0.158 [0.002, 0.282], R2 0.134; compact [new paper] R2c 0.179 [0.028, 0.305], R2 0.148
+
+rows at random (random; folds vary)
+  compact model    (20 reps) R2c 0.471 [0.193, 0.715], pairs 0.692 [0.622, 0.761], R2 all test rows 0.719 [0.584, 0.797]
+  conditions only  (20 reps) R2c -0.094 [-0.144, -0.057], pairs 0.430 [0.393, 0.460], R2 all test rows 0.470 [0.226, 0.560]
+  compact - conditions only: R2c +0.565 [+0.311, +0.778] (above 0), pairs +0.262 [+0.195, +0.325] (above 0)
+  compact model minus paper hold-out: R2c +0.322 [+0.113, +0.492] (above 0), pairs +0.123 [+0.015, +0.239] (above 0), R2 +0.613 [+0.387, +0.989] (above 0)
+  conditions only minus paper hold-out: R2c -0.094 [-0.142, -0.053] (below 0), pairs -0.068 [-0.119, -0.031] (below 0), R2 +0.469 [+0.291, +0.659] (above 0)
+
+compound (compound; folds vary)
+  compact model    (20 reps) R2c -0.097 [-0.256, 0.030], pairs 0.518 [0.477, 0.559], R2 all test rows 0.203 [-0.220, 0.547]
+  conditions only  (20 reps) R2c -0.741 [-1.262, -0.260], pairs 0.345 [0.309, 0.388], R2 all test rows -0.268 [-1.192, 0.474]
+  compact - conditions only: R2c +0.644 [+0.101, +1.240] (above 0), pairs +0.172 [+0.123, +0.224] (above 0)
+  compact model minus paper hold-out: R2c -0.247 [-0.365, -0.100] (below 0), pairs -0.051 [-0.134, +0.006] (touches 0), R2 +0.097 [-0.236, +0.691] (includes 0)
+  conditions only minus paper hold-out: R2c -0.742 [-1.258, -0.245] (below 0), pairs -0.152 [-0.214, -0.102] (below 0), R2 -0.268 [-0.993, +0.466] (includes 0)
+
+compound with its parent (compound_parent; folds vary)
+  compact model    (20 reps) R2c -0.087 [-0.270, 0.057], pairs 0.527 [0.475, 0.579], R2 all test rows 0.204 [-0.227, 0.547]
+  conditions only  (20 reps) R2c -0.747 [-1.255, -0.251], pairs 0.342 [0.302, 0.385], R2 all test rows -0.259 [-1.176, 0.483]
+  compact - conditions only: R2c +0.660 [+0.106, +1.279] (above 0), pairs +0.184 [+0.133, +0.243] (above 0)
+  compact model minus paper hold-out: R2c -0.237 [-0.375, -0.095] (below 0), pairs -0.042 [-0.125, +0.007] (touches 0), R2 +0.098 [-0.239, +0.698] (includes 0)
+  conditions only minus paper hold-out: R2c -0.748 [-1.268, -0.232] (below 0), pairs -0.155 [-0.220, -0.106] (below 0), R2 -0.259 [-0.986, +0.491] (includes 0)
+
+scaffold (scaffold; folds vary)
+  compact model    (20 reps) R2c -0.003 [-0.261, 0.197], pairs 0.527 [0.449, 0.637], R2 all test rows 0.288 [0.008, 0.467]
+  conditions only  (20 reps) R2c -0.205 [-0.376, -0.058], pairs 0.375 [0.307, 0.475], R2 all test rows 0.199 [-0.131, 0.434]
+  compact - conditions only: R2c +0.202 [+0.073, +0.275] (above 0), pairs +0.152 [+0.110, +0.192] (above 0)
+  compact model minus paper hold-out: R2c -0.153 [-0.268, -0.065] (below 0), pairs -0.042 [-0.078, -0.010] (below 0), R2 +0.182 [+0.061, +0.442] (above 0)
+  conditions only minus paper hold-out: R2c -0.206 [-0.358, -0.072] (below 0), pairs -0.122 [-0.176, -0.045] (below 0), R2 +0.199 [+0.043, +0.422] (above 0)
+
+Butina cluster (cluster; folds vary)
+  compact model    (20 reps) R2c 0.004 [-0.253, 0.184], pairs 0.533 [0.465, 0.637], R2 all test rows 0.216 [-0.108, 0.408]
+  conditions only  (20 reps) R2c -0.181 [-0.364, -0.056], pairs 0.388 [0.332, 0.476], R2 all test rows 0.125 [-0.236, 0.370]
+  compact - conditions only: R2c +0.184 [+0.069, +0.262] (above 0), pairs +0.145 [+0.106, +0.181] (above 0)
+  compact model minus paper hold-out: R2c -0.146 [-0.284, -0.063] (below 0), pairs -0.036 [-0.065, -0.003] (touches 0), R2 +0.110 [-0.000, +0.314] (touches 0)
+  conditions only minus paper hold-out: R2c -0.181 [-0.341, -0.073] (below 0), pairs -0.110 [-0.152, -0.046] (below 0), R2 +0.125 [+0.019, +0.237] (above 0)
+
+paper (study; folds vary)
+  compact model    (20 reps) R2c 0.149 [-0.004, 0.271], pairs 0.569 [0.490, 0.674], R2 all test rows 0.106 [-0.341, 0.269]
+  conditions only  (20 reps) R2c 0.001 [-0.026, 0.020], pairs 0.497 [0.471, 0.537], R2 all test rows 0.000 [-0.333, 0.187]
+  compact - conditions only: R2c +0.149 [+0.017, +0.251] (above 0), pairs +0.072 [+0.009, +0.144] (touches 0)
+
+paper, test compounds removed (study_newtest; folds vary)
+  compact model    (20 reps) R2c 0.147 [-0.002, 0.262], pairs 0.570 [0.492, 0.669], R2 all test rows 0.110 [-0.328, 0.269]
+  conditions only  (20 reps) R2c -0.001 [-0.025, 0.017], pairs 0.497 [0.473, 0.535], R2 all test rows 0.001 [-0.331, 0.155]
+  compact - conditions only: R2c +0.148 [+0.020, +0.247] (above 0), pairs +0.073 [+0.010, +0.147] (touches 0)
+  compact model minus paper hold-out: R2c -0.002 [-0.025, +0.021] (includes 0), pairs +0.001 [-0.019, +0.019] (includes 0), R2 +0.004 [-0.027, +0.038] (includes 0)
+  conditions only minus paper hold-out: R2c -0.001 [-0.008, +0.004] (touches 0), pairs -0.000 [-0.009, +0.007] (touches 0), R2 +0.001 [-0.064, +0.051] (includes 0)
+
+author group (>= 3 shared) (author3; folds vary)
+  compact model    (20 reps) R2c 0.155 [0.003, 0.274], pairs 0.573 [0.505, 0.673], R2 all test rows 0.115 [-0.327, 0.275]
+  conditions only  (20 reps) R2c -0.003 [-0.026, 0.012], pairs 0.495 [0.474, 0.521], R2 all test rows -0.004 [-0.350, 0.177]
+  compact - conditions only: R2c +0.158 [+0.024, +0.265] (above 0), pairs +0.078 [+0.018, +0.163] (above 0)
+  compact model minus paper hold-out: R2c +0.006 [-0.025, +0.032] (includes 0), pairs +0.004 [-0.018, +0.028] (includes 0), R2 +0.009 [-0.039, +0.054] (includes 0)
+  conditions only minus paper hold-out: R2c -0.004 [-0.015, +0.003] (touches 0), pairs -0.002 [-0.024, +0.008] (touches 0), R2 -0.005 [-0.074, +0.048] (includes 0)
+
+alloy family (alloy; fixed folds)
+  compact model    (20 reps) R2c 0.150 [0.068, 0.209], pairs 0.596 [0.540, 0.666], R2 all test rows -0.066 [-0.662, 0.181]
+  conditions only  (20 reps) R2c -0.011 [-0.030, -0.000], pairs 0.481 [0.456, 0.500], R2 all test rows -0.042 [-0.704, 0.110]
+  compact - conditions only: R2c +0.161 [+0.081, +0.221] (above 0), pairs +0.115 [+0.051, +0.192] (above 0)
+  compact model minus paper hold-out: R2c +0.001 [-0.070, +0.098] (includes 0), pairs +0.027 [-0.039, +0.091] (includes 0), R2 -0.172 [-0.365, -0.025] (below 0)
+  conditions only minus paper hold-out: R2c -0.012 [-0.028, +0.006] (touches 0), pairs -0.016 [-0.054, +0.008] (touches 0), R2 -0.042 [-0.525, +0.174] (includes 0)
+
+base metal (metal; fixed folds)
+  compact model    (20 reps) R2c 0.068 [-0.005, 0.134], pairs 0.595 [0.515, 0.660], R2 all test rows -0.115 [-0.477, 0.108]
+  conditions only  (20 reps) R2c -0.018 [-0.041, -0.002], pairs 0.484 [0.463, 0.501], R2 all test rows -0.047 [-0.461, 0.172]
+  compact - conditions only: R2c +0.086 [+0.003, +0.174] (touches 0), pairs +0.111 [+0.019, +0.196] (above 0)
+  compact model minus paper hold-out: R2c -0.082 [-0.211, +0.098] (includes 0), pairs +0.026 [-0.097, +0.145] (includes 0), R2 -0.221 [-0.447, +0.122] (includes 0)
+  conditions only minus paper hold-out: R2c -0.018 [-0.035, -0.001] (touches 0), pairs -0.013 [-0.052, +0.016] (includes 0), R2 -0.047 [-0.425, +0.276] (includes 0)
+

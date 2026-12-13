@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+experiments/cache/
+.ipynb_checkpoints/
+.env.*
+secrets/
+data/earlier_collections/

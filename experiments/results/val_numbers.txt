@@ -1,0 +1,13 @@
+Intervals: 95 %, 2,000 bootstrap draws; papers and seeds (draws, repetitions) resampled. Differences are PAIRED: matched seeds, the same paper weights and the same seed indices for both arms in every draw; a deterministic baseline is used as is.
+VALIDATION of the molecule description: paper CV on the development rows, reps per arm {'compact': 20, 'compact + CheMeleon PCA32': 20, 'CheMeleon PCA32': 20, 'Mordred': 20, 'compact + Mordred': 20, 'full description (RDKit + Morgan)': 20, 'cell-centred target, compact + context': 20}; steel: {'papers': 867, 'papers_any_row': 1846, 'rows': 39822, 'rows_in_cells': 24198, 'cells': 8512, 'pairs': 31417}
+
+arm: steel R2c [CI], pairs | minus compact (matched reps; papers and reps resampled): R2c [CI], pairs [CI] | other families R2c (copper, Al pooled over 3, Mg, all nine)
+compact                                  R2c 0.119 [0.081, 0.160], pairs 0.617 | copper 0.162, Mg 0.020, Al unalloyed -0.068, nine 0.073
+compact + CheMeleon PCA32                R2c 0.102 [0.065, 0.140], pairs 0.600 | d R2c -0.017 [-0.036, +0.002], d pairs -0.017 [-0.031, -0.004] | copper 0.115, Mg 0.026, Al unalloyed -0.182, nine 0.060
+CheMeleon PCA32                          R2c 0.068 [0.034, 0.105], pairs 0.579 | d R2c -0.051 [-0.078, -0.024], d pairs -0.038 [-0.056, -0.021] | copper 0.086, Mg 0.036, Al unalloyed -0.156, nine 0.040
+Mordred                                  R2c 0.081 [0.033, 0.127], pairs 0.602 | d R2c -0.039 [-0.075, -0.004], d pairs -0.016 [-0.034, +0.001] | copper 0.135, Mg -0.009, Al unalloyed -0.262, nine 0.042
+compact + Mordred                        R2c 0.082 [0.036, 0.128], pairs 0.605 | d R2c -0.037 [-0.073, -0.002], d pairs -0.012 [-0.031, +0.005] | copper 0.150, Mg -0.018, Al unalloyed -0.244, nine 0.044
+full description (RDKit + Morgan)        R2c 0.125 [0.085, 0.167], pairs 0.621 | d R2c +0.006 [-0.019, +0.030], d pairs +0.004 [-0.016, +0.024] | copper 0.151, Mg 0.005, Al unalloyed -0.141, nine 0.075
+cell-centred target, compact + context   R2c 0.060 [0.034, 0.084], pairs 0.576 | d R2c -0.059 [-0.087, -0.033], d pairs -0.041 [-0.062, -0.023] | copper 0.107, Mg 0.108, Al unalloyed 0.047, nine 0.061
+
+DECISION by the fixed rule: no alternative is ahead of the compact description on steel with an interval excluding 0; the compact description stays the main model.

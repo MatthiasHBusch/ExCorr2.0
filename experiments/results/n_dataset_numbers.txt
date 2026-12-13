@@ -1,0 +1,1 @@
+DATASET (n_dataset.py; rows of data.load(), build f51ccae9a5cf): 56,767 values, 4,221 compounds, median IE as printed 77.6 %, 1,430 at or below 0 (1,368 negative), 27 above 99.99 %; share of compounds from one paper 83.8 %; 565 values before 1995, 15 without a year; per metal Fe 42,053, Al 5,449, Cu 5,264, Mg 2,245, Zn 1,007, other 749

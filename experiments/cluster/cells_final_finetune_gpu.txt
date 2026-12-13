@@ -1,0 +1,221 @@
+# fine-tuning dmpnn (cluster/make_cells_final.py, final run 2026-12-09): 220 cells. Comment lines are skipped.
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 0
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 0
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 0
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 0
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 0
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 0
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 0
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 0
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 0
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 0
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 0
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 0
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 0
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 0
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 1
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 1
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 1
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 1
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 1
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 1
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 1
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 1
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 1
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 1
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 1
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 1
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 1
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 1
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 2
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 2
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 2
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 2
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 2
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 2
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 2
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 2
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 2
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 2
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 2
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 2
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 2
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 2
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 3
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 3
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 3
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 3
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 3
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 3
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 3
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 3
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 3
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 3
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 3
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 3
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 3
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 3
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 4
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 4
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 4
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 4
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 4
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 4
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 4
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 4
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 4
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 4
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 4
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 4
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 4
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 4
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 5
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 5
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 5
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 5
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 5
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 5
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 5
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 5
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 5
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 5
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 5
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 5
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 5
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 5
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 6
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 6
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 6
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 6
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 6
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 6
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 6
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 6
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 6
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 6
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 6
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 6
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 6
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 6
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 7
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 7
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 7
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 7
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 7
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 7
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 7
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 7
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 7
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 7
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 7
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 7
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 7
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 7
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 8
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 8
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 8
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 8
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 8
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 8
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 8
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 8
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 8
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 8
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 8
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 8
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 8
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 8
+fm_finetune.py --alloy "Ni" --enc dmpnn --rep 9
+fm_finetune.py --alloy "reinforcing steel" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Al 5xxx" --enc dmpnn --rep 9
+fm_finetune.py --alloy "bronze" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Mg ZE41" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Mg AZ91" --enc dmpnn --rep 9
+fm_finetune.py --alloy "mild steel" --enc dmpnn --rep 9
+fm_finetune.py --alloy "carbon steel" --enc dmpnn --rep 9
+fm_finetune.py --alloy "copper" --enc dmpnn --rep 9
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc dmpnn --rep 9
+fm_finetune.py --alloy "aluminium" --enc dmpnn --rep 9
+fm_finetune.py --alloy "steel (other)" --enc dmpnn --rep 9
+fm_finetune.py --alloy "iron" --enc dmpnn --rep 9
+fm_finetune.py --alloy "stainless steel" --enc dmpnn --rep 9
+fm_finetune.py --alloy "zinc" --enc dmpnn --rep 9
+fm_finetune.py --alloy "brass" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Al 1xxx" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Al 6xxx" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Al alloy (other)" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Al 2xxx" --enc dmpnn --rep 9
+fm_finetune.py --alloy "magnesium" --enc dmpnn --rep 9
+fm_finetune.py --alloy "Mg AZ31" --enc dmpnn --rep 9

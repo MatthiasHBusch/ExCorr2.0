@@ -1,0 +1,391 @@
+# scenarios per alloy family + reference families (cluster/make_cells_final.py, final run 2026-12-09): 390 cells. Comment lines are skipped.
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 10 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 11 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 12 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 13 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 14 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 15 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 16 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 17 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 18 --model sar
+fm_fewshot.py --alloy "mild steel" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "carbon steel" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "pipeline / OCTG steel" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "aluminium" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "steel (other)" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "stainless steel" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "iron" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "Al 6xxx" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "brass" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "Al 1xxx" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "Al alloy (other)" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "magnesium" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "Al 2xxx" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "Mg AZ31" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "cast iron" --by alloy_family --rep 19 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 0 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 1 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 2 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 3 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 4 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 5 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 6 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 7 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 8 --model sar
+fm_fewshot.py --alloy "zinc" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Ni" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "reinforcing steel" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Al 5xxx" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "bronze" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Mg ZE41" --by alloy_family --rep 9 --model sar
+fm_fewshot.py --alloy "Mg AZ91" --by alloy_family --rep 9 --model sar

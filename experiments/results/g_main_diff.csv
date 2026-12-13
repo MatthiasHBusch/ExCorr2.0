@@ -1,0 +1,12 @@
+arm,ref,seeds_arm,seeds_ref,seeds_matched,d_r2c_all,d_r2c_all_lo,d_r2c_all_hi,d_pairs_all,d_pairs_all_lo,d_pairs_all_hi,d_r2c_mp_all,d_r2c_mp_all_lo,d_r2c_mp_all_hi,d_pairs_mp_all,d_pairs_mp_all_lo,d_pairs_mp_all_hi
+compact [new paper and new compounds],conditions only [new paper and new compounds],20,20,20,0.1566,0.027728,0.26568,0.072437,0.015285,0.1407,0.072616,-0.013287,0.16424,0.12399,0.051631,0.2087
+compact [new paper and new compounds],"compact, steel only [new paper and new compounds]",20,20,20,0.00036999,-0.034878,0.054229,-0.0032349,-0.025349,0.015345,0.025037,-0.033927,0.089594,0.0017077,-0.028466,0.030323
+compact [new paper and new compounds],heavy atoms (scaled) [new paper and new compounds],20,1,0,0.1163,-0.050551,0.25664,-0.023535,-0.099848,0.094752,-0.0078863,-0.14479,0.11766,-0.0014077,-0.10009,0.11926
+compact [new paper and new compounds],molar mass (scaled) [new paper and new compounds],20,1,0,0.12375,-0.039601,0.26505,-0.015967,-0.085123,0.10076,0.0058276,-0.13547,0.13176,0.0065298,-0.087995,0.13021
+"compact, steel only [new paper and new compounds]","conditions only, steel only [new paper and new compounds]",20,20,20,0.16521,0.00080344,0.30386,0.081433,0.0095717,0.1752,0.058445,-0.042289,0.15953,0.14684,0.064117,0.24614
+compact [new paper],conditions only [new paper],20,20,20,0.17985,0.053165,0.29353,0.082922,0.02578,0.15024,0.090575,0.00028268,0.18514,0.13156,0.064204,0.21447
+compact [new paper],"compact, steel only [new paper]",20,20,20,0.017133,-0.015372,0.066989,0.0097046,-0.01216,0.02923,0.041221,-0.018975,0.10617,0.0042469,-0.016669,0.023324
+compact [new paper],heavy atoms (scaled) [new paper],20,1,0,0.13713,-0.028807,0.28103,-0.012073,-0.085839,0.099362,0.0097264,-0.1342,0.14187,0.0053764,-0.094236,0.12433
+compact [new paper],molar mass (scaled) [new paper],20,1,0,0.14427,-0.017112,0.2885,-0.0045044,-0.072878,0.10869,0.023298,-0.12064,0.1532,0.013314,-0.082732,0.13604
+"compact, steel only [new paper]","conditions only, steel only [new paper]",20,20,20,0.16601,0.0088438,0.29797,0.079761,0.01589,0.16921,0.057558,-0.056474,0.1614,0.14352,0.06447,0.23751
+compact [new paper and new compounds],compact [new paper],20,20,20,-0.020496,-0.043449,-0.00091781,-0.011462,-0.031902,0.0038855,-0.017462,-0.049218,0.01415,-0.0067841,-0.021981,0.0076355

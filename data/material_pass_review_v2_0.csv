@@ -1,0 +1,17 @@
+sample_id,DOI,BaseMaterial,Alloy,material_check,entry_base,entry_labels,entry_designation,what_the_build_did,reading_proposes
+0680-00,10.1002/maco.201005763,Al,pure,differs,Fe,carbon steel | carbon steel samples machined from commercial reinforcement,,nothing written: the entry has another base metal,BaseMaterial: Al -> Fe
+0820-00,10.1007/s11998-021-00547-0,Fe,Carbon Steel,same,Fe,mild steel | carbon steel,,"nothing written: review article without experiments of its own; the entry is taken from a study it quotes (audit of the reading, E4)",
+0805-00,10.1016/j.apsusc.2022.154871,Fe,Carbon Steel,differs,Cu,Pt-RDE with electroplated Cu layer | Cu-RDE,,nothing written: the entry has another base metal,BaseMaterial: Fe -> Cu
+0325-05,10.1016/j.arabjc.2010.08.017,Al,Al20556 AlSi11MgSr,unclear,Al,Alloy II,20556,entry written (same base metal); Alloy kept,
+0735-00,10.1016/j.bmc.2016.08.069,Fe,Carbon Steel,differs,other,none tested,,nothing written: the entry has another base metal,Alloy: Carbon Steel -> none tested
+0735-01,10.1016/j.bmc.2016.08.069,Fe,Carbon Steel,differs,other,none tested,,nothing written: the entry has another base metal,Alloy: Carbon Steel -> none tested
+0735-02,10.1016/j.bmc.2016.08.069,Fe,Carbon Steel,differs,other,none tested,,nothing written: the entry has another base metal,Alloy: Carbon Steel -> none tested
+0095-00,10.1016/j.cdc.2021.100655,Fe,Carbon Steel,unclear,Fe,mild steel | MS,,entry written (same base metal); Alloy kept,
+0464-00,10.1016/j.corsci.2017.07.011,Mg,AZ91D,unclear,Mg,AZ91,AZ91,entry written (same base metal); Alloy kept,
+0488-01,10.1016/j.corsci.2017.07.011,Cu,,differs,Mg,CP-Mg-220 ppm | CP-Mg-220ppm | CP-Mg-220 | CP 220,,nothing written: the entry has another base metal,BaseMaterial: Cu -> Mg
+0496-05,10.1016/j.electacta.2011.07.077,Mg,MgAlZn,differs,Fe,UNS S32750 | superduplex stainless steel,UNS S32750,nothing written: the entry has another base metal,BaseMaterial: Mg -> Fe
+0681-04,10.1016/j.electacta.2011.07.077,Mg,MgAlZn,differs,Fe,UNS S32750 | superduplex stainless steel,UNS S32750,nothing written: the entry has another base metal,BaseMaterial: Mg -> Fe
+1287-00,10.1016/j.jallcom.2020.155842,Fe,Carbon Steel,unclear,Fe,mild steel | MS,,entry written (same base metal); Alloy kept,
+0262-00,10.1016/j.jscs.2022.101446,Fe,Carbon Steel,differs,Fe,mild steel Q235 | mild steel,Q235,entry written (same base metal); Alloy kept,Alloy: Carbon Steel -> Q235
+0405-00,10.1016/j.porgcoat.2019.04.005,Fe,Carbon Steel,differs,Cu,copper | Cu rod | Cu,,nothing written: the entry has another base metal,BaseMaterial: Fe -> Cu
+0922-17,10.5772/13824,Mg,pigment,differs,Mg,AZ31 magnesium alloy | AZ31,AZ31,entry written (same base metal); Alloy kept,Alloy: pigment -> AZ31

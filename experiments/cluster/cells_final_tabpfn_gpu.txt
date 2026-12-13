@@ -1,0 +1,81 @@
+# TabPFN, final (cluster/make_cells_final.py, final run 2026-12-09): 80 cells. Comment lines are skipped.
+fm_run.py --split final --arm tabpfn --rep 0 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 0 --newcomp
+fm_run.py --split final --arm tabpfn --rep 1 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 1 --newcomp
+fm_run.py --split final --arm tabpfn --rep 2 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 2 --newcomp
+fm_run.py --split final --arm tabpfn --rep 3 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 3 --newcomp
+fm_run.py --split final --arm tabpfn --rep 4 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 4 --newcomp
+fm_run.py --split final --arm tabpfn --rep 5 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 5 --newcomp
+fm_run.py --split final --arm tabpfn --rep 6 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 6 --newcomp
+fm_run.py --split final --arm tabpfn --rep 7 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 7 --newcomp
+fm_run.py --split final --arm tabpfn --rep 8 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 8 --newcomp
+fm_run.py --split final --arm tabpfn --rep 9 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 9 --newcomp
+fm_run.py --split final --arm tabpfn --rep 10 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 10 --newcomp
+fm_run.py --split final --arm tabpfn --rep 11 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 11 --newcomp
+fm_run.py --split final --arm tabpfn --rep 12 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 12 --newcomp
+fm_run.py --split final --arm tabpfn --rep 13 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 13 --newcomp
+fm_run.py --split final --arm tabpfn --rep 14 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 14 --newcomp
+fm_run.py --split final --arm tabpfn --rep 15 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 15 --newcomp
+fm_run.py --split final --arm tabpfn --rep 16 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 16 --newcomp
+fm_run.py --split final --arm tabpfn --rep 17 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 17 --newcomp
+fm_run.py --split final --arm tabpfn --rep 18 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 18 --newcomp
+fm_run.py --split final --arm tabpfn --rep 19 --newcomp
+fm_run.py --split final --arm tabpfn_sar --rep 19 --newcomp
+fm_run.py --split final --arm tabpfn --rep 0
+fm_run.py --split final --arm tabpfn_sar --rep 0
+fm_run.py --split final --arm tabpfn --rep 1
+fm_run.py --split final --arm tabpfn_sar --rep 1
+fm_run.py --split final --arm tabpfn --rep 2
+fm_run.py --split final --arm tabpfn_sar --rep 2
+fm_run.py --split final --arm tabpfn --rep 3
+fm_run.py --split final --arm tabpfn_sar --rep 3
+fm_run.py --split final --arm tabpfn --rep 4
+fm_run.py --split final --arm tabpfn_sar --rep 4
+fm_run.py --split final --arm tabpfn --rep 5
+fm_run.py --split final --arm tabpfn_sar --rep 5
+fm_run.py --split final --arm tabpfn --rep 6
+fm_run.py --split final --arm tabpfn_sar --rep 6
+fm_run.py --split final --arm tabpfn --rep 7
+fm_run.py --split final --arm tabpfn_sar --rep 7
+fm_run.py --split final --arm tabpfn --rep 8
+fm_run.py --split final --arm tabpfn_sar --rep 8
+fm_run.py --split final --arm tabpfn --rep 9
+fm_run.py --split final --arm tabpfn_sar --rep 9
+fm_run.py --split final --arm tabpfn --rep 10
+fm_run.py --split final --arm tabpfn_sar --rep 10
+fm_run.py --split final --arm tabpfn --rep 11
+fm_run.py --split final --arm tabpfn_sar --rep 11
+fm_run.py --split final --arm tabpfn --rep 12
+fm_run.py --split final --arm tabpfn_sar --rep 12
+fm_run.py --split final --arm tabpfn --rep 13
+fm_run.py --split final --arm tabpfn_sar --rep 13
+fm_run.py --split final --arm tabpfn --rep 14
+fm_run.py --split final --arm tabpfn_sar --rep 14
+fm_run.py --split final --arm tabpfn --rep 15
+fm_run.py --split final --arm tabpfn_sar --rep 15
+fm_run.py --split final --arm tabpfn --rep 16
+fm_run.py --split final --arm tabpfn_sar --rep 16
+fm_run.py --split final --arm tabpfn --rep 17
+fm_run.py --split final --arm tabpfn_sar --rep 17
+fm_run.py --split final --arm tabpfn --rep 18
+fm_run.py --split final --arm tabpfn_sar --rep 18
+fm_run.py --split final --arm tabpfn --rep 19
+fm_run.py --split final --arm tabpfn_sar --rep 19

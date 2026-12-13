@@ -1,0 +1,10 @@
+# smoke, CPU, --quick (cluster/make_cells_final.py, final run 2026-12-09): 9 cells. Comment lines are skipped.
+fm_run.py --split final --arm lgbm_sar_tuned --quick --newcomp
+fm_fewshot.py --alloy "copper" --by alloy_family --rep 0 --model sar --quick
+fm_run.py --split cluster --arm lgbm_sar --rep 0 --quick
+fm_run.py --split study --arm lgbm_sar@family --rep 0 --quick
+fm_run.py --split time --arm lgbm_cond --rep 0 --quick
+fm_run.py --split study_newtest --arm lgbm_sar --rep 0 --quick --frame all
+fm_run.py --split compound --arm lgbm_cond --rep 0 --quick --frame all
+fm_run.py --split metal --arm lgbm_sar --rep 0 --quick --frame all
+fm_finetune.py --alloy copper --enc mlp --quick

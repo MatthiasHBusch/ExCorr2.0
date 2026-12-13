@@ -1,0 +1,14 @@
+# Python 3.11. Versions of the environment the results were computed with.
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==26.0.0
+rdkit==2026.3.6
+lightgbm==4.7.0
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.11.2
+torch==2.14.1          # built with CUDA 12.6; a CPU build runs everything except at GPU speed
+tabpfn==9.1.0          # TabPFN arms only; the model weights are obtained separately (see README.md)
+mordredcommunity==2.0.7  # m_mordred.py only (import name: mordred)
+# chemprop==2.0.0 is needed only by m_chemeleon_embed.py and m_chemeleon_graphs.py. It was run in a separate
+# environment; install it there, not here.

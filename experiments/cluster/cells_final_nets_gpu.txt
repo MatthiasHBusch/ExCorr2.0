@@ -1,0 +1,161 @@
+# test-set networks + CheMeleon ft (cluster/make_cells_final.py, final run 2026-12-09): 160 cells. Comment lines are skipped.
+fm_run.py --split final --arm mlp_tuned --rep 0 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 0 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 0 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 0 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 1 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 1 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 1 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 1 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 2 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 2 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 2 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 2 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 3 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 3 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 3 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 3 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 4 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 4 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 4 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 4 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 5 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 5 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 5 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 5 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 6 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 6 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 6 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 6 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 7 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 7 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 7 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 7 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 8 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 8 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 8 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 8 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 9 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 9 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 9 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 9 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 10 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 10 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 10 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 10 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 11 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 11 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 11 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 11 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 12 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 12 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 12 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 12 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 13 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 13 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 13 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 13 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 14 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 14 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 14 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 14 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 15 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 15 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 15 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 15 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 16 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 16 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 16 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 16 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 17 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 17 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 17 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 17 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 18 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 18 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 18 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 18 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 19 --newcomp
+fm_run.py --split final --arm mlp_sar_tuned --rep 19 --newcomp
+fm_run.py --split final --arm dmpnn_tuned --rep 19 --settings 8 --newcomp
+m_chemeleon_ft.py --final --rep 19 --epochs 3 --minutes 240 --newcomp
+fm_run.py --split final --arm mlp_tuned --rep 0
+fm_run.py --split final --arm mlp_sar_tuned --rep 0
+fm_run.py --split final --arm dmpnn_tuned --rep 0 --settings 8
+m_chemeleon_ft.py --final --rep 0 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 1
+fm_run.py --split final --arm mlp_sar_tuned --rep 1
+fm_run.py --split final --arm dmpnn_tuned --rep 1 --settings 8
+m_chemeleon_ft.py --final --rep 1 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 2
+fm_run.py --split final --arm mlp_sar_tuned --rep 2
+fm_run.py --split final --arm dmpnn_tuned --rep 2 --settings 8
+m_chemeleon_ft.py --final --rep 2 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 3
+fm_run.py --split final --arm mlp_sar_tuned --rep 3
+fm_run.py --split final --arm dmpnn_tuned --rep 3 --settings 8
+m_chemeleon_ft.py --final --rep 3 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 4
+fm_run.py --split final --arm mlp_sar_tuned --rep 4
+fm_run.py --split final --arm dmpnn_tuned --rep 4 --settings 8
+m_chemeleon_ft.py --final --rep 4 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 5
+fm_run.py --split final --arm mlp_sar_tuned --rep 5
+fm_run.py --split final --arm dmpnn_tuned --rep 5 --settings 8
+m_chemeleon_ft.py --final --rep 5 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 6
+fm_run.py --split final --arm mlp_sar_tuned --rep 6
+fm_run.py --split final --arm dmpnn_tuned --rep 6 --settings 8
+m_chemeleon_ft.py --final --rep 6 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 7
+fm_run.py --split final --arm mlp_sar_tuned --rep 7
+fm_run.py --split final --arm dmpnn_tuned --rep 7 --settings 8
+m_chemeleon_ft.py --final --rep 7 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 8
+fm_run.py --split final --arm mlp_sar_tuned --rep 8
+fm_run.py --split final --arm dmpnn_tuned --rep 8 --settings 8
+m_chemeleon_ft.py --final --rep 8 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 9
+fm_run.py --split final --arm mlp_sar_tuned --rep 9
+fm_run.py --split final --arm dmpnn_tuned --rep 9 --settings 8
+m_chemeleon_ft.py --final --rep 9 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 10
+fm_run.py --split final --arm mlp_sar_tuned --rep 10
+fm_run.py --split final --arm dmpnn_tuned --rep 10 --settings 8
+m_chemeleon_ft.py --final --rep 10 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 11
+fm_run.py --split final --arm mlp_sar_tuned --rep 11
+fm_run.py --split final --arm dmpnn_tuned --rep 11 --settings 8
+m_chemeleon_ft.py --final --rep 11 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 12
+fm_run.py --split final --arm mlp_sar_tuned --rep 12
+fm_run.py --split final --arm dmpnn_tuned --rep 12 --settings 8
+m_chemeleon_ft.py --final --rep 12 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 13
+fm_run.py --split final --arm mlp_sar_tuned --rep 13
+fm_run.py --split final --arm dmpnn_tuned --rep 13 --settings 8
+m_chemeleon_ft.py --final --rep 13 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 14
+fm_run.py --split final --arm mlp_sar_tuned --rep 14
+fm_run.py --split final --arm dmpnn_tuned --rep 14 --settings 8
+m_chemeleon_ft.py --final --rep 14 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 15
+fm_run.py --split final --arm mlp_sar_tuned --rep 15
+fm_run.py --split final --arm dmpnn_tuned --rep 15 --settings 8
+m_chemeleon_ft.py --final --rep 15 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 16
+fm_run.py --split final --arm mlp_sar_tuned --rep 16
+fm_run.py --split final --arm dmpnn_tuned --rep 16 --settings 8
+m_chemeleon_ft.py --final --rep 16 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 17
+fm_run.py --split final --arm mlp_sar_tuned --rep 17
+fm_run.py --split final --arm dmpnn_tuned --rep 17 --settings 8
+m_chemeleon_ft.py --final --rep 17 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 18
+fm_run.py --split final --arm mlp_sar_tuned --rep 18
+fm_run.py --split final --arm dmpnn_tuned --rep 18 --settings 8
+m_chemeleon_ft.py --final --rep 18 --epochs 3 --minutes 240
+fm_run.py --split final --arm mlp_tuned --rep 19
+fm_run.py --split final --arm mlp_sar_tuned --rep 19
+fm_run.py --split final --arm dmpnn_tuned --rep 19 --settings 8
+m_chemeleon_ft.py --final --rep 19 --epochs 3 --minutes 240

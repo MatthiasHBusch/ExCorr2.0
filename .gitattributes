@@ -1,0 +1,11 @@
+# keep the released files byte for byte (no line-ending conversion)
+data/** -text
+experiments/results/** -text
+experiments/figs/** -text
+corrections/** -text
+protocols/** -text
+build/** -text
+*.parquet binary
+*.zip binary
+*.pdf binary
+*.png binary

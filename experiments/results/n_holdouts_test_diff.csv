@@ -1,0 +1,29 @@
+arm,ref,seeds_arm,seeds_ref,seeds_matched,d_r2c_test,d_r2c_test_lo,d_r2c_test_hi,d_pairs_test,d_pairs_test_lo,d_pairs_test_hi,d_r2_test,d_r2_test_lo,d_r2_test_hi,split,arm_code,vs
+compact model [random],compact model [study],20,20,20,0.32193,0.11347,0.4916,0.12296,0.014675,0.23867,0.61262,0.38689,0.9892,random,lgbm_sar,study
+conditions only [random],conditions only [study],20,20,20,-0.09428,-0.1418,-0.053248,-0.067725,-0.1191,-0.031009,0.46924,0.29095,0.65923,random,lgbm_cond,study
+compact [random],conditions only [random],20,20,20,0.56506,0.31101,0.77779,0.26241,0.1953,0.32476,0.24924,0.11353,0.42918,random,lgbm_sar,lgbm_cond
+compact model [compound],compact model [study],20,20,20,-0.24681,-0.36545,-0.099899,-0.051355,-0.13437,0.0058279,0.096877,-0.23607,0.69102,compound,lgbm_sar,study
+conditions only [compound],conditions only [study],20,20,20,-0.74191,-1.2578,-0.24498,-0.15182,-0.21387,-0.10189,-0.26806,-0.99275,0.46638,compound,lgbm_cond,study
+compact [compound],conditions only [compound],20,20,20,0.64394,0.10115,1.2396,0.17219,0.12265,0.22386,0.47081,0.04448,0.96758,compound,lgbm_sar,lgbm_cond
+compact model [compound_parent],compact model [study],20,20,20,-0.23671,-0.3748,-0.095167,-0.042346,-0.12538,0.0065213,0.097695,-0.23928,0.69823,compound_parent,lgbm_sar,study
+conditions only [compound_parent],conditions only [study],20,20,20,-0.74796,-1.2681,-0.23209,-0.15488,-0.21979,-0.10558,-0.25924,-0.98591,0.49062,compound_parent,lgbm_cond,study
+compact [compound_parent],conditions only [compound_parent],20,20,20,0.6601,0.10618,1.2791,0.18427,0.13349,0.24307,0.4628,0.03846,0.96191,compound_parent,lgbm_sar,lgbm_cond
+compact model [scaffold],compact model [study],20,20,20,-0.15289,-0.2677,-0.0645,-0.042212,-0.078436,-0.010259,0.18172,0.060658,0.44221,scaffold,lgbm_sar,study
+conditions only [scaffold],conditions only [study],20,20,20,-0.20595,-0.35776,-0.071573,-0.12246,-0.1763,-0.044774,0.19862,0.043084,0.42158,scaffold,lgbm_cond,study
+compact [scaffold],conditions only [scaffold],20,20,20,0.20191,0.072662,0.27544,0.15198,0.10991,0.19205,0.088964,0.011209,0.17648,scaffold,lgbm_sar,lgbm_cond
+compact model [cluster],compact model [study],20,20,20,-0.14589,-0.28435,-0.062885,-0.036157,-0.064979,-0.0026798,0.10993,-0.00023736,0.31449,cluster,lgbm_sar,study
+conditions only [cluster],conditions only [study],20,20,20,-0.1814,-0.34113,-0.072619,-0.10961,-0.15158,-0.046136,0.12451,0.019307,0.23716,cluster,lgbm_cond,study
+compact [cluster],conditions only [cluster],20,20,20,0.18435,0.069383,0.26206,0.14518,0.10623,0.18081,0.091284,0.004795,0.18985,cluster,lgbm_sar,lgbm_cond
+compact [study],conditions only [study],20,20,20,0.14885,0.01654,0.25138,0.071729,0.0088393,0.14385,0.10586,-0.11458,0.23213,study,lgbm_sar,lgbm_cond
+compact model [study_newtest],compact model [study],20,20,20,-0.0023703,-0.024586,0.021449,0.0010254,-0.019419,0.019392,0.0038891,-0.027291,0.038091,study_newtest,lgbm_sar,study
+conditions only [study_newtest],conditions only [study],20,20,20,-0.0011622,-0.0079959,0.0041463,-0.00026855,-0.0094549,0.0074786,0.00098656,-0.064116,0.050938,study_newtest,lgbm_cond,study
+compact [study_newtest],conditions only [study_newtest],20,20,20,0.14764,0.020455,0.2475,0.073022,0.0096226,0.14654,0.10877,-0.081942,0.21086,study_newtest,lgbm_sar,lgbm_cond
+compact model [author3],compact model [study],20,20,20,0.0056229,-0.025468,0.032034,0.0036377,-0.017737,0.027789,0.0087639,-0.039371,0.053915,author3,lgbm_sar,study
+conditions only [author3],conditions only [study],20,20,20,-0.0037436,-0.014755,0.0033835,-0.0022095,-0.023565,0.0080282,-0.004603,-0.074044,0.048017,author3,lgbm_cond,study
+compact [author3],conditions only [author3],20,20,20,0.15821,0.023912,0.26541,0.077576,0.017939,0.16294,0.11923,-0.073435,0.22023,author3,lgbm_sar,lgbm_cond
+compact model [alloy],compact model [study],20,20,20,0.0010364,-0.069945,0.098017,0.026514,-0.03905,0.091102,-0.17177,-0.36532,-0.024818,alloy,lgbm_sar,study
+conditions only [alloy],conditions only [study],20,20,20,-0.011544,-0.028004,0.0056526,-0.016357,-0.053847,0.008249,-0.041938,-0.52462,0.1744,alloy,lgbm_cond,study
+compact [alloy],conditions only [alloy],20,20,20,0.16143,0.081229,0.22098,0.1146,0.051349,0.19151,-0.023973,-0.26275,0.30893,alloy,lgbm_sar,lgbm_cond
+compact model [metal],compact model [study],20,20,20,-0.081554,-0.21074,0.098351,0.025574,-0.096943,0.14504,-0.22081,-0.44708,0.12156,metal,lgbm_sar,study
+conditions only [metal],conditions only [study],20,20,20,-0.018415,-0.035246,-0.00063493,-0.013391,-0.051662,0.015707,-0.047138,-0.425,0.27606,metal,lgbm_cond,study
+compact [metal],conditions only [metal],20,20,20,0.085706,0.00345,0.17418,0.11069,0.018535,0.19624,-0.067811,-0.24847,0.19115,metal,lgbm_sar,lgbm_cond

@@ -1,0 +1,7 @@
+block,values (all rows),default filter,experiments,papers (experiments),compounds (experiments),structures (default filter),"main base metals (default filter, share of values)","median IE as printed (experiments, %)"
+"ExCorr 1, rechecked","5,815","4,203","4,193",268,"1,015","1,035","Al 35 %, Fe 30 %, Mg 29 %",57
+added from the ExCorr 1 papers,999,982,981,149,277,278,"Fe 96 %, Cu 2 %, Al 2 %",85
+"CORDATA, read against the papers","3,190","2,651","2,640",100,168,175,"Al 48 %, Fe 35 %, Mg 10 %",69
+mined from the papers of Gong et al.,"51,964","48,319","48,068","2,211","3,217","3,361","Fe 81 %, Cu 10 %, Al 5 %",79
+mined from the literature search,890,885,885,26,370,396,"Mg 47 %, Fe 24 %, Al 14 %",40
+ExCorr 2.0,"62,858","57,040","56,767","2,597","4,221","4,469","Fe 74 %, Al 10 %, Cu 9 %",78

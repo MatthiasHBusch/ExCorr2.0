@@ -1,0 +1,51 @@
+{
+ "build": "f51ccae9a5cf",
+ "target": "ip_cap99.99_neg",
+ "material": "base+comp",
+ "folds": "split.dev_folds(k=5, seed=0)",
+ "selected_on": "R2 inside cells on steel, held-out paper folds of the development rows (split.dev_folds, 5 folds, seed 0), pooled over the folds",
+ "scores": {
+  "dmpnn": {
+   "setting": 6,
+   "r2c_steel": 0.1130334809477469,
+   "pairs_steel": 0.6173409300697075,
+   "setting0_r2c_steel": 0.1011807636040285,
+   "n_settings": 25
+  },
+  "mlp": {
+   "setting": 6,
+   "r2c_steel": 0.1081021955007424,
+   "pairs_steel": 0.6023490466944648,
+   "setting0_r2c_steel": 0.0463927458862667,
+   "n_settings": 25
+  },
+  "mlp_sar": {
+   "setting": 19,
+   "r2c_steel": 0.1041054787839804,
+   "pairs_steel": 0.631759875226788,
+   "setting0_r2c_steel": 0.0874339243505589,
+   "n_settings": 25
+  }
+ },
+ "dmpnn": {
+  "lr": 0.001,
+  "drop": 0.2,
+  "wd": 0.001,
+  "width": 256,
+  "batch": 256
+ },
+ "mlp": {
+  "lr": 0.001,
+  "drop": 0.2,
+  "wd": 0.001,
+  "width": 256,
+  "batch": 256
+ },
+ "mlp_sar": {
+  "lr": 0.001,
+  "drop": 0.4,
+  "wd": 0.001,
+  "width": 256,
+  "batch": 64
+ }
+}

@@ -1,0 +1,57 @@
+MODEL FAMILIES AND DESCRIPTIONS on the 10 steel test papers (n_models.py from g_arms.csv / g_arms_diff.csv; target ip_cap99.99_neg, build f51ccae9a5cf). 95 % bootstrap of papers and seeds; differences to the main model of the same training variant, paired; an interval end within 0.01 of 0 'touches 0'. The main model's interval is the one of g_main (D1).
+
+main model: LightGBM, compact (g_main)
+    new paper and new compounds (20 seeds): R2c 0.158 [0.002, 0.282], pairs 0.569
+    new paper (20 seeds): R2c 0.179 [0.028, 0.305], pairs 0.581
+LightGBM, compact (fm_run)
+    new paper and new compounds (20 seeds): R2c 0.158 [0.006, 0.282], pairs 0.569; minus main R2c +0.000 [+0.000, +0.000] (touches 0), pairs +0.000 [+0.000, +0.000] (touches 0)
+    new paper (20 seeds): R2c 0.179 [0.031, 0.303], pairs 0.581; minus main R2c +0.000 [+0.000, +0.000] (touches 0), pairs +0.000 [+0.000, +0.000] (touches 0)
+LightGBM, full description
+    new paper and new compounds (20 seeds): R2c 0.165 [-0.008, 0.291], pairs 0.571; minus main R2c +0.007 [-0.057, +0.064] (includes 0), pairs +0.002 [-0.020, +0.030] (includes 0)
+    new paper (20 seeds): R2c 0.181 [-0.003, 0.299], pairs 0.587; minus main R2c +0.002 [-0.080, +0.076] (includes 0), pairs +0.006 [-0.026, +0.043] (includes 0)
+LightGBM, compact, tuned
+    new paper and new compounds (20 seeds): R2c 0.159 [0.035, 0.259], pairs 0.583; minus main R2c +0.001 [-0.028, +0.035] (includes 0), pairs +0.014 [-0.007, +0.037] (touches 0)
+    new paper (20 seeds): R2c 0.162 [0.031, 0.268], pairs 0.582; minus main R2c -0.017 [-0.044, +0.011] (includes 0), pairs +0.001 [-0.019, +0.026] (includes 0)
+LightGBM, compact + CheMeleon PCA32
+    new paper and new compounds (20 seeds): R2c 0.162 [0.011, 0.287], pairs 0.582; minus main R2c +0.004 [-0.024, +0.032] (includes 0), pairs +0.013 [-0.018, +0.035] (includes 0)
+    new paper (20 seeds): R2c 0.186 [0.045, 0.311], pairs 0.602; minus main R2c +0.008 [-0.021, +0.047] (includes 0), pairs +0.021 [-0.020, +0.059] (includes 0)
+LightGBM, Mordred
+    new paper and new compounds (20 seeds): R2c 0.154 [-0.015, 0.275], pairs 0.583; minus main R2c -0.004 [-0.098, +0.071] (includes 0), pairs +0.014 [-0.028, +0.064] (includes 0)
+    new paper (20 seeds): R2c 0.167 [-0.046, 0.318], pairs 0.585; minus main R2c -0.012 [-0.131, +0.051] (includes 0), pairs +0.005 [-0.037, +0.047] (includes 0)
+MLP, full
+    new paper and new compounds (20 seeds): R2c 0.135 [-0.140, 0.302], pairs 0.565; minus main R2c -0.023 [-0.176, +0.096] (includes 0), pairs -0.004 [-0.030, +0.026] (includes 0)
+    new paper (20 seeds): R2c 0.249 [-0.113, 0.498], pairs 0.604; minus main R2c +0.070 [-0.169, +0.216] (includes 0), pairs +0.023 [-0.013, +0.067] (includes 0)
+MLP, compact
+    new paper and new compounds (20 seeds): R2c 0.150 [-0.068, 0.320], pairs 0.571; minus main R2c -0.008 [-0.105, +0.059] (includes 0), pairs +0.002 [-0.034, +0.027] (includes 0)
+    new paper (20 seeds): R2c 0.173 [-0.082, 0.383], pairs 0.572; minus main R2c -0.006 [-0.133, +0.083] (includes 0), pairs -0.008 [-0.046, +0.025] (includes 0)
+MLP, full, tuned
+    new paper and new compounds (20 seeds): R2c 0.141 [-0.133, 0.312], pairs 0.582; minus main R2c -0.017 [-0.172, +0.089] (includes 0), pairs +0.013 [-0.013, +0.047] (includes 0)
+    new paper (20 seeds): R2c 0.218 [-0.117, 0.458], pairs 0.584; minus main R2c +0.039 [-0.172, +0.175] (includes 0), pairs +0.003 [-0.026, +0.039] (includes 0)
+MLP, compact, tuned
+    new paper and new compounds (20 seeds): R2c 0.150 [-0.085, 0.338], pairs 0.563; minus main R2c -0.008 [-0.115, +0.068] (includes 0), pairs -0.006 [-0.033, +0.019] (includes 0)
+    new paper (20 seeds): R2c 0.169 [-0.089, 0.371], pairs 0.568; minus main R2c -0.009 [-0.128, +0.081] (includes 0), pairs -0.013 [-0.039, +0.013] (includes 0)
+D-MPNN
+    new paper and new compounds (20 seeds): R2c 0.116 [-0.026, 0.230], pairs 0.516; minus main R2c -0.042 [-0.100, +0.012] (includes 0), pairs -0.053 [-0.098, -0.015] (below 0)
+    new paper (20 seeds): R2c 0.125 [-0.015, 0.240], pairs 0.532; minus main R2c -0.053 [-0.102, -0.004] (touches 0), pairs -0.049 [-0.098, -0.007] (touches 0)
+D-MPNN, tuned
+    new paper and new compounds (20 seeds): R2c 0.114 [-0.060, 0.249], pairs 0.509; minus main R2c -0.044 [-0.104, +0.006] (touches 0), pairs -0.060 [-0.102, -0.021] (below 0)
+    new paper (20 seeds): R2c 0.125 [-0.018, 0.246], pairs 0.542; minus main R2c -0.054 [-0.100, -0.010] (below 0), pairs -0.039 [-0.083, -0.002] (touches 0)
+TabPFN, full
+    new paper and new compounds (20 seeds): R2c 0.169 [0.108, 0.216], pairs 0.631; minus main R2c +0.011 [-0.073, +0.122] (includes 0), pairs +0.062 [-0.014, +0.134] (includes 0)
+    new paper (20 seeds): R2c 0.202 [0.110, 0.282], pairs 0.632; minus main R2c +0.023 [-0.037, +0.102] (includes 0), pairs +0.051 [-0.024, +0.129] (includes 0)
+TabPFN, compact
+    new paper and new compounds (20 seeds): R2c 0.114 [0.029, 0.182], pairs 0.579; minus main R2c -0.044 [-0.112, +0.038] (includes 0), pairs +0.010 [-0.029, +0.037] (includes 0)
+    new paper (20 seeds): R2c 0.124 [0.016, 0.215], pairs 0.574; minus main R2c -0.055 [-0.107, +0.012] (includes 0), pairs -0.007 [-0.042, +0.024] (includes 0)
+CheMeleon fine-tuned
+    new paper and new compounds (20 seeds): R2c 0.153 [-0.122, 0.328], pairs 0.546; minus main R2c -0.005 [-0.151, +0.083] (includes 0), pairs -0.023 [-0.097, +0.039] (includes 0)
+    new paper (20 seeds): R2c 0.210 [-0.043, 0.401], pairs 0.561; minus main R2c +0.032 [-0.083, +0.117] (includes 0), pairs -0.019 [-0.083, +0.032] (includes 0)
+
+VALIDATION OF THE MOLECULE DESCRIPTION (val_desc.py; paper CV over the development rows, 5 folds over paper groups, 20 repetitions; scored inside cells; 95 % bootstrap of papers and repetitions; differences to the compact description paired). Rule fixed before the runs: the compact description stays unless an alternative is ahead on steel with a 95 % interval of the paired difference that excludes 0.
+  compact                                  steel R2c 0.119 [0.081, 0.160], pairs 0.617; nine families R2c 0.073
+  compact + CheMeleon PCA32                steel R2c 0.102 [0.065, 0.140], pairs 0.600; nine families R2c 0.060; minus compact R2c -0.017 [-0.036, +0.002] (touches 0)
+  CheMeleon PCA32                          steel R2c 0.068 [0.034, 0.105], pairs 0.579; nine families R2c 0.040; minus compact R2c -0.051 [-0.078, -0.024] (below 0)
+  Mordred                                  steel R2c 0.081 [0.033, 0.127], pairs 0.602; nine families R2c 0.042; minus compact R2c -0.039 [-0.075, -0.004] (touches 0)
+  compact + Mordred                        steel R2c 0.082 [0.036, 0.128], pairs 0.605; nine families R2c 0.044; minus compact R2c -0.037 [-0.073, -0.002] (touches 0)
+  full description (RDKit + Morgan)        steel R2c 0.125 [0.085, 0.167], pairs 0.621; nine families R2c 0.075; minus compact R2c +0.006 [-0.019, +0.030] (includes 0)
+  cell-centred target, compact + context   steel R2c 0.060 [0.034, 0.084], pairs 0.576; nine families R2c 0.061; minus compact R2c -0.059 [-0.087, -0.033] (below 0)
+  Decision: the compact description stays (no alternative ahead with an interval above 0)

@@ -1,0 +1,441 @@
+# fine-tuning mlp / mlp_sar (cluster/make_cells_final.py, final run 2026-12-09): 440 cells. Comment lines are skipped.
+fm_finetune.py --alloy "Ni" --enc mlp --rep 0
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 0
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 0
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "bronze" --enc mlp --rep 0
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 0
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 0
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 0
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 0
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "copper" --enc mlp --rep 0
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 0
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 0
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 0
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "iron" --enc mlp --rep 0
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 0
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "zinc" --enc mlp --rep 0
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "brass" --enc mlp --rep 0
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 0
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 0
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 0
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 0
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 0
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 0
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 0
+fm_finetune.py --alloy "Ni" --enc mlp --rep 1
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 1
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 1
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "bronze" --enc mlp --rep 1
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 1
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 1
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 1
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 1
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "copper" --enc mlp --rep 1
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 1
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 1
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 1
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "iron" --enc mlp --rep 1
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 1
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "zinc" --enc mlp --rep 1
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "brass" --enc mlp --rep 1
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 1
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 1
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 1
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 1
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 1
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 1
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 1
+fm_finetune.py --alloy "Ni" --enc mlp --rep 2
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 2
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 2
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "bronze" --enc mlp --rep 2
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 2
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 2
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 2
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 2
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "copper" --enc mlp --rep 2
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 2
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 2
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 2
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "iron" --enc mlp --rep 2
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 2
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "zinc" --enc mlp --rep 2
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "brass" --enc mlp --rep 2
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 2
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 2
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 2
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 2
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 2
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 2
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 2
+fm_finetune.py --alloy "Ni" --enc mlp --rep 3
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 3
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 3
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "bronze" --enc mlp --rep 3
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 3
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 3
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 3
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 3
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "copper" --enc mlp --rep 3
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 3
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 3
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 3
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "iron" --enc mlp --rep 3
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 3
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "zinc" --enc mlp --rep 3
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "brass" --enc mlp --rep 3
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 3
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 3
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 3
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 3
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 3
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 3
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 3
+fm_finetune.py --alloy "Ni" --enc mlp --rep 4
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 4
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 4
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "bronze" --enc mlp --rep 4
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 4
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 4
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 4
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 4
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "copper" --enc mlp --rep 4
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 4
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 4
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 4
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "iron" --enc mlp --rep 4
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 4
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "zinc" --enc mlp --rep 4
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "brass" --enc mlp --rep 4
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 4
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 4
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 4
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 4
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 4
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 4
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 4
+fm_finetune.py --alloy "Ni" --enc mlp --rep 5
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 5
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 5
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "bronze" --enc mlp --rep 5
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 5
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 5
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 5
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 5
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "copper" --enc mlp --rep 5
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 5
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 5
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 5
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "iron" --enc mlp --rep 5
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 5
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "zinc" --enc mlp --rep 5
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "brass" --enc mlp --rep 5
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 5
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 5
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 5
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 5
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 5
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 5
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 5
+fm_finetune.py --alloy "Ni" --enc mlp --rep 6
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 6
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 6
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "bronze" --enc mlp --rep 6
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 6
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 6
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 6
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 6
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "copper" --enc mlp --rep 6
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 6
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 6
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 6
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "iron" --enc mlp --rep 6
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 6
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "zinc" --enc mlp --rep 6
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "brass" --enc mlp --rep 6
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 6
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 6
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 6
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 6
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 6
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 6
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 6
+fm_finetune.py --alloy "Ni" --enc mlp --rep 7
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 7
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 7
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "bronze" --enc mlp --rep 7
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 7
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 7
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 7
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 7
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "copper" --enc mlp --rep 7
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 7
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 7
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 7
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "iron" --enc mlp --rep 7
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 7
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "zinc" --enc mlp --rep 7
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "brass" --enc mlp --rep 7
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 7
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 7
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 7
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 7
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 7
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 7
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 7
+fm_finetune.py --alloy "Ni" --enc mlp --rep 8
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 8
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 8
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "bronze" --enc mlp --rep 8
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 8
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 8
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 8
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 8
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "copper" --enc mlp --rep 8
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 8
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 8
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 8
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "iron" --enc mlp --rep 8
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 8
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "zinc" --enc mlp --rep 8
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "brass" --enc mlp --rep 8
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 8
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 8
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 8
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 8
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 8
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 8
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 8
+fm_finetune.py --alloy "Ni" --enc mlp --rep 9
+fm_finetune.py --alloy "Ni" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "reinforcing steel" --enc mlp --rep 9
+fm_finetune.py --alloy "reinforcing steel" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Al 5xxx" --enc mlp --rep 9
+fm_finetune.py --alloy "Al 5xxx" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "bronze" --enc mlp --rep 9
+fm_finetune.py --alloy "bronze" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Mg ZE41" --enc mlp --rep 9
+fm_finetune.py --alloy "Mg ZE41" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Mg AZ91" --enc mlp --rep 9
+fm_finetune.py --alloy "Mg AZ91" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "mild steel" --enc mlp --rep 9
+fm_finetune.py --alloy "mild steel" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "carbon steel" --enc mlp --rep 9
+fm_finetune.py --alloy "carbon steel" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "copper" --enc mlp --rep 9
+fm_finetune.py --alloy "copper" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp --rep 9
+fm_finetune.py --alloy "pipeline / OCTG steel" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "aluminium" --enc mlp --rep 9
+fm_finetune.py --alloy "aluminium" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "steel (other)" --enc mlp --rep 9
+fm_finetune.py --alloy "steel (other)" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "iron" --enc mlp --rep 9
+fm_finetune.py --alloy "iron" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "stainless steel" --enc mlp --rep 9
+fm_finetune.py --alloy "stainless steel" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "zinc" --enc mlp --rep 9
+fm_finetune.py --alloy "zinc" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "brass" --enc mlp --rep 9
+fm_finetune.py --alloy "brass" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Al 1xxx" --enc mlp --rep 9
+fm_finetune.py --alloy "Al 1xxx" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Al 6xxx" --enc mlp --rep 9
+fm_finetune.py --alloy "Al 6xxx" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp --rep 9
+fm_finetune.py --alloy "Al alloy (other)" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Al 2xxx" --enc mlp --rep 9
+fm_finetune.py --alloy "Al 2xxx" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "magnesium" --enc mlp --rep 9
+fm_finetune.py --alloy "magnesium" --enc mlp_sar --rep 9
+fm_finetune.py --alloy "Mg AZ31" --enc mlp --rep 9
+fm_finetune.py --alloy "Mg AZ31" --enc mlp_sar --rep 9

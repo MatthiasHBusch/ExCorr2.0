@@ -1,0 +1,657 @@
+NUMBERS of the manuscript (text_numbers.py), build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp. Each block is copied from the file named in its head.
+names in the manuscript: 'new paper and new compounds' = paper split; 'new paper' = paper split with the test compounds kept (appendix only)
+
+====================================================================================================
+Dataset  [n_dataset_numbers.txt; n_dataset.py]
+====================================================================================================
+DATASET (n_dataset.py; rows of data.load(), build f51ccae9a5cf): 56,767 values, 4,221 compounds, median IE as printed 77.6 %, 1,430 at or below 0 (1,368 negative), 27 above 99.99 %; share of compounds from one paper 83.8 %; 565 values before 1995, 15 without a year; per metal Fe 42,053, Al 5,449, Cu 5,264, Mg 2,245, Zn 1,007, other 749
+
+====================================================================================================
+Dataset statistics by level  [s1_stats.txt; s1_stats.py]
+====================================================================================================
+# build f51ccae9a5cf (../data/excorr_v2_0.parquet); data.py fa6669b9869a (modified 2026-12-02 18:19); models.py 3eec5800e2c1 (modified 2026-11-27 20:14); run 2026-12-12 19:56
+levels: {'value_ok': 'column value_ok of the build', 'default_filter': 'column default_filter of the build (new meaning)', 'compound': 'compound_key', 'repeats': 'column repeats_values_of of the build'}
+[experiments] 56767 values, 2597 papers (2588 with a DOI), 4221 compounds, 4469 structures counted without stereo marks (4510 with the stereo forms apart), 2018 scaffold groups; IE median 78; 74 % on iron, 57 % in HCl; negative IE as printed 1368
+[default_filter] 57040 values, 2602 papers (2593 with a DOI), 4221 compounds, 4469 structures counted without stereo marks (4510 with the stereo forms apart), 2031 scaffold groups; IE median 78; 74 % on iron, 57 % in HCl; negative IE as printed 1372
+[value_ok] 58723 values, 2748 papers (2739 with a DOI), 4316 compounds, 4577 structures counted without stereo marks (4618 with the stereo forms apart), 2074 scaffold groups; IE median 78; 73 % on iron, 56 % in HCl; negative IE as printed 1408
+
+====================================================================================================
+Results 1: earlier collections and learning curve (steel test set)  [n_results1_numbers.txt; n_results1.py]
+====================================================================================================
+RESULTS 1, value of the dataset, steel test set (10 papers; n_results1.py from g_compare.csv, g_compare_diff.csv, g_curve.csv, g_main.csv; target ip_cap99.99_neg, build f51ccae9a5cf). 95 % bootstrap of papers and seeds; differences ExCorr 2.0 minus arm paired. Reading: an interval end within 0.01 of 0 'touches 0' (the spread of an interval end over bootstrap seeds). Headline = new paper and new compounds.
+
+References: main model (ExCorr 2.0, compact) R2c headline 0.158 [0.002, 0.282], pairs 0.569; new paper 0.179 [0.028, 0.305], pairs 0.581. Conditions only: headline R2c 0.001, pairs 0.497; new paper -0.001, 0.498.
+
+ExCorr 1
+  released: kept           headline R2c 0.028 [-0.048, 0.076], pairs 0.548 | new paper R2c 0.036 [-0.050, 0.084], pairs 0.549
+    ExCorr 2.0 - this: headline R2c +0.130 [+0.022, +0.233] (above 0), pairs +0.021 [-0.018, +0.092] (includes 0) | new paper R2c +0.143 [+0.027, +0.255] (above 0), pairs +0.032 [-0.004, +0.095] (touches 0)
+  v1                       headline R2c 0.042 [-0.067, 0.106], pairs 0.534 | new paper R2c 0.042 [-0.083, 0.110], pairs 0.535
+    ExCorr 2.0 - this: headline R2c +0.116 [+0.003, +0.213] (touches 0), pairs +0.035 [+0.000, +0.080] (touches 0) | new paper R2c +0.137 [+0.032, +0.228] (above 0), pairs +0.045 [+0.013, +0.082] (above 0)
+  v2                       headline R2c 0.158 [0.006, 0.283], pairs 0.569 | new paper R2c 0.179 [0.031, 0.305], pairs 0.581
+  released                 headline R2c 0.028 [-0.117, 0.107], pairs 0.531 | new paper R2c 0.002 [-0.156, 0.100], pairs 0.517
+    ExCorr 2.0 - this: headline R2c +0.130 [+0.015, +0.226] (above 0), pairs +0.039 [-0.004, +0.084] (touches 0) | new paper R2c +0.177 [+0.026, +0.293] (above 0), pairs +0.063 [+0.007, +0.125] (touches 0)
+
+CORDATA
+  pairs: as published      headline R2c 0.034 [-0.127, 0.150], pairs 0.505 | new paper R2c 0.052 [-0.148, 0.207], pairs 0.504
+    ExCorr 2.0 - this: headline R2c +0.124 [+0.059, +0.200] (above 0), pairs +0.064 [+0.023, +0.110] (above 0) | new paper R2c +0.127 [+0.077, +0.207] (above 0), pairs +0.077 [+0.043, +0.115] (above 0)
+  pairs: corrected         headline R2c 0.017 [-0.114, 0.118], pairs 0.487 | new paper R2c 0.022 [-0.137, 0.137], pairs 0.495
+    ExCorr 2.0 - this: headline R2c +0.141 [+0.024, +0.234] (above 0), pairs +0.082 [+0.033, +0.134] (above 0) | new paper R2c +0.157 [+0.051, +0.252] (above 0), pairs +0.086 [+0.029, +0.144] (above 0)
+  v2                       headline R2c 0.158 [0.006, 0.284], pairs 0.569 | new paper R2c 0.179 [0.031, 0.306], pairs 0.581
+  cordata, all             headline R2c -0.033 [-0.187, 0.068], pairs 0.478 | new paper R2c -0.026 [-0.219, 0.107], pairs 0.482
+    ExCorr 2.0 - this: headline R2c +0.191 [+0.088, +0.292] (above 0), pairs +0.091 [+0.047, +0.145] (above 0) | new paper R2c +0.204 [+0.110, +0.300] (above 0), pairs +0.098 [+0.057, +0.141] (above 0)
+
+Gong et al.
+  pairs: as published      headline R2c 0.039 [-0.036, 0.096], pairs 0.563 | new paper R2c 0.039 [-0.031, 0.095], pairs 0.572
+    ExCorr 2.0 - this: headline R2c +0.121 [+0.008, +0.219] (touches 0), pairs +0.009 [-0.027, +0.060] (includes 0) | new paper R2c +0.139 [+0.031, +0.228] (above 0), pairs +0.008 [-0.037, +0.070] (includes 0)
+  pairs: corrected         headline R2c 0.098 [-0.022, 0.178], pairs 0.576 | new paper R2c 0.084 [-0.045, 0.172], pairs 0.565
+    ExCorr 2.0 - this: headline R2c +0.062 [-0.018, +0.132] (includes 0), pairs -0.004 [-0.049, +0.044] (includes 0) | new paper R2c +0.094 [+0.027, +0.165] (above 0), pairs +0.016 [-0.030, +0.072] (includes 0)
+  v2                       headline R2c 0.161 [0.000, 0.292], pairs 0.572 | new paper R2c 0.179 [0.031, 0.306], pairs 0.581
+  mendeley, all papers     headline R2c 0.039 [-0.035, 0.094], pairs 0.556 | new paper R2c 0.051 [-0.025, 0.105], pairs 0.559
+    ExCorr 2.0 - this: headline R2c +0.122 [+0.009, +0.229] (touches 0), pairs +0.016 [-0.014, +0.073] (includes 0) | new paper R2c +0.127 [+0.021, +0.229] (above 0), pairs +0.021 [-0.010, +0.080] (touches 0)
+
+Learning curve (D4; share of the 2,558 development paper groups, 20 nested draws; R2c [95 %], pairs):
+  new paper and new compounds: 0.05: 0.035 [-0.048, 0.089] / 0.555; 0.1: 0.059 [-0.024, 0.122] / 0.552; 0.2: 0.084 [-0.019, 0.163] / 0.565; 0.3: 0.092 [-0.034, 0.199] / 0.563; 0.5: 0.119 [-0.016, 0.228] / 0.571; 0.7: 0.145 [0.006, 0.258] / 0.574; 1: 0.158 [0.006, 0.282] / 0.569
+  new paper: 0.05: 0.027 [-0.055, 0.079] / 0.547; 0.1: 0.069 [-0.018, 0.134] / 0.555; 0.2: 0.090 [-0.026, 0.180] / 0.561; 0.3: 0.106 [-0.013, 0.201] / 0.568; 0.5: 0.132 [-0.008, 0.251] / 0.572; 0.7: 0.148 [0.007, 0.265] / 0.577; 1: 0.179 [0.031, 0.305] / 0.581
+  The course over the size is the result; steps between shares are not tested (headline minus new paper at each share: g_numbers.txt D4, every interval includes 0).
+
+====================================================================================================
+Main model and references (steel test set)  [g_numbers.txt, section D1; g_main.py]
+====================================================================================================
+## D1 main model and baselines (g_main.py)
+test set: {'papers': 10, 'papers_any_row': 10, 'rows': 684, 'rows_in_cells': 603, 'cells': 84, 'pairs': 2048}; training: new paper 56064 rows, new paper and new compounds 55622 rows (442 rows of the test compounds removed); test rows of compounds seen in development 171
+HEADLINE: [new paper and new compounds]; comparison: [new paper].
+slopes of the size baselines (IP per unit, fitted inside the cells of the training rows of each variant): heavy atoms [new paper and new compounds] 0.009634, heavy atoms [new paper] 0.00952, molar mass [new paper and new compounds] 0.0006236, molar mass [new paper] 0.0006228
+
+Share of the test set's within-cell variance (SST inside cells, IP scale, cap 99.99) and of its pairs per test paper (all 10, largest first; g_main_variance_shares.csv); pooled R2 inside cells and pair shares lean on the first ones:
+  10.1016/j.corsci.2017.02.011: SST 31.5%, pairs 6.4%, 43 rows in cells, accelerator rows 4 (min IE -15 %)
+  10.1260/0263617001493378: SST 18.3%, pairs 4.9%, 50 rows in cells, accelerator rows 0 (min IE 10 %)
+  10.1080/01694243.2020.1794357: SST 16.4%, pairs 19.2%, 120 rows in cells, accelerator rows 0 (min IE 24 %)
+  10.1002/jhet.3752: SST 11.6%, pairs 24.6%, 144 rows in cells, accelerator rows 0 (min IE 35 %)
+  10.1002/bkcs.10090: SST 7.4%, pairs 1.9%, 28 rows in cells, accelerator rows 0 (min IE 26 %)
+  10.1016/j.jallcom.2018.06.241: SST 5.1%, pairs 5.1%, 35 rows in cells, accelerator rows 9 (min IE -194 %)
+  10.1016/j.corsci.2016.02.036: SST 4.1%, pairs 21.7%, 76 rows in cells, accelerator rows 0 (min IE 12 %)
+  10.1007/s007060170134: SST 4.1%, pairs 6.2%, 44 rows in cells, accelerator rows 0 (min IE 11 %)
+  10.1134/s1070427209010121: SST 0.8%, pairs 3.5%, 33 rows in cells, accelerator rows 0 (min IE 4 %)
+  10.1002/slct.201904320: SST 0.7%, pairs 6.5%, 30 rows in cells, accelerator rows 0 (min IE 23 %)
+
+compact [new paper and new compounds] (20 seeds)
+    R2 inside cells: all 0.158 [0.002, 0.282]
+    pairs right: all 0.569 [0.493, 0.676]
+    mean over papers: all R2c 0.041 pairs 0.624
+    extras (all test rows): R2 with level 0.134, MAE 0.381 IP, 20.0 IE points
+conditions only [new paper and new compounds] (20 seeds)
+    R2 inside cells: all 0.001 [-0.025, 0.020]
+    pairs right: all 0.497 [0.465, 0.547]
+    mean over papers: all R2c -0.032 pairs 0.500
+    extras (all test rows): R2 with level 0.020, MAE 0.406 IP, 21.3 IE points
+compact, steel only [new paper and new compounds] (20 seeds)
+    R2 inside cells: all 0.158 [-0.027, 0.304]
+    pairs right: all 0.572 [0.491, 0.681]
+    mean over papers: all R2c 0.016 pairs 0.622
+    extras (all test rows): R2 with level 0.181, MAE 0.369 IP, 19.2 IE points
+conditions only, steel only [new paper and new compounds] (20 seeds)
+    R2 inside cells: all -0.008 [-0.030, 0.004]
+    pairs right: all 0.491 [0.463, 0.519]
+    mean over papers: all R2c -0.043 pairs 0.475
+    extras (all test rows): R2 with level 0.050, MAE 0.398 IP, 20.7 IE points
+compact [new paper] (20 seeds)
+    R2 inside cells: all 0.179 [0.028, 0.305]
+    pairs right: all 0.581 [0.510, 0.681]
+    mean over papers: all R2c 0.058 pairs 0.630
+    extras (all test rows): R2 with level 0.148, MAE 0.378 IP, 19.9 IE points
+conditions only [new paper] (20 seeds)
+    R2 inside cells: all -0.001 [-0.028, 0.014]
+    pairs right: all 0.498 [0.468, 0.543]
+    mean over papers: all R2c -0.032 pairs 0.499
+    extras (all test rows): R2 with level 0.020, MAE 0.400 IP, 21.0 IE points
+compact, steel only [new paper] (20 seeds)
+    R2 inside cells: all 0.161 [-0.021, 0.303]
+    pairs right: all 0.571 [0.492, 0.679]
+    mean over papers: all R2c 0.017 pairs 0.626
+    extras (all test rows): R2 with level 0.181, MAE 0.368 IP, 19.1 IE points
+conditions only, steel only [new paper] (20 seeds)
+    R2 inside cells: all -0.005 [-0.028, 0.010]
+    pairs right: all 0.491 [0.465, 0.525]
+    mean over papers: all R2c -0.041 pairs 0.483
+    extras (all test rows): R2 with level 0.039, MAE 0.395 IP, 20.4 IE points
+heavy atoms (scaled) [new paper and new compounds] (1 seeds)
+    R2 inside cells: all 0.042 [0.017, 0.086]
+    pairs right: all 0.593 [0.543, 0.651]
+    mean over papers: all R2c 0.049 pairs 0.625
+    extras (all test rows): R2 with level -1.450, MAE 0.626 IP, 47.1 IE points
+heavy atoms (scaled) [new paper] (1 seeds)
+    R2 inside cells: all 0.041 [0.017, 0.086]
+    pairs right: all 0.593 [0.543, 0.651]
+    mean over papers: all R2c 0.049 pairs 0.625
+    extras (all test rows): R2 with level -1.457, MAE 0.628 IP, 47.4 IE points
+heavy atoms (raw) (1 seeds)
+    R2 inside cells: all nan [nan, nan]
+    pairs right: all 0.593 [0.543, 0.651]
+    mean over papers: all R2c nan pairs 0.625
+    extras (all test rows): R2 with level nan, MAE nan IP, nan IE points
+molar mass (scaled) [new paper and new compounds] (1 seeds)
+    R2 inside cells: all 0.034 [0.013, 0.072]
+    pairs right: all 0.585 [0.531, 0.646]
+    mean over papers: all R2c 0.035 pairs 0.617
+    extras (all test rows): R2 with level -1.508, MAE 0.638 IP, 48.9 IE points
+molar mass (scaled) [new paper] (1 seeds)
+    R2 inside cells: all 0.034 [0.013, 0.072]
+    pairs right: all 0.585 [0.531, 0.646]
+    mean over papers: all R2c 0.035 pairs 0.617
+    extras (all test rows): R2 with level -1.508, MAE 0.638 IP, 48.9 IE points
+molar mass (raw) (1 seeds)
+    R2 inside cells: all nan [nan, nan]
+    pairs right: all 0.585 [0.531, 0.646]
+    mean over papers: all R2c nan pairs 0.617
+    extras (all test rows): R2 with level nan, MAE nan IP, nan IE points
+
+Paired differences (matched seeds; 95 % bootstrap of papers and seeds; baselines are deterministic):
+compact [new paper and new compounds] - conditions only [new paper and new compounds] (seeds 20 / 20): r2c +0.157 [+0.028, +0.266]; pairs +0.072 [+0.015, +0.141]
+compact [new paper and new compounds] - compact, steel only [new paper and new compounds] (seeds 20 / 20): r2c +0.000 [-0.035, +0.054]; pairs -0.003 [-0.025, +0.015]
+compact [new paper and new compounds] - heavy atoms (scaled) [new paper and new compounds] (seeds 20 / 1): r2c +0.116 [-0.051, +0.257]; pairs -0.024 [-0.100, +0.095]
+compact [new paper and new compounds] - molar mass (scaled) [new paper and new compounds] (seeds 20 / 1): r2c +0.124 [-0.040, +0.265]; pairs -0.016 [-0.085, +0.101]
+compact, steel only [new paper and new compounds] - conditions only, steel only [new paper and new compounds] (seeds 20 / 20): r2c +0.165 [+0.001, +0.304]; pairs +0.081 [+0.010, +0.175]
+compact [new paper] - conditions only [new paper] (seeds 20 / 20): r2c +0.180 [+0.053, +0.294]; pairs +0.083 [+0.026, +0.150]
+compact [new paper] - compact, steel only [new paper] (seeds 20 / 20): r2c +0.017 [-0.015, +0.067]; pairs +0.010 [-0.012, +0.029]
+compact [new paper] - heavy atoms (scaled) [new paper] (seeds 20 / 1): r2c +0.137 [-0.029, +0.281]; pairs -0.012 [-0.086, +0.099]
+compact [new paper] - molar mass (scaled) [new paper] (seeds 20 / 1): r2c +0.144 [-0.017, +0.289]; pairs -0.005 [-0.073, +0.109]
+compact, steel only [new paper] - conditions only, steel only [new paper] (seeds 20 / 20): r2c +0.166 [+0.009, +0.298]; pairs +0.080 [+0.016, +0.169]
+compact [new paper and new compounds] - compact [new paper] (seeds 20 / 20): r2c -0.020 [-0.043, -0.001]; pairs -0.011 [-0.032, +0.004]
+
+The [new paper] model on the test rows of compounds seen / not seen in its training (cells restricted):
+  compounds seen: 171 rows, 63 in 12 cells of 2 papers, 91 pairs; compact [new paper] R2c 0.267 [0.130, 0.300], pairs 0.745 [0.623, 1.000]; conditions only R2c 0.005; compact [new paper and new compounds] R2c 0.236, pairs 0.768; heavy atoms pairs 0.588
+  compounds not seen: 513 rows, 503 in 83 cells of 10 papers, 1399 pairs; compact [new paper] R2c 0.063 [-0.058, 0.149], pairs 0.548 [0.488, 0.619]; conditions only R2c -0.017; compact [new paper and new compounds] R2c 0.046, pairs 0.540; heavy atoms pairs 0.592
+
+====================================================================================================
+Results 2: transfer across metals  [n_transfer_numbers.txt; fm_fewshot_report.py, fm_signif.py, n_transfer.py]
+====================================================================================================
+TRANSFER ACROSS METALS (n_transfer.py; development rows, target ip_cap99.99_neg, build f51ccae9a5cf). Scores on the target class's rows of held-out scaffold folds; means over the classes with >= 10 papers (R2 inside cells also as the median over the classes: a few unstable classes drive the mean at small k). R2 inside cells is taken inside cells of one held-out fold. Gain intervals (fm_signif.py): classes and their papers resampled with the fitted models held fixed (training-set variation is not in them). 'Best own-side model' is, per class and k, the own-side arm with the highest R2 on the scored rows themselves: an optimistic reference, so the gain is a conservative estimate. An interval end within 0.01 of 0 'touches 0'.
+
+base metals: 6 classes with >= 10 papers (left out: none); R2 inside cells at every k in 6: Al, Cu, Fe, Mg, Ni, Zn
+  own       R2 mean 0:+nan 5:-0.289 10:-0.140 20:-0.028 50:+0.103 100:+0.160 200:+0.214 all:+0.290 | R2c mean 0:+nan 5:-0.053 10:-0.055 20:-0.048 50:-0.044 100:-0.044 200:-0.025 all:+0.010 | R2c median 0:+nan 5:-0.054 10:-0.053 20:-0.042 50:-0.043 100:-0.012 200:+0.013 all:+0.062
+  own_cv    R2 mean 0:+nan 5:-0.210 10:-0.087 20:-0.005 50:+0.101 100:+0.147 200:+0.199 all:+0.278 | R2c mean 0:+nan 5:-0.021 10:-0.032 20:-0.034 50:-0.017 100:-0.032 200:-0.005 all:+0.030 | R2c median 0:+nan 5:-0.022 10:-0.033 20:-0.031 50:-0.006 100:-0.005 200:+0.023 all:+0.069
+  pooled    R2 mean 0:-0.426 5:+0.021 10:+0.091 20:+0.129 50:+0.183 100:+0.213 200:+0.248 all:+0.306 | R2c mean 0:-0.007 5:-0.011 10:-0.013 20:-0.003 50:+0.011 100:+0.010 200:+0.031 all:+0.055 | R2c median 0:+0.017 5:+0.024 10:+0.018 20:+0.027 50:+0.032 100:+0.040 200:+0.061 all:+0.081
+  pooled_w  R2 mean 0:+nan 5:+0.035 10:+0.101 20:+0.145 50:+0.200 100:+0.237 200:+0.275 all:+0.337 | R2c mean 0:+nan 5:-0.007 10:-0.001 20:+0.009 50:+0.016 100:+0.005 200:+0.033 all:+0.062 | R2c median 0:+nan 5:+0.013 10:+0.008 20:+0.022 50:+0.032 100:+0.034 200:+0.051 all:+0.085
+  gain in R2 (with the level) of pooled_w over the best own-side model: k 5 +0.185 [+0.069, +0.434] (above 0); k 10 +0.146 [+0.072, +0.321] (above 0); k 20 +0.091 [+0.040, +0.223] (above 0); k 50 +0.062 [+0.016, +0.148] (above 0); k 100 +0.056 [+0.015, +0.127] (above 0); k 200 +0.045 [+0.006, +0.112] (touches 0); k all +0.034 [-0.002, +0.104] (touches 0)
+
+alloy families: 14 classes with >= 10 papers (left out: Mg AZ31, cast iron); R2 inside cells at every k in 13: Al 1xxx, Al 2xxx, Al alloy (other), aluminium, brass, carbon steel, copper, iron, magnesium, mild steel, pipeline / OCTG steel, stainless steel, steel (other)
+  own       R2 mean 0:+nan 5:-0.358 10:-0.182 20:-0.049 50:+0.076 100:+0.128 200:+0.163 all:+0.194 | R2c mean 0:+nan 5:-0.076 10:-0.061 20:-0.046 50:-0.011 100:+0.003 200:+0.019 all:+0.035 | R2c median 0:+nan 5:-0.064 10:-0.039 20:-0.036 50:-0.010 100:-0.002 200:+0.013 all:+0.048
+  own_cv    R2 mean 0:+nan 5:-0.240 10:-0.134 20:-0.043 50:+0.060 100:+0.104 200:+0.138 all:+0.170 | R2c mean 0:+nan 5:-0.024 10:-0.028 20:-0.020 50:+0.002 100:+0.021 200:+0.038 all:+0.052 | R2c median 0:+nan 5:-0.024 10:-0.014 20:-0.016 50:-0.000 100:+0.005 200:+0.020 all:+0.042
+  pooled    R2 mean 0:+0.025 5:+0.067 10:+0.096 20:+0.130 50:+0.181 100:+0.201 200:+0.213 all:+0.232 | R2c mean 0:+0.032 5:+0.034 10:+0.034 20:+0.038 50:+0.046 100:+0.054 200:+0.057 all:+0.065 | R2c median 0:+0.054 5:+0.046 10:+0.040 20:+0.033 50:+0.035 100:+0.037 200:+0.034 all:+0.040
+  pooled_w  R2 mean 0:+nan 5:+0.087 10:+0.116 20:+0.152 50:+0.197 100:+0.220 200:+0.238 all:+0.257 | R2c mean 0:+nan 5:+0.028 10:+0.030 20:+0.037 50:+0.040 100:+0.048 200:+0.058 all:+0.067 | R2c median 0:+nan 5:+0.040 10:+0.047 20:+0.039 50:+0.046 100:+0.046 200:+0.054 all:+0.054
+  gain in R2 (with the level) of pooled_w over the best own-side model: k 5 +0.263 [+0.161, +0.364] (above 0); k 10 +0.179 [+0.108, +0.281] (above 0); k 20 +0.133 [+0.064, +0.222] (above 0); k 50 +0.086 [+0.032, +0.151] (above 0); k 100 +0.060 [+0.001, +0.119] (touches 0); k 200 +0.049 [-0.005, +0.110] (touches 0); k all +0.040 [-0.014, +0.101] (includes 0)
+
+====================================================================================================
+Results 2 support: molecule effect inside cells per family (paper CV)  [t_numbers.txt; t_cells.py]
+====================================================================================================
+Transfer chapter numbers (development rows, target IP, material base+comp). Intervals: 95 %, 2,000 bootstrap draws; papers and seeds (draws, repetitions) resampled. Differences are PAIRED: matched seeds, the same paper weights and the same seed indices for both arms in every draw; a deterministic baseline is used as is.
+
+## cells per family (t_cells.py)
+STEEL, NEW PAPER AND NEW COMPOUNDS (paper CV over the development rows, every training row of a compound of the held-out fold removed; 867 papers with scored cells, 24198 rows in cells): R2c 0.095 [0.052, 0.136], pairs 0.607 [0.590, 0.627]; minus new paper R2c -0.024 [-0.040, -0.008]; minus conditions only +0.117 [+0.070, +0.159]
+Training rows lost per fold by the compound removal (compact, 20 reps x 5 folds): median 9888, range 8680-12080
+
+Paper CV over the development rows, 20 repetitions; 95 % bootstrap of papers (inside each family) and repetitions; differences on matched repetitions. Pairs: row pairs of different compounds inside a cell (score.py).
+family: rows in cells / cells / pairs / papers with scored cells; compact R2c [CI], pairs [CI]; conditions only R2c, pairs; heavy atoms pairs; compact - conditions only R2c [CI]; extras: compact R2 with level, MAE (IP)
+steel, iron       24198 /  8512 /  31417 /  867; R2c 0.119 [0.081, 0.160], pairs 0.617 [0.600, 0.636]; cond -0.021, 0.486; HA pairs 0.639; d +0.140 [+0.101, +0.179]; R2 0.217, MAE 0.303
+stainless           822 /   259 /   1316 /   24; R2c 0.058 [-0.033, 0.126], pairs 0.603 [0.555, 0.651]; cond 0.003, 0.512; HA pairs 0.613; d +0.055 [-0.037, +0.110]; R2 -0.111, MAE 0.390
+copper             2107 /   675 /   3480 /   97; R2c 0.162 [0.095, 0.236], pairs 0.668 [0.578, 0.749]; cond -0.006, 0.469; HA pairs 0.676; d +0.168 [+0.102, +0.237]; R2 0.167, MAE 0.362
+Cu alloys           630 /   181 /    971 /   27; R2c -0.019 [-0.177, 0.094], pairs 0.502 [0.436, 0.621]; cond -0.023, 0.523; HA pairs 0.475; d +0.004 [-0.161, +0.169]; R2 0.134, MAE 0.399
+Al unalloyed       1675 /   429 /  91417 /   52; R2c -0.068 [-0.317, 0.270], pairs 0.544 [0.540, 0.735]; cond -0.005, 0.500; HA pairs 0.560; d -0.064 [-0.314, +0.277]; R2 -0.167, MAE 0.353
+Al 2xxx/7xxx        383 /    57 /   6998 /   16; R2c 0.148 [0.037, 0.176], pairs 0.639 [0.561, 0.715]; cond 0.012, 0.511; HA pairs 0.463; d +0.137 [-0.023, +0.172]; R2 -0.128, MAE 0.507
+Al alloys, other    731 /   186 /   1323 /   18; R2c 0.012 [-0.223, 0.139], pairs 0.624 [0.496, 0.755]; cond -0.003, 0.518; HA pairs 0.573; d +0.015 [-0.229, +0.139]; R2 0.259, MAE 0.302
+Mg                 1732 /   181 /  52239 /   27; R2c 0.020 [-0.016, 0.239], pairs 0.580 [0.497, 0.619]; cond 0.000, 0.500; HA pairs 0.492; d +0.019 [-0.020, +0.232]; R2 -0.266, MAE 0.455
+zinc                554 /   152 /   1210 /   25; R2c -0.228 [-0.424, -0.003], pairs 0.514 [0.397, 0.621]; cond -0.002, 0.529; HA pairs 0.532; d -0.226 [-0.430, +0.007]; R2 0.145, MAE 0.637
+all               32832 / 10632 / 190371 / 1153; R2c 0.073 [0.033, 0.115], pairs 0.572 [0.555, 0.624]; cond -0.012, 0.498; HA pairs 0.553; d +0.085 [+0.044, +0.129]; R2 0.223, MAE 0.329
+other metals        758 /   196 /   1251 /   27; R2c -0.062 [-0.231, 0.067], pairs 0.588 [0.531, 0.671]; cond 0.003, 0.499; HA pairs 0.617; d -0.066 [-0.233, +0.057]; R2 0.218, MAE 0.283
+
+Both variants per family (20 repetitions of the new variant): R2c [new paper and new compounds] [CI] | R2c [new paper] | difference new - new paper [CI] | pairs new / new paper | conditions only [new] R2c | compact [new] - conditions only [new] [CI]
+steel, iron      0.095 [0.052, 0.136] | 0.119 | -0.024 [-0.040, -0.008] | 0.607 / 0.617 | -0.022 | +0.117 [+0.070, +0.159]
+stainless        0.021 [-0.078, 0.076] | 0.058 | -0.037 [-0.141, +0.031] | 0.592 / 0.603 | 0.009 | +0.012 [-0.090, +0.065]
+copper           0.071 [0.009, 0.136] | 0.162 | -0.092 [-0.150, -0.022] | 0.631 / 0.668 | -0.008 | +0.079 [+0.017, +0.145]
+Cu alloys        -0.005 [-0.138, 0.087] | -0.019 | +0.014 [-0.069, +0.124] | 0.509 / 0.502 | -0.031 | +0.027 [-0.115, +0.186]
+Al unalloyed     -0.046 [-0.219, 0.200] | -0.068 | +0.022 [-0.099, +0.102] | 0.542 / 0.544 | -0.008 | -0.038 [-0.212, +0.211]
+Al 2xxx/7xxx     0.095 [-0.034, 0.131] | 0.148 | -0.053 [-0.097, -0.018] | 0.610 / 0.639 | -0.004 | +0.100 [-0.011, +0.134]
+Al alloys, other -0.047 [-0.364, 0.059] | 0.012 | -0.059 [-0.200, +0.018] | 0.635 / 0.624 | -0.004 | -0.042 [-0.373, +0.059]
+Mg               -0.018 [-0.128, 0.137] | 0.020 | -0.038 [-0.176, -0.010] | 0.532 / 0.580 | -0.004 | -0.014 [-0.106, +0.149]
+zinc             -0.190 [-0.335, -0.008] | -0.228 | +0.038 [-0.072, +0.159] | 0.521 / 0.514 | -0.015 | -0.175 [-0.339, +0.007]
+all              0.044 [0.008, 0.083] | 0.073 | -0.028 [-0.044, -0.012] | 0.555 / 0.572 | -0.015 | +0.060 [+0.020, +0.101]
+other metals     -0.098 [-0.301, 0.060] | -0.062 | -0.036 [-0.104, +0.014] | 0.569 / 0.588 | -0.003 | -0.095 [-0.290, +0.065]
+
+====================================================================================================
+Appendix: the 10 test papers  [n_why_large_numbers.txt; n_why_large.py]
+====================================================================================================
+THE 10 TEST PAPERS (n_why_large.py; build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp).
+
+(c) THE 10 TEST PAPERS (cap 99.99; g_main_variance_shares.csv, g_main_papers.csv, headline compact model): share of the within-cell SST, share of the pairs, rows in cells, per-paper R2c, pairs right
+  10.1016/j.corsci.2017.02.011           SST  31.5%  pairs   6.4%    43 rows in cells  R2c +0.369  pairs 0.946
+  10.1260/0263617001493378               SST  18.3%  pairs   4.9%    50 rows in cells  R2c +0.091  pairs 0.605
+  10.1080/01694243.2020.1794357          SST  16.4%  pairs  19.2%   120 rows in cells  R2c +0.086  pairs 0.573
+  10.1002/jhet.3752                      SST  11.6%  pairs  24.6%   144 rows in cells  R2c -0.128  pairs 0.424
+  10.1002/bkcs.10090                     SST   7.4%  pairs   1.9%    28 rows in cells  R2c +0.259  pairs 0.933
+  10.1016/j.jallcom.2018.06.241          SST   5.1%  pairs   5.1%    35 rows in cells  R2c +0.015  pairs 0.551
+  10.1016/j.corsci.2016.02.036           SST   4.1%  pairs  21.7%    76 rows in cells  R2c +0.195  pairs 0.616
+  10.1007/s007060170134                  SST   4.1%  pairs   6.2%    44 rows in cells  R2c +0.046  pairs 0.521
+  10.1134/s1070427209010121              SST   0.8%  pairs   3.5%    33 rows in cells  R2c -0.443  pairs 0.551
+  10.1002/slct.201904320                 SST   0.7%  pairs   6.5%    30 rows in cells  R2c -0.082  pairs 0.516
+  the two largest SST shares together: 49.8%
+  totals of the scored test rows: 684 values, 603 rows in cells, 84 cells, 78 compounds, 2048 pairs (n_why_large_testpapers.csv)
+
+====================================================================================================
+Appendix: measurement scatter, consistency, what R2 inside cells needs  [n_noise_numbers.txt; n_noise.py]
+====================================================================================================
+SCATTER OF THE MEASUREMENTS BY LEVEL, CONSISTENCY, WHAT R2 INSIDE CELLS NEEDS (n_noise.py; development rows, target ip_cap99.99_neg, build f51ccae9a5cf). Everything is computed in IP: efficiencies are turned into IP first, differences and SDs are taken of IP. '(x at 0)' = the SD in IE points of a compound with a true efficiency of 0 whose IP scatters normally with that SD.
+
+1. SCATTER BY LEVEL. SD of ONE value (or of the offset of ONE series) in IP: root mean square (pooled SD for the repeats), and a robust SD (median absolute value / 0.6745). 95 % bootstrap of papers (level 1: of the groups, given the three papers); none for levels 4 and 5.
+  1  repeats in one laboratory (hydrogen evolution on Mg, single results in CORDATA; 34 groups of 2 to 4 repeats, 99 values, 65 degrees of freedom, 3 papers): SD 0.134 [0.094, 0.176] IP (33 at 0), robust 0.091 [0.075, 0.128] (22 at 0)
+       the group with the largest sum of squares (n-Octyl gallate on CP-Mg-342ppm, IE 99|94|95) holds 31 % of it; SD without it 0.113. By paper: 10.1016/j.corsci.2019.108245 0.157; 10.1038/s41529-020-00148-z 0.120; 10.5006/3597 0.068. The efficiencies are listed as whole numbers.
+       by level of the group: mean IP below 0 (accelerators): 5 groups, SD 0.071 IP (SD of the listed efficiencies 26.8 IE points); 0 to 0.3 (efficiency 0 to 50 %): 13 groups, SD 0.110 IP (SD of the listed efficiencies 22.3 IE points); 0.3 to 0.7 (50 to 80 %): 8 groups, SD 0.132 IP (SD of the listed efficiencies 10.6 IE points); 0.7 and more (80 % and more): 8 groups, SD 0.197 IP (SD of the listed efficiencies 2.8 IE points)
+       SD OF THE MEAN OF 3 SINGLE TESTS (SD / sqrt 3), the scatter of a printed value that is such a mean: 0.078 [0.054, 0.102] IP (18 at 0). Averaging repeats does not reduce the differences between series and laboratories (levels 3 to 5).
+  2  a value against its neighbours in a concentration series, steel: SD 0.084 [0.079, 0.089] IP (20 at 0), robust 0.046 [0.043, 0.049] (11 at 0) (18508 inner points, 7276 series, 1429 papers)
+  2  a value against its neighbours in a concentration series, all: SD 0.092 [0.086, 0.097] IP (22 at 0), robust 0.045 [0.043, 0.048] (10 at 0) (24787 inner points, 9711 series, 1953 papers)
+       steel, by part (points, SD, robust): method weight loss: 6647, 0.075, 0.037; method impedance: 4784, 0.079, 0.050; method potentiodynamic polarization: 5754, 0.090, 0.055; method linear polarization resistance: 797, 0.100, 0.063; mean IP of the neighbours below 0.3: 2053, 0.050, 0.023; mean IP of the neighbours 0.3 to 1: 12442, 0.074, 0.046; mean IP of the neighbours 1 and more: 4013, 0.119, 0.066; neighbours below 0.4 apart in log10 concentration: 5221, 0.071, 0.034; neighbours 0.4 to 0.8 apart in log10 concentration: 6685, 0.081, 0.046; neighbours 0.8 and more apart in log10 concentration: 6602, 0.096, 0.059
+       Neither a lower nor an upper bound of the scatter of one test: the blank is shared by a series and printed values are often means (both pull the number down), curvature of the course pushes it up (it grows with the spacing).
+  3a two methods in one paper, every pair of values, steel: SD 0.159 [0.138, 0.187] IP (41 at 0), robust 0.074 [0.066, 0.082] (17 at 0) (8015 pairs of values, 804 papers; 270 with exactly equal values, without them SD 0.162, robust 0.078)
+  3a two methods in one paper, every pair of values, all: SD 0.167 [0.148, 0.188] IP (43 at 0), robust 0.077 [0.070, 0.084] (18 at 0) (10165 pairs of values, 1039 papers; 291 with exactly equal values, without them SD 0.169, robust 0.081)
+  3b two methods in one paper, offset of two series, steel: SD 0.133 [0.110, 0.161] IP (33 at 0), robust 0.067 [0.059, 0.076] (16 at 0) (1682 pairs of series, 670 papers; 1 with exactly equal values, without them SD 0.133, robust 0.067)
+  3b two methods in one paper, offset of two series, all: SD 0.143 [0.124, 0.167] IP (36 at 0), robust 0.070 [0.063, 0.079] (17 at 0) (2136 pairs of series, 868 papers; 1 with exactly equal values, without them SD 0.143, robust 0.070)
+       steel, by pair of methods (pairs, median difference, SD of one value, robust): impedance / potentiodynamic polarization: 3785, +0.000, 0.136, 0.078; potentiodynamic polarization / weight loss: 1166, +0.000, 0.198, 0.082; impedance / weight loss: 957, +0.000, 0.222, 0.085; linear polarization resistance / potentiodynamic polarization: 881, -0.006, 0.120, 0.052; impedance / linear polarization resistance: 495, +0.000, 0.115, 0.051; electrochemical frequency modulation / potentiodynamic polarization: 144, +0.001, 0.180, 0.060
+  4, 5  two papers, same compound, NAME OF THE ALLOY, medium and strength, method, temperatures at most 2 degC apart: 138 combinations of compound, alloy name and medium occur in two or more papers (51 combinations of a paper with more than one series left out); 36 pairs of series with overlapping concentrations (9 with identical values; all 20 pairs between papers that are linked by such a pair are left out: these papers print the same measurements; 2 with unknown authors, in neither class). Exposure time, surface state and pH are not matched between the two papers. NO INTERVALS: a handful of pairs of papers.
+  4  shared author, steel: SD 0.139 IP (35 at 0), robust 0.082; |offset| 0.009 to 0.335 (6 pairs of series, 3 pairs of papers, 6 papers, 4 compounds; 18 pairs between papers with the same values left out). compounds: (2R,3R,4S,5R)-2-(6-amino-9H-purin-9-yl)-5-(hydroxy 2; 3,5-dimethyl-1H-pyrazole 2; Ethane-1,2-diylbis(N,N-dimethyl-N-tetradecylammoni 1; Ethane-1,2-diylbis(N,N-dimethyl-N-dodecylammoniuma 1 | largest pair of papers: 2 of 6 pairs of series
+  4  shared author, all: SD 0.116 IP (28 at 0), robust 0.073; |offset| 0.009 to 0.335 (10 pairs of series, 5 pairs of papers, 10 papers, 7 compounds; 18 pairs between papers with the same values left out). compounds: (2R,3R,4S,5R)-2-(6-amino-9H-purin-9-yl)-5-(hydroxy 2; 1-[(2-chlorophenyl)-diphenylmethyl]imidazole(clotr 2; 3,5-dimethyl-1H-pyrazole 2; Benzimidazole 1; Ethane-1,2-diylbis(N,N-dimethyl-N-tetradecylammoni 1; Benzotriazole 1; Ethane-1,2-diylbis(N,N-dimethyl-N-dodecylammoniuma 1 | largest pair of papers: 2 of 10 pairs of series
+  5  no shared author, steel: SD 0.322 IP (113 at 0), robust 0.104; |offset| 0.023 to 0.903 (6 pairs of series, 3 pairs of papers, 6 papers, 3 compounds; 0 pairs between papers with the same values left out). compounds: sodium chloride 4; 3-hexadecyl-1-methyl-1H-imidazol-3-ium bromide 1; 1H-benzimidazole-2-thiol (2-mercaptobenzimidazole, 1 | largest pair of papers: 4 of 6 pairs of series
+  5  no shared author, all: SD 0.322 IP (113 at 0), robust 0.104; |offset| 0.023 to 0.903 (6 pairs of series, 3 pairs of papers, 6 papers, 3 compounds; 0 pairs between papers with the same values left out). compounds: sodium chloride 4; 3-hexadecyl-1-methyl-1H-imidazol-3-ium bromide 1; 1H-benzimidazole-2-thiol (2-mercaptobenzimidazole, 1 | largest pair of papers: 4 of 6 pairs of series
+  4  shared author, all metals: alloy names mild steel 4, aa1060 2, steel 2, pure copper 2; exposure time the same in 7 of 10 pairs of series (SD of these 0.136, of the others 0.041)
+  5  no shared author, all metals: alloy names cold rolled steel 4, mild steel 2; exposure time the same in 4 of 6 pairs of series (SD of these 0.052, of the others 0.552)
+  WIDER, ONLY BECAUSE THE STRICT MATCH LEAVES SO FEW: the method may differ between the two papers (every series of one paper against every series of the other; two methods in ONE paper already give offsets with the SD of level 3b):
+  4w two papers, shared author, any method, steel: SD 0.146 IP (37 at 0; a factor of 1.4 in the remaining rate), robust 0.091 (25 pairs of series from 29 distinct series, 6 of the pairs with the same method; 4 pairs of papers, 8 papers, 5 compounds); SD with one pair of papers left out 0.092 to 0.167; one mean offset per pair of papers: -0.02; -0.05; -0.17; -0.34 (SD 0.138); alloy names: mild steel 19, steel 6
+  4w two papers, shared author, any method, all: SD 0.135 IP (33 at 0; a factor of 1.4 in the remaining rate), robust 0.078 (31 pairs of series from 39 distinct series, 10 of the pairs with the same method; 6 pairs of papers, 12 papers, 8 compounds); SD with one pair of papers left out 0.088 to 0.150; one mean offset per pair of papers: -0.00; -0.02; -0.05; -0.11; -0.17; -0.34 (SD 0.117); alloy names: mild steel 19, steel 6, pure copper 4, aa1060 2
+  5w two papers, no shared author, any method, steel: SD 0.415 IP (193 at 0; a factor of 2.6 in the remaining rate), robust 0.494 (17 pairs of series from 27 distinct series, 6 of the pairs with the same method; 6 pairs of papers, 12 papers, 5 compounds); SD with one pair of papers left out 0.329 to 0.493; one mean offset per pair of papers: -0.01; -0.02; -0.55; -0.68; -0.70; +1.14 (SD 0.463); alloy names: mild steel 12, cold rolled steel 5
+  5w two papers, no shared author, any method, all: SD 0.415 IP (193 at 0; a factor of 2.6 in the remaining rate), robust 0.494 (17 pairs of series from 27 distinct series, 6 of the pairs with the same method; 6 pairs of papers, 12 papers, 5 compounds); SD with one pair of papers left out 0.329 to 0.493; one mean offset per pair of papers: -0.01; -0.02; -0.55; -0.68; -0.70; +1.14 (SD 0.463); alloy names: mild steel 12, cold rolled steel 5
+  any method, counts: 96 pairs of series, 15 of them the same measurement in both papers (largest difference below 0.005 IP, or the same printed value at every shared concentration); all 46 pairs between papers linked by such a pair left out; of the other 50: 31 shared author, 17 no shared author, 2 unknown authors (1 pairs of papers). Authors: ref_authors, and for 206 papers of CORDATA and ExCorr 1 without it the author list of the column References (found for 169); 182 of 2558 papers have no authors.
+  The pairs of series share series (every series of one paper against every series of the other) and are not independent; a pair of papers counts once per pair of methods and temperatures. Per pair of papers (pairs of series, with the same method, mean offset, range, exposure time the same; authors):
+    none shared 10.1002/maco.201106123 / 10.1108/00035590010344349: 1-(4-(dimethylamino)benzylidene)thiosemicarb on mild steel, 0.5 M H2SO4; 1 (0), -0.684, -0.684 to -0.684, 0; [S. M. A. Hosseini, M. J. Bahrami and A. Dorehgiraee] / [M.A. Quraishi, Danish Jamal]
+    none shared 10.1007/s12666-015-0556-2 / 10.1021/ie200487g: Thiourea on mild steel, 1 M HCl; 2 (0), +1.143, +1.092 to +1.194, 0; [Hojat Jafari, Koray Sayin] / [Saravana Loganathan Ashok Kumar, Mayakrishnan Gopiraman, Moo]
+    none shared 10.1016/j.arabjc.2010.06.010 / 10.1016/s0010-938x(02)00072-0: 2-mercapto benzimidazole (2-mercaptobenzimid on mild steel, 1 M HCl; 3 (0), -0.021, -0.121 to +0.176, 3; [M. Benabdellah, A. Tounsi, K.F. Khaled, B. Hammouti] / [Popova; Sokolova; Raicheva; Christov]
+    none shared 10.1016/j.corsci.2004.11.029 / 10.14233/ajchem.2013.15284: sodium chloride on cold rolled steel, 0.5 M H2SO4; 5 (4), -0.005, -0.110 to +0.089, 4; [Xueming Li, Libin Tang, Lin Li, Guannan Mu, Guangheng Liu] / [LIN WANG, FA-CHANG YANG, JIE MA, ZHI-WEN FANG, SHI-WEN ZHANG]
+    none shared 10.1016/j.corsci.2009.05.011 / 10.1016/j.electacta.2009.10.055: 1H-benzimidazole-2-thiol (2-mercaptobenzimid on mild steel, 1 M HCl; 2 (1), -0.554, -0.637 to -0.471, 0; [Aljourani; Raeissi; Golozar] / [Mahdavian; Ashhari]
+    none shared 10.1016/j.heliyon.2020.e03498 / 10.20964/2020.03.36: 3-hexadecyl-1-methyl-1H-imidazol-3-ium bromi on mild steel, 1 M HCl; 4 (1), -0.705, -0.903 to -0.507, 0; [N. Subasree, J. Arockia Selvi] / [Jianhong Tan, Lei Guo, Dan Wu, Shanfei Wang, Rongrong Yu, Fa]
+    shared      10.1007/s11164-011-0305-z / 10.1016/j.apsusc.2004.07.001: 3,5-dimethyl-1H-pyrazole on steel, 1 M HCl; 6 (2), -0.015, -0.054 to +0.026, 1; [K. Tebbji, H. Oudda, B. Hammouti, M. Benkaddour, S. S. Al-De] / [M. Bouklaha, A. Attayibat, B. Hammouti, A. Ramdani, S. Radi,]
+    shared      10.1007/s11164-016-2739-9 / 10.1016/j.measurement.2017.05.045: (2R,3R,4S,5R)-2-(6-amino-9H-purin-9-yl)-5-(h on mild steel, 1 M HCl; 6 (2), -0.054, -0.119 to +0.009, 3; [Helen Lee Yun, Minoru Umeda, Sayoko Shironita, Afidah Abdul ] / [Helen Lee Yun Sin, Afidah Abdul. Rahim, Chee Yuen Gan, Bahru]
+    shared      10.1016/S1452-3981(23)15190-X / 10.1016/j.colsurfa.2008.07.058: 1-[(2-chlorophenyl)-diphenylmethyl]imidazole on aa1060, 0.1 M HCl; 2 (2), -0.004, -0.073 to +0.066, 0; [I. OBOT; N. OBI-EGBEDI; S. UMOREN] / [Obot; Obi-Egbedi; Umoren]
+    shared      10.1016/j.colsurfa.2020.124809 / 10.1016/j.corsci.2019.108413: Benzimidazole on pure copper, 0.614 M NaCl; 4 (2), -0.108, -0.151 to -0.063, 4; [Hualiang Huang, Xiaomeng Guo] / [Hualiang Huang, Furong Bu]
+    shared      10.1016/j.jmrt.2019.07.065 / 10.1016/j.matchemphys.2017.01.037: Ethane-1,2-diylbis(N,N-dimethyl-N-dodecylamm on mild steel, 1 M HCl; 6 (2), -0.345, -0.483 to -0.241, 2; [Ruby Aslam, Mohammad Mobin, Jeenat Aslam, Hassane Lgaz, Ill-] / [Mohammad Mobin, Ruby Aslam, Jeenat Aslam]
+    shared      10.1016/j.rinp.2017.12.039 / 10.1016/j.rinp.2018.04.004: 4-(3-mercapto-5,6,7,8-tetrahydro-[1,2,4]tria on mild steel, 1 M HCl; 7 (0), -0.173, -0.355 to -0.069, 7; [Mohammed H. Othman Ahmed, Ahmed A. Al-Amiery, Yasmin K. Al-M] / [Ahmed A. Al-Amiery, Mohammed H. Othman Ahmed, Thamer Adnan A]
+    unknown     10.1016/j.molliq.2020.113711 / 10.1016/j.molliq.2022.118747: 2-(n-octylamino)-4,6-bis(3-N,N-dimethylamino on carbon steel, 1 M HCl; 2 (0), +0.244, +0.168 to +0.320, 0; [] / []
+       The same name of the alloy (often a class such as mild steel) is not the same material: what differs between the two alloys is not reported and is part of these offsets, together with the exposure time where it differs and the laboratory.
+  6  level of a paper that compound and recorded conditions do not predict (upper bound; compact model, cross-validation over papers, mean of 20 repetitions; steel, 39822 rows of 1825 papers): SD between papers 0.280 [0.264, 0.297] IP (89 at 0); SD of the residual inside a paper 0.278; root mean square of the residual 0.395. It holds the error of the model about the level of a paper (mostly about its compounds) besides the differences between laboratories.
+  SD / robust SD at levels 1 to 3: 1.5 to 2.2: most values agree closely and a minority is far off. Direct comparisons between papers are few and not a random sample.
+  Absolute deviation of one value or series (IP), median / 90 % quantile / share above 0.2: 1 repeats, one laboratory: 0.062 / 0.215 / 16 %; 2 neighbours in a series: 0.031 / 0.118 / 3 %; 3b two methods, series: 0.045 / 0.191 / 9 %; 4w two papers, shared author, any method: 0.053 / 0.237 / 23 %; 5w two papers, no shared author, any method: 0.333 / 0.692 / 53 %
+
+2. WHAT R2 INSIDE CELLS CAN REACH UNDER AN ASSUMED SCATTER INSIDE THE CELLS OF A PAPER (867 steel papers with a scored cell; 50 simulations of a perfect predictor per paper). The scatter inside a cell of a steel paper is not measured. Assumed for the simulation: 'series' = SD 0.084 IP (level 2 on steel). Beside it two levels from the real repeats (level 1, another metal and test): the mean of 3 tests, SD 0.078 IP, and a single test, SD 0.134 IP. A paper whose labels inside cells spread LESS than an assumed scatter contradicts that assumption:
+  series: label variance inside cells at or below the assumed scatter in 139 of 867 papers (22 of the 132 papers with 50 or more rows in cells)
+  mean of 3 tests: label variance inside cells at or below the assumed scatter in 120 of 867 papers (19 of the 132 papers with 50 or more rows in cells)
+  single test: label variance inside cells at or below the assumed scatter in 312 of 867 papers (61 of the 132 papers with 50 or more rows in cells)
+  A label variance at or below the assumed one also arises by chance. One-sided test per paper (df = rows - cells; the label variance times df over the assumed variance below the 5 % quantile of chi-square; 43 of 867 papers expected by chance if every paper had exactly the assumed scatter and no difference between compounds):
+  series: label variance significantly below the assumed scatter in 41 of 867 papers (17 of the 132 papers with 50 or more rows in cells)
+  mean of 3 tests: label variance significantly below the assumed scatter in 31 of 867 papers (12 of the 132 papers with 50 or more rows in cells)
+  single test: label variance significantly below the assumed scatter in 152 of 867 papers (46 of the 132 papers with 50 or more rows in cells)
+  The SD of a single repeat on Mg is larger than the whole spread of the values in the cells of these steel papers; for the two smaller assumed levels the count is what chance gives.
+  Papers that agree with the assumed scatter 'series', per bin of rows in cells: papers, median of the per-paper mean R2c of the perfect predictor (median SD over simulations):
+  rows in cells [2, 10)         162 papers: perfect predictor 0.833 (0.188)
+  rows in cells [10, 20)        155 papers: perfect predictor 0.816 (0.095)
+  rows in cells [20, 30)        162 papers: perfect predictor 0.804 (0.071)
+  rows in cells [30, 50)        139 papers: perfect predictor 0.789 (0.061)
+  rows in cells [50, 100)        96 papers: perfect predictor 0.754 (0.049)
+  rows in cells [100, 10000)     14 papers: perfect predictor 0.885 (0.016)
+  By the ratio of the paper's label variance inside cells to the variance of the assumed scatter 'series' (papers; median perfect-predictor R2c, expectation 1 - 1 / ratio; compact model median [quartiles]):
+  ratio at or below 1    139 papers: not simulated; compact -0.472 [-2.334, +0.000]
+  ratio 1 to 2          115 papers: perfect 0.236; compact +0.000 [-0.332, +0.195]
+  ratio 2 to 4          160 papers: perfect 0.605; compact +0.015 [-0.191, +0.295]
+  ratio 4 to 8          171 papers: perfect 0.807; compact +0.112 [-0.071, +0.300]
+  ratio 8 and more      282 papers: perfect 0.937; compact +0.135 [-0.037, +0.366]
+  Spearman of the compact model's per-paper R2c with the variance ratio +0.36 (all 867 papers)
+  The variance ratio and R2 inside cells share the labels (ratio = within-cell SST / (df x variance of the scatter); R2c = 1 - SSE / SST): papers with little within-cell variance cannot reach a high R2c under a noise floor, so the correlation is partly mechanical. It shows what the metric can reach on a paper, not how good the model is.
+
+3. THE RULE OF THE TEST PAPERS ON THE IP SCALE (description; all steel rows; the test set is fixed, nothing is chosen here). 40 steel papers have >= 30 values and a cell with >= 5 compounds; 21 of them passed the rule 'SD of the values inside cells >= 10 IE points' (IE clipped to 0-100), 10 of these were drawn as the test set.
+  SD of IP inside cells of the ten test papers: 0.111 to 0.627 (median 0.247); below the assumed scatter 'series' (0.084): 0; below the SD of a single repeat (0.134): 2 (10.1002/slct.201904320 0.111, 10.1134/s1070427209010121 0.112)
+  a rule SD in IP >= 0.084 (series): 37 papers; 21 of them passed the rule in IE points, 0 passed that one only, 16 this one only; test papers that pass: 10 of 10
+  a rule >= 0.119 (twice the variance, series): 33 papers; 19 of them passed the rule in IE points, 2 passed that one only, 14 this one only; test papers that pass: 8 of 10
+  a rule >= 0.134 (a single repeat): 29 papers; 18 of them passed the rule in IE points, 3 passed that one only, 11 this one only; test papers that pass: 8 of 10
+  a rule >= 0.190 (twice the variance, a single repeat): 23 papers; 17 of them passed the rule in IE points, 4 passed that one only, 6 this one only; test papers that pass: 7 of 10
+  level of the papers (median over papers of the mean IP of the rows in cells, and the efficiency it stands for): passed the rule in IE points 0.69 (80 %); only a rule SD in IP >= 0.084 would pass them 0.86 (86 %; 6 of 16 with a mean IP of 1 or more, i.e. 90 % and more)
+  Spearman of the SD in IE points (rule) with the SD in IP over the 21 papers that passed: +0.36. A rule in IE points favours papers at middle efficiencies; papers whose compounds all work well differ little in IE points.
+
+====================================================================================================
+Appendix: hold-outs  [n_holdouts_numbers.txt; n_holdouts.py]
+====================================================================================================
+HOLD-OUTS on the new standard (n_holdouts.py; development rows, target ip_cap99.99_neg, material base+comp, build f51ccae9a5cf). Intervals: 95 % bootstrap of papers (inside each family) and repetitions, only where the folds vary; fixed folds (alloy, metal, time, time2020): point values (mean over model seeds). Differences paired. 'all' = every analysis family including other metals. R2 inside cells and pairs right are taken inside cells of identical conditions WITHIN ONE HELD-OUT FOLD (cell x fold, a cell needs >= 2 compounds there), so that every centred comparison is between predictions of the same model; for hold-outs that keep a paper in one fold this is the plain cell. The hold-outs are scored on DIFFERENT ROWS: under compound-type, scaffold and cluster folds a cell keeps only the compounds of one fold; the two time splits score only the papers after their cut (not comparable row for row with the others). The compound split holds out compound keys; a salt, another protonation state or stereo label of the same parent can stay in training (see the count below); compound_parent is the strict version. The steel values of the paper split carry the interval of t_cells.py (the same predictions and rows). An interval end within 0.01 of 0 'touches 0'.
+
+rows at random (random; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 8992 steel rows in 3988 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.000 | steel: R2 -0.009, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.583 | steel: R2 0.548, R2c 0.008 [-0.008, 0.028], pairs 0.512 [0.495, 0.529] | all: R2c 0.016 [0.003, 0.036], pairs 0.503 [0.500, 0.515]
+  compact model    R2 all rows 0.711 | steel: R2 0.691, R2c 0.444 [0.401, 0.485], pairs 0.769 [0.745, 0.793] | all: R2c 0.418 [0.364, 0.455], pairs 0.673 [0.618, 0.772]
+  compact - conditions only: steel R2c +0.436 [+0.395, +0.478] (above 0), pairs +0.258 [+0.235, +0.283] (above 0); all R2c +0.402 [+0.348, +0.443] (above 0), pairs +0.170 [+0.115, +0.265] (above 0)
+
+compound (compound; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 8475 steel rows in 3731 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.001 | steel: R2 -0.009, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c -0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.344 | steel: R2 0.287, R2c -0.015 [-0.024, -0.006], pairs 0.495 [0.481, 0.508] | all: R2c -0.006 [-0.016, 0.001], pairs 0.500 [0.496, 0.505]
+  compact model    R2 all rows 0.408 | steel: R2 0.367, R2c 0.136 [0.083, 0.186], pairs 0.617 [0.589, 0.643] | all: R2c 0.136 [0.084, 0.171], pairs 0.611 [0.583, 0.653]
+  compact - conditions only: steel R2c +0.150 [+0.097, +0.202] (above 0), pairs +0.122 [+0.089, +0.152] (above 0); all R2c +0.142 [+0.093, +0.175] (above 0), pairs +0.110 [+0.083, +0.153] (above 0)
+
+compound with its parent (compound_parent; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 8844 steel rows in 3798 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.001 | steel: R2 -0.009, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c -0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.346 | steel: R2 0.288, R2c -0.020 [-0.032, -0.009], pairs 0.487 [0.472, 0.503] | all: R2c -0.007 [-0.016, -0.002], pairs 0.499 [0.491, 0.503]
+  compact model    R2 all rows 0.409 | steel: R2 0.368, R2c 0.107 [0.064, 0.152], pairs 0.598 [0.573, 0.623] | all: R2c 0.120 [0.078, 0.148], pairs 0.605 [0.585, 0.640]
+  compact - conditions only: steel R2c +0.127 [+0.084, +0.173] (above 0), pairs +0.111 [+0.082, +0.139] (above 0); all R2c +0.127 [+0.088, +0.156] (above 0), pairs +0.107 [+0.085, +0.142] (above 0)
+
+scaffold (scaffold; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 16549 steel rows in 6161 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.002 | steel: R2 -0.010, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.270 | steel: R2 0.200, R2c -0.016 [-0.025, -0.009], pairs 0.489 [0.477, 0.502] | all: R2c -0.006 [-0.013, -0.000], pairs 0.498 [0.491, 0.503]
+  compact model    R2 all rows 0.327 | steel: R2 0.272, R2c 0.094 [0.055, 0.134], pairs 0.593 [0.575, 0.614] | all: R2c 0.079 [0.032, 0.114], pairs 0.581 [0.563, 0.609]
+  compact - conditions only: steel R2c +0.110 [+0.071, +0.149] (above 0), pairs +0.104 [+0.084, +0.126] (above 0); all R2c +0.085 [+0.037, +0.121] (above 0), pairs +0.083 [+0.064, +0.112] (above 0)
+
+Butina cluster (cluster; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 18319 steel rows in 6761 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.001 | steel: R2 -0.010, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c -0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.267 | steel: R2 0.203, R2c -0.017 [-0.024, -0.010], pairs 0.486 [0.476, 0.496] | all: R2c -0.004 [-0.012, 0.005], pairs 0.497 [0.489, 0.501]
+  compact model    R2 all rows 0.317 | steel: R2 0.262, R2c 0.097 [0.060, 0.135], pairs 0.600 [0.581, 0.621] | all: R2c 0.082 [0.041, 0.112], pairs 0.589 [0.571, 0.614]
+  compact - conditions only: steel R2c +0.114 [+0.077, +0.152] (above 0), pairs +0.113 [+0.094, +0.134] (above 0); all R2c +0.086 [+0.042, +0.118] (above 0), pairs +0.092 [+0.073, +0.119] (above 0)
+
+paper (study; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 24198 steel rows in 8512 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.004 | steel: R2 -0.010, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c -0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.141 | steel: R2 0.128, R2c -0.021 [-0.028, -0.014], pairs 0.486 [0.475, 0.496] | all: R2c -0.012 [-0.018, -0.007], pairs 0.498 [0.490, 0.500]
+  compact model    R2 all rows 0.224 | steel: R2 0.217, R2c 0.119 [0.081, 0.160], pairs 0.617 [0.600, 0.636] | all: R2c 0.071 [0.031, 0.114], pairs 0.573 [0.555, 0.623]
+  compact - conditions only: steel R2c +0.140 [+0.102, +0.180] (above 0), pairs +0.132 [+0.113, +0.153] (above 0); all R2c +0.083 [+0.043, +0.126] (above 0), pairs +0.075 [+0.056, +0.130] (above 0)
+
+author group (>= 3 shared) (author3; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 24198 steel rows in 8512 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 20, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.005 | steel: R2 -0.012, R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500] | all: R2c 0.000 [-0.000, 0.000], pairs 0.500 [0.500, 0.500]
+  conditions only  R2 all rows 0.129 | steel: R2 0.106, R2c -0.021 [-0.029, -0.015], pairs 0.487 [0.477, 0.497] | all: R2c -0.012 [-0.019, -0.006], pairs 0.498 [0.491, 0.500]
+  compact model    R2 all rows 0.209 | steel: R2 0.195, R2c 0.112 [0.075, 0.151], pairs 0.611 [0.593, 0.630] | all: R2c 0.080 [0.051, 0.115], pairs 0.576 [0.559, 0.623]
+  compact - conditions only: steel R2c +0.133 [+0.096, +0.173] (above 0), pairs +0.124 [+0.104, +0.146] (above 0); all R2c +0.092 [+0.063, +0.128] (above 0), pairs +0.078 [+0.060, +0.131] (above 0)
+
+alloy family (alloy; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 24198 steel rows in 8512 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 1, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.016 | steel: R2 -0.033, R2c 0.000, pairs 0.500 | all: R2c 0.000, pairs 0.500
+  conditions only  R2 all rows 0.084 | steel: R2 0.013, R2c -0.017, pairs 0.486 | all: R2c -0.011, pairs 0.497
+  compact model    R2 all rows 0.194 | steel: R2 0.147, R2c 0.114, pairs 0.600 | all: R2c 0.136, pairs 0.605
+  compact - conditions only: steel R2c +0.131, pairs +0.114; all R2c +0.147, pairs +0.107
+
+base metal (metal; 56064 rows, 2586 papers, steel rows 39822; scored inside cell x fold: 24198 steel rows in 8512 cells (of 24198 rows in 8512 cells without the fold split; mean over reps); reps mean 1, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.087 | steel: R2 -0.135, R2c 0.000, pairs 0.500 | all: R2c 0.000, pairs 0.500
+  conditions only  R2 all rows -0.163 | steel: R2 -0.134, R2c -0.025, pairs 0.481 | all: R2c -0.014, pairs 0.497
+  compact model    R2 all rows -0.034 | steel: R2 0.005, R2c 0.059, pairs 0.565 | all: R2c 0.022, pairs 0.534
+  compact - conditions only: steel R2c +0.085, pairs +0.084; all R2c +0.036, pairs +0.037
+
+time, rolling origin (time; 30503 rows, 1441 papers, steel rows 22369; scored inside cell x fold: 14003 steel rows in 5151 cells (of 14003 rows in 5151 cells without the fold split; mean over reps); reps mean 1, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.008 | steel: R2 -0.038, R2c 0.000, pairs 0.500 | all: R2c 0.000, pairs 0.500
+  conditions only  R2 all rows 0.025 | steel: R2 0.059, R2c -0.018, pairs 0.487 | all: R2c -0.009, pairs 0.498
+  compact model    R2 all rows 0.120 | steel: R2 0.153, R2c 0.148, pairs 0.622 | all: R2c 0.063, pairs 0.568
+  compact - conditions only: steel R2c +0.166, pairs +0.135; all R2c +0.072, pairs +0.071
+
+time, cut 2020 (time2020; 13890 rows, 687 papers, steel rows 10403; scored inside cell x fold: 6737 steel rows in 2629 cells (of 6737 rows in 2629 cells without the fold split; mean over reps); reps mean 1, lgbm_cond 20, lgbm_sar 20)
+  training mean    R2 all rows -0.010 | steel: R2 -0.044, R2c 0.000, pairs 0.500 | all: R2c -0.000, pairs 0.500
+  conditions only  R2 all rows 0.055 | steel: R2 0.005, R2c -0.013, pairs 0.487 | all: R2c -0.006, pairs 0.498
+  compact model    R2 all rows 0.096 | steel: R2 0.090, R2c 0.139, pairs 0.626 | all: R2c 0.113, pairs 0.607
+  compact - conditions only: steel R2c +0.152, pairs +0.139; all R2c +0.119, pairs +0.109
+
+CONTROL for the different rows: the paper-split predictions (compact) scored on the cells x fold of the compound split: steel R2c 0.126 [0.087, 0.168], pairs 0.617 (on all cells: see 'paper' above)
+Compound split: held-out steel rows whose InChIKey skeleton is in the training folds of their model: mean 2,740 per repetition (range 2,497-2,888); by compound key 0
+time, rolling origin: scores only the papers after the cut (30,503 rows); not comparable row for row with the other hold-outs
+time, cut 2020: scores only the papers after the cut (13,890 rows); not comparable row for row with the other hold-outs
+
+====================================================================================================
+Appendix: hold-outs scored on the 10 test papers  [n_holdouts_test_numbers.txt; n_holdouts_test.py]
+====================================================================================================
+HOLD-OUTS SCORED ON THE 10 STEEL TEST PAPERS (n_holdouts_test.py; build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp; run 2026-12-12 19:41; 20 repetitions per arm, model seeds on the fixed folds of alloy and metal). Frame: all rows (development rows and the rows of the test papers' paper groups); folds of each hold-out drawn over all rows; THE TEST PAPERS ARE IN TRAINING FOLDS (analysis only, nothing is chosen on it). Scored: the 684 test rows, each with the prediction of the model for which it was held out; cells complete and POOLED OVER FOLDS (603 rows in 84 cells, 2048 pairs, 10 papers; the same set as the main result): under the random, compound, scaffold and cluster hold-outs the compounds of one cell can be predicted by different models. Intervals: 95 % bootstrap of the test papers and repetitions (also on fixed folds: papers and model seeds); differences paired on matched repetitions. Time hold-outs left out (2 of the 10 papers after 2020; 4 before 2016).
+Under the random, compound, compound-with-parent, scaffold and Butina-cluster hold-outs the rows of one cell are predicted by different fold models (their level differences enter R2 inside cells; n_holdouts.py scores cell x fold instead, so the ordering of the hold-outs differs from that table).
+
+Main result for comparison (g_main.csv, final fits on the development rows, test papers in no training set): compact [new paper and new compounds] R2c 0.158 [0.002, 0.282], R2 0.134; compact [new paper] R2c 0.179 [0.028, 0.305], R2 0.148
+
+rows at random (random; folds vary)
+  compact model    (20 reps) R2c 0.471 [0.193, 0.715], pairs 0.692 [0.622, 0.761], R2 all test rows 0.719 [0.584, 0.797]
+  conditions only  (20 reps) R2c -0.094 [-0.144, -0.057], pairs 0.430 [0.393, 0.460], R2 all test rows 0.470 [0.226, 0.560]
+  compact - conditions only: R2c +0.565 [+0.311, +0.778] (above 0), pairs +0.262 [+0.195, +0.325] (above 0)
+  compact model minus paper hold-out: R2c +0.322 [+0.113, +0.492] (above 0), pairs +0.123 [+0.015, +0.239] (above 0), R2 +0.613 [+0.387, +0.989] (above 0)
+  conditions only minus paper hold-out: R2c -0.094 [-0.142, -0.053] (below 0), pairs -0.068 [-0.119, -0.031] (below 0), R2 +0.469 [+0.291, +0.659] (above 0)
+
+compound (compound; folds vary)
+  compact model    (20 reps) R2c -0.097 [-0.256, 0.030], pairs 0.518 [0.477, 0.559], R2 all test rows 0.203 [-0.220, 0.547]
+  conditions only  (20 reps) R2c -0.741 [-1.262, -0.260], pairs 0.345 [0.309, 0.388], R2 all test rows -0.268 [-1.192, 0.474]
+  compact - conditions only: R2c +0.644 [+0.101, +1.240] (above 0), pairs +0.172 [+0.123, +0.224] (above 0)
+  compact model minus paper hold-out: R2c -0.247 [-0.365, -0.100] (below 0), pairs -0.051 [-0.134, +0.006] (touches 0), R2 +0.097 [-0.236, +0.691] (includes 0)
+  conditions only minus paper hold-out: R2c -0.742 [-1.258, -0.245] (below 0), pairs -0.152 [-0.214, -0.102] (below 0), R2 -0.268 [-0.993, +0.466] (includes 0)
+
+compound with its parent (compound_parent; folds vary)
+  compact model    (20 reps) R2c -0.087 [-0.270, 0.057], pairs 0.527 [0.475, 0.579], R2 all test rows 0.204 [-0.227, 0.547]
+  conditions only  (20 reps) R2c -0.747 [-1.255, -0.251], pairs 0.342 [0.302, 0.385], R2 all test rows -0.259 [-1.176, 0.483]
+  compact - conditions only: R2c +0.660 [+0.106, +1.279] (above 0), pairs +0.184 [+0.133, +0.243] (above 0)
+  compact model minus paper hold-out: R2c -0.237 [-0.375, -0.095] (below 0), pairs -0.042 [-0.125, +0.007] (touches 0), R2 +0.098 [-0.239, +0.698] (includes 0)
+  conditions only minus paper hold-out: R2c -0.748 [-1.268, -0.232] (below 0), pairs -0.155 [-0.220, -0.106] (below 0), R2 -0.259 [-0.986, +0.491] (includes 0)
+
+scaffold (scaffold; folds vary)
+  compact model    (20 reps) R2c -0.003 [-0.261, 0.197], pairs 0.527 [0.449, 0.637], R2 all test rows 0.288 [0.008, 0.467]
+  conditions only  (20 reps) R2c -0.205 [-0.376, -0.058], pairs 0.375 [0.307, 0.475], R2 all test rows 0.199 [-0.131, 0.434]
+  compact - conditions only: R2c +0.202 [+0.073, +0.275] (above 0), pairs +0.152 [+0.110, +0.192] (above 0)
+  compact model minus paper hold-out: R2c -0.153 [-0.268, -0.065] (below 0), pairs -0.042 [-0.078, -0.010] (below 0), R2 +0.182 [+0.061, +0.442] (above 0)
+  conditions only minus paper hold-out: R2c -0.206 [-0.358, -0.072] (below 0), pairs -0.122 [-0.176, -0.045] (below 0), R2 +0.199 [+0.043, +0.422] (above 0)
+
+Butina cluster (cluster; folds vary)
+  compact model    (20 reps) R2c 0.004 [-0.253, 0.184], pairs 0.533 [0.465, 0.637], R2 all test rows 0.216 [-0.108, 0.408]
+  conditions only  (20 reps) R2c -0.181 [-0.364, -0.056], pairs 0.388 [0.332, 0.476], R2 all test rows 0.125 [-0.236, 0.370]
+  compact - conditions only: R2c +0.184 [+0.069, +0.262] (above 0), pairs +0.145 [+0.106, +0.181] (above 0)
+  compact model minus paper hold-out: R2c -0.146 [-0.284, -0.063] (below 0), pairs -0.036 [-0.065, -0.003] (touches 0), R2 +0.110 [-0.000, +0.314] (touches 0)
+  conditions only minus paper hold-out: R2c -0.181 [-0.341, -0.073] (below 0), pairs -0.110 [-0.152, -0.046] (below 0), R2 +0.125 [+0.019, +0.237] (above 0)
+
+paper (study; folds vary)
+  compact model    (20 reps) R2c 0.149 [-0.004, 0.271], pairs 0.569 [0.490, 0.674], R2 all test rows 0.106 [-0.341, 0.269]
+  conditions only  (20 reps) R2c 0.001 [-0.026, 0.020], pairs 0.497 [0.471, 0.537], R2 all test rows 0.000 [-0.333, 0.187]
+  compact - conditions only: R2c +0.149 [+0.017, +0.251] (above 0), pairs +0.072 [+0.009, +0.144] (touches 0)
+
+paper, test compounds removed (study_newtest; folds vary)
+  compact model    (20 reps) R2c 0.147 [-0.002, 0.262], pairs 0.570 [0.492, 0.669], R2 all test rows 0.110 [-0.328, 0.269]
+  conditions only  (20 reps) R2c -0.001 [-0.025, 0.017], pairs 0.497 [0.473, 0.535], R2 all test rows 0.001 [-0.331, 0.155]
+  compact - conditions only: R2c +0.148 [+0.020, +0.247] (above 0), pairs +0.073 [+0.010, +0.147] (touches 0)
+  compact model minus paper hold-out: R2c -0.002 [-0.025, +0.021] (includes 0), pairs +0.001 [-0.019, +0.019] (includes 0), R2 +0.004 [-0.027, +0.038] (includes 0)
+  conditions only minus paper hold-out: R2c -0.001 [-0.008, +0.004] (touches 0), pairs -0.000 [-0.009, +0.007] (touches 0), R2 +0.001 [-0.064, +0.051] (includes 0)
+
+author group (>= 3 shared) (author3; folds vary)
+  compact model    (20 reps) R2c 0.155 [0.003, 0.274], pairs 0.573 [0.505, 0.673], R2 all test rows 0.115 [-0.327, 0.275]
+  conditions only  (20 reps) R2c -0.003 [-0.026, 0.012], pairs 0.495 [0.474, 0.521], R2 all test rows -0.004 [-0.350, 0.177]
+  compact - conditions only: R2c +0.158 [+0.024, +0.265] (above 0), pairs +0.078 [+0.018, +0.163] (above 0)
+  compact model minus paper hold-out: R2c +0.006 [-0.025, +0.032] (includes 0), pairs +0.004 [-0.018, +0.028] (includes 0), R2 +0.009 [-0.039, +0.054] (includes 0)
+  conditions only minus paper hold-out: R2c -0.004 [-0.015, +0.003] (touches 0), pairs -0.002 [-0.024, +0.008] (touches 0), R2 -0.005 [-0.074, +0.048] (includes 0)
+
+alloy family (alloy; fixed folds)
+  compact model    (20 reps) R2c 0.150 [0.068, 0.209], pairs 0.596 [0.540, 0.666], R2 all test rows -0.066 [-0.662, 0.181]
+  conditions only  (20 reps) R2c -0.011 [-0.030, -0.000], pairs 0.481 [0.456, 0.500], R2 all test rows -0.042 [-0.704, 0.110]
+  compact - conditions only: R2c +0.161 [+0.081, +0.221] (above 0), pairs +0.115 [+0.051, +0.192] (above 0)
+  compact model minus paper hold-out: R2c +0.001 [-0.070, +0.098] (includes 0), pairs +0.027 [-0.039, +0.091] (includes 0), R2 -0.172 [-0.365, -0.025] (below 0)
+  conditions only minus paper hold-out: R2c -0.012 [-0.028, +0.006] (touches 0), pairs -0.016 [-0.054, +0.008] (touches 0), R2 -0.042 [-0.525, +0.174] (includes 0)
+
+base metal (metal; fixed folds)
+  compact model    (20 reps) R2c 0.068 [-0.005, 0.134], pairs 0.595 [0.515, 0.660], R2 all test rows -0.115 [-0.477, 0.108]
+  conditions only  (20 reps) R2c -0.018 [-0.041, -0.002], pairs 0.484 [0.463, 0.501], R2 all test rows -0.047 [-0.461, 0.172]
+  compact - conditions only: R2c +0.086 [+0.003, +0.174] (touches 0), pairs +0.111 [+0.019, +0.196] (above 0)
+  compact model minus paper hold-out: R2c -0.082 [-0.211, +0.098] (includes 0), pairs +0.026 [-0.097, +0.145] (includes 0), R2 -0.221 [-0.447, +0.122] (includes 0)
+  conditions only minus paper hold-out: R2c -0.018 [-0.035, -0.001] (touches 0), pairs -0.013 [-0.052, +0.016] (includes 0), R2 -0.047 [-0.425, +0.276] (includes 0)
+
+====================================================================================================
+Appendix: cell-rule check  [n_cellrule_numbers.txt; n_cellrule.py]
+====================================================================================================
+CELL-RULE CHECK (n_cellrule.py; build f51ccae9a5cf, target ip_cap99.99_neg, material base+comp; run 2026-12-12 19:53; final run: hold-outs 20 repetitions where the folds vary, 20 model seeds on fixed folds; test set 20 seeds). Cached predictions rescored, no fit. Rules: a = as is (>= 2 compounds), b = only cells whose label SD exceeds 0.08 IP, c = only cells with >= 3 compounds; failing cells are set to 'no cell' for every arm alike (score.CellScorer, unchanged). Hold-outs: development rows, steel, cell x held-out fold as n_holdouts.py, intervals only where the folds vary; test set: the 10 steel test papers, whole cells. Kept = share of rows in cells / of within-cell SST against rule a (mean over repetitions). A sensitivity: the rule selects on the measured labels.
+
+scope | arm | rule: R2 inside cells [95 %], pairs right [95 %]; cells, rows in cells, pairs; kept rows, kept SST
+rows at random (20 reps)
+  compact model    a: R2c 0.444 [0.401, 0.485], pairs 0.769 [0.745, 0.793]; 3,989 cells, 8,993 rows, 6,282 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.463 [0.420, 0.505], pairs 0.810 [0.787, 0.834]; 2,022 cells, 4,774 rows, 3,753 pairs; kept rows 53.1%, SST 97.7%
+  compact model    c: R2c 0.404 [0.333, 0.474], pairs 0.739 [0.692, 0.782]; 524 cells, 1,904 rows, 2,661 pairs; kept rows 21.2%, SST 34.2%
+  conditions only  a: R2c 0.008 [-0.008, 0.028], pairs 0.512 [0.495, 0.529]; 3,989 cells, 8,993 rows, 6,282 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c 0.011 [-0.005, 0.032], pairs 0.517 [0.495, 0.541]; 2,022 cells, 4,774 rows, 3,753 pairs; kept rows 53.1%, SST 97.7%
+  conditions only  c: R2c 0.001 [-0.026, 0.028], pairs 0.520 [0.485, 0.552]; 524 cells, 1,904 rows, 2,661 pairs; kept rows 21.2%, SST 34.2%
+compound (20 reps)
+  compact model    a: R2c 0.136 [0.083, 0.186], pairs 0.617 [0.589, 0.643]; 3,732 cells, 8,475 rows, 6,277 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.163 [0.110, 0.214], pairs 0.634 [0.597, 0.671]; 1,871 cells, 4,488 rows, 3,841 pairs; kept rows 53.0%, SST 97.6%
+  compact model    c: R2c 0.110 [0.017, 0.197], pairs 0.598 [0.565, 0.635]; 433 cells, 1,479 rows, 2,050 pairs; kept rows 17.5%, SST 26.0%
+  conditions only  a: R2c -0.015 [-0.024, -0.006], pairs 0.495 [0.481, 0.508]; 3,732 cells, 8,475 rows, 6,277 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.012 [-0.021, -0.003], pairs 0.493 [0.477, 0.509]; 1,871 cells, 4,488 rows, 3,841 pairs; kept rows 53.0%, SST 97.6%
+  conditions only  c: R2c -0.017 [-0.037, -0.003], pairs 0.497 [0.474, 0.516]; 433 cells, 1,479 rows, 2,050 pairs; kept rows 17.5%, SST 26.0%
+compound with its parent (20 reps)
+  compact model    a: R2c 0.107 [0.064, 0.152], pairs 0.598 [0.573, 0.623]; 3,798 cells, 8,844 rows, 7,185 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.132 [0.089, 0.178], pairs 0.614 [0.583, 0.646]; 1,941 cells, 4,789 rows, 4,529 pairs; kept rows 54.1%, SST 97.6%
+  compact model    c: R2c 0.087 [0.015, 0.165], pairs 0.579 [0.546, 0.613]; 525 cells, 1,927 rows, 3,071 pairs; kept rows 21.8%, SST 30.3%
+  conditions only  a: R2c -0.020 [-0.032, -0.009], pairs 0.487 [0.472, 0.503]; 3,798 cells, 8,844 rows, 7,185 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.016 [-0.027, -0.006], pairs 0.481 [0.463, 0.499]; 1,941 cells, 4,789 rows, 4,529 pairs; kept rows 54.1%, SST 97.6%
+  conditions only  c: R2c -0.021 [-0.041, -0.007], pairs 0.482 [0.457, 0.504]; 525 cells, 1,927 rows, 3,071 pairs; kept rows 21.8%, SST 30.3%
+scaffold (20 reps)
+  compact model    a: R2c 0.094 [0.055, 0.134], pairs 0.593 [0.575, 0.614]; 6,161 cells, 16,550 rows, 19,584 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.114 [0.075, 0.155], pairs 0.600 [0.577, 0.628]; 3,286 cells, 9,498 rows, 13,476 pairs; kept rows 57.4%, SST 97.4%
+  compact model    c: R2c 0.100 [0.043, 0.155], pairs 0.591 [0.569, 0.617]; 2,337 cells, 8,524 rows, 14,910 pairs; kept rows 51.5%, SST 55.5%
+  conditions only  a: R2c -0.016 [-0.025, -0.009], pairs 0.489 [0.477, 0.502]; 6,161 cells, 16,550 rows, 19,584 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.013 [-0.021, -0.007], pairs 0.484 [0.473, 0.495]; 3,286 cells, 9,498 rows, 13,476 pairs; kept rows 57.4%, SST 97.4%
+  conditions only  c: R2c -0.018 [-0.028, -0.009], pairs 0.488 [0.473, 0.504]; 2,337 cells, 8,524 rows, 14,910 pairs; kept rows 51.5%, SST 55.5%
+Butina cluster (20 reps)
+  compact model    a: R2c 0.097 [0.060, 0.135], pairs 0.600 [0.581, 0.621]; 6,761 cells, 18,319 rows, 22,026 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.120 [0.082, 0.159], pairs 0.610 [0.589, 0.638]; 3,562 cells, 10,495 rows, 15,401 pairs; kept rows 57.3%, SST 97.4%
+  compact model    c: R2c 0.097 [0.050, 0.144], pairs 0.599 [0.578, 0.626]; 2,665 cells, 9,639 rows, 16,758 pairs; kept rows 52.6%, SST 59.3%
+  conditions only  a: R2c -0.017 [-0.024, -0.010], pairs 0.486 [0.476, 0.496]; 6,761 cells, 18,319 rows, 22,026 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.014 [-0.020, -0.008], pairs 0.485 [0.475, 0.495]; 3,562 cells, 10,495 rows, 15,401 pairs; kept rows 57.3%, SST 97.4%
+  conditions only  c: R2c -0.017 [-0.026, -0.009], pairs 0.483 [0.471, 0.494]; 2,665 cells, 9,639 rows, 16,758 pairs; kept rows 52.6%, SST 59.3%
+paper (20 reps)
+  compact model    a: R2c 0.119 [0.081, 0.160], pairs 0.617 [0.600, 0.636]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.142 [0.102, 0.183], pairs 0.631 [0.611, 0.654]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.138 [0.099, 0.179], pairs 0.621 [0.601, 0.643]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.021 [-0.028, -0.014], pairs 0.486 [0.475, 0.496]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.018 [-0.025, -0.012], pairs 0.481 [0.471, 0.490]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.019 [-0.027, -0.011], pairs 0.486 [0.473, 0.498]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+author group (>= 3 shared) (20 reps)
+  compact model    a: R2c 0.112 [0.075, 0.151], pairs 0.611 [0.593, 0.630]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.134 [0.095, 0.174], pairs 0.623 [0.602, 0.648]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.129 [0.092, 0.170], pairs 0.613 [0.593, 0.636]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.021 [-0.029, -0.015], pairs 0.487 [0.477, 0.497]; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.019 [-0.026, -0.013], pairs 0.483 [0.473, 0.492]; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.019 [-0.026, -0.012], pairs 0.489 [0.477, 0.499]; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+alloy family (20 reps)
+  compact model    a: R2c 0.114, pairs 0.600; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.138, pairs 0.617; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.145, pairs 0.602; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.017, pairs 0.486; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.015, pairs 0.483; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.018, pairs 0.486; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+base metal (20 reps)
+  compact model    a: R2c 0.059, pairs 0.565; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.085, pairs 0.580; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  compact model    c: R2c 0.090, pairs 0.564; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+  conditions only  a: R2c -0.025, pairs 0.481; 8,512 cells, 24,198 rows, 31,417 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.021, pairs 0.476; 4,865 cells, 14,839 rows, 22,138 pairs; kept rows 61.3%, SST 97.9%
+  conditions only  c: R2c -0.032, pairs 0.478; 3,979 cells, 14,662 rows, 25,836 pairs; kept rows 60.6%, SST 69.3%
+time, rolling origin (20 reps)
+  compact model    a: R2c 0.148, pairs 0.622; 5,151 cells, 14,003 rows, 16,666 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.175, pairs 0.635; 2,740 cells, 8,094 rows, 11,623 pairs; kept rows 57.8%, SST 97.2%
+  compact model    c: R2c 0.157, pairs 0.625; 2,127 cells, 7,585 rows, 12,784 pairs; kept rows 54.2%, SST 64.6%
+  conditions only  a: R2c -0.018, pairs 0.487; 5,151 cells, 14,003 rows, 16,666 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.014, pairs 0.494; 2,740 cells, 8,094 rows, 11,623 pairs; kept rows 57.8%, SST 97.2%
+  conditions only  c: R2c -0.016, pairs 0.487; 2,127 cells, 7,585 rows, 12,784 pairs; kept rows 54.2%, SST 64.6%
+time, cut 2020 (20 reps)
+  compact model    a: R2c 0.139, pairs 0.626; 2,629 cells, 6,737 rows, 6,510 pairs; kept rows 100.0%, SST 100.0%
+  compact model    b: R2c 0.179, pairs 0.640; 1,307 cells, 3,637 rows, 4,234 pairs; kept rows 54.0%, SST 96.3%
+  compact model    c: R2c 0.123, pairs 0.634; 950 cells, 3,181 rows, 4,350 pairs; kept rows 47.2%, SST 56.5%
+  conditions only  a: R2c -0.013, pairs 0.487; 2,629 cells, 6,737 rows, 6,510 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.008, pairs 0.492; 1,307 cells, 3,637 rows, 4,234 pairs; kept rows 54.0%, SST 96.3%
+  conditions only  c: R2c -0.011, pairs 0.481; 950 cells, 3,181 rows, 4,350 pairs; kept rows 47.2%, SST 56.5%
+steel test set [new paper and new compounds] (20 reps)
+  compact          a: R2c 0.158 [0.002, 0.282], pairs 0.569 [0.493, 0.676]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  compact          b: R2c 0.159 [0.005, 0.283], pairs 0.568 [0.492, 0.677]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  compact          c: R2c 0.151 [-0.013, 0.278], pairs 0.569 [0.493, 0.675]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+  conditions only  a: R2c 0.001 [-0.025, 0.020], pairs 0.497 [0.465, 0.547]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c 0.002 [-0.024, 0.020], pairs 0.500 [0.470, 0.550]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  conditions only  c: R2c 0.001 [-0.025, 0.020], pairs 0.497 [0.465, 0.546]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+steel test set [new paper] (20 reps)
+  compact          a: R2c 0.179 [0.028, 0.305], pairs 0.581 [0.510, 0.681]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  compact          b: R2c 0.180 [0.031, 0.306], pairs 0.580 [0.510, 0.684]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  compact          c: R2c 0.173 [0.015, 0.300], pairs 0.580 [0.510, 0.681]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+  conditions only  a: R2c -0.001 [-0.028, 0.014], pairs 0.498 [0.468, 0.543]; 84 cells, 603 rows, 2,048 pairs; kept rows 100.0%, SST 100.0%
+  conditions only  b: R2c -0.001 [-0.027, 0.015], pairs 0.500 [0.474, 0.546]; 77 cells, 574 rows, 1,999 pairs; kept rows 95.2%, SST 99.9%
+  conditions only  c: R2c -0.001 [-0.028, 0.014], pairs 0.498 [0.468, 0.543]; 82 cells, 599 rows, 2,046 pairs; kept rows 99.3%, SST 98.8%
+
+Rule a reproduces n_holdouts (22 rows checked), g_main (4 rows checked); 514 s
+
+====================================================================================================
+Appendix: model families and validation of the description  [n_models_numbers.txt; g_arms.py, n_models.py]
+====================================================================================================
+MODEL FAMILIES AND DESCRIPTIONS on the 10 steel test papers (n_models.py from g_arms.csv / g_arms_diff.csv; target ip_cap99.99_neg, build f51ccae9a5cf). 95 % bootstrap of papers and seeds; differences to the main model of the same training variant, paired; an interval end within 0.01 of 0 'touches 0'. The main model's interval is the one of g_main (D1).
+
+main model: LightGBM, compact (g_main)
+    new paper and new compounds (20 seeds): R2c 0.158 [0.002, 0.282], pairs 0.569
+    new paper (20 seeds): R2c 0.179 [0.028, 0.305], pairs 0.581
+LightGBM, compact (fm_run)
+    new paper and new compounds (20 seeds): R2c 0.158 [0.006, 0.282], pairs 0.569; minus main R2c +0.000 [+0.000, +0.000] (touches 0), pairs +0.000 [+0.000, +0.000] (touches 0)
+    new paper (20 seeds): R2c 0.179 [0.031, 0.303], pairs 0.581; minus main R2c +0.000 [+0.000, +0.000] (touches 0), pairs +0.000 [+0.000, +0.000] (touches 0)
+LightGBM, full description
+    new paper and new compounds (20 seeds): R2c 0.165 [-0.008, 0.291], pairs 0.571; minus main R2c +0.007 [-0.057, +0.064] (includes 0), pairs +0.002 [-0.020, +0.030] (includes 0)
+    new paper (20 seeds): R2c 0.181 [-0.003, 0.299], pairs 0.587; minus main R2c +0.002 [-0.080, +0.076] (includes 0), pairs +0.006 [-0.026, +0.043] (includes 0)
+LightGBM, compact, tuned
+    new paper and new compounds (20 seeds): R2c 0.159 [0.035, 0.259], pairs 0.583; minus main R2c +0.001 [-0.028, +0.035] (includes 0), pairs +0.014 [-0.007, +0.037] (touches 0)
+    new paper (20 seeds): R2c 0.162 [0.031, 0.268], pairs 0.582; minus main R2c -0.017 [-0.044, +0.011] (includes 0), pairs +0.001 [-0.019, +0.026] (includes 0)
+LightGBM, compact + CheMeleon PCA32
+    new paper and new compounds (20 seeds): R2c 0.162 [0.011, 0.287], pairs 0.582; minus main R2c +0.004 [-0.024, +0.032] (includes 0), pairs +0.013 [-0.018, +0.035] (includes 0)
+    new paper (20 seeds): R2c 0.186 [0.045, 0.311], pairs 0.602; minus main R2c +0.008 [-0.021, +0.047] (includes 0), pairs +0.021 [-0.020, +0.059] (includes 0)
+LightGBM, Mordred
+    new paper and new compounds (20 seeds): R2c 0.154 [-0.015, 0.275], pairs 0.583; minus main R2c -0.004 [-0.098, +0.071] (includes 0), pairs +0.014 [-0.028, +0.064] (includes 0)
+    new paper (20 seeds): R2c 0.167 [-0.046, 0.318], pairs 0.585; minus main R2c -0.012 [-0.131, +0.051] (includes 0), pairs +0.005 [-0.037, +0.047] (includes 0)
+MLP, full
+    new paper and new compounds (20 seeds): R2c 0.135 [-0.140, 0.302], pairs 0.565; minus main R2c -0.023 [-0.176, +0.096] (includes 0), pairs -0.004 [-0.030, +0.026] (includes 0)
+    new paper (20 seeds): R2c 0.249 [-0.113, 0.498], pairs 0.604; minus main R2c +0.070 [-0.169, +0.216] (includes 0), pairs +0.023 [-0.013, +0.067] (includes 0)
+MLP, compact
+    new paper and new compounds (20 seeds): R2c 0.150 [-0.068, 0.320], pairs 0.571; minus main R2c -0.008 [-0.105, +0.059] (includes 0), pairs +0.002 [-0.034, +0.027] (includes 0)
+    new paper (20 seeds): R2c 0.173 [-0.082, 0.383], pairs 0.572; minus main R2c -0.006 [-0.133, +0.083] (includes 0), pairs -0.008 [-0.046, +0.025] (includes 0)
+MLP, full, tuned
+    new paper and new compounds (20 seeds): R2c 0.141 [-0.133, 0.312], pairs 0.582; minus main R2c -0.017 [-0.172, +0.089] (includes 0), pairs +0.013 [-0.013, +0.047] (includes 0)
+    new paper (20 seeds): R2c 0.218 [-0.117, 0.458], pairs 0.584; minus main R2c +0.039 [-0.172, +0.175] (includes 0), pairs +0.003 [-0.026, +0.039] (includes 0)
+MLP, compact, tuned
+    new paper and new compounds (20 seeds): R2c 0.150 [-0.085, 0.338], pairs 0.563; minus main R2c -0.008 [-0.115, +0.068] (includes 0), pairs -0.006 [-0.033, +0.019] (includes 0)
+    new paper (20 seeds): R2c 0.169 [-0.089, 0.371], pairs 0.568; minus main R2c -0.009 [-0.128, +0.081] (includes 0), pairs -0.013 [-0.039, +0.013] (includes 0)
+D-MPNN
+    new paper and new compounds (20 seeds): R2c 0.116 [-0.026, 0.230], pairs 0.516; minus main R2c -0.042 [-0.100, +0.012] (includes 0), pairs -0.053 [-0.098, -0.015] (below 0)
+    new paper (20 seeds): R2c 0.125 [-0.015, 0.240], pairs 0.532; minus main R2c -0.053 [-0.102, -0.004] (touches 0), pairs -0.049 [-0.098, -0.007] (touches 0)
+D-MPNN, tuned
+    new paper and new compounds (20 seeds): R2c 0.114 [-0.060, 0.249], pairs 0.509; minus main R2c -0.044 [-0.104, +0.006] (touches 0), pairs -0.060 [-0.102, -0.021] (below 0)
+    new paper (20 seeds): R2c 0.125 [-0.018, 0.246], pairs 0.542; minus main R2c -0.054 [-0.100, -0.010] (below 0), pairs -0.039 [-0.083, -0.002] (touches 0)
+TabPFN, full
+    new paper and new compounds (20 seeds): R2c 0.169 [0.108, 0.216], pairs 0.631; minus main R2c +0.011 [-0.073, +0.122] (includes 0), pairs +0.062 [-0.014, +0.134] (includes 0)
+    new paper (20 seeds): R2c 0.202 [0.110, 0.282], pairs 0.632; minus main R2c +0.023 [-0.037, +0.102] (includes 0), pairs +0.051 [-0.024, +0.129] (includes 0)
+TabPFN, compact
+    new paper and new compounds (20 seeds): R2c 0.114 [0.029, 0.182], pairs 0.579; minus main R2c -0.044 [-0.112, +0.038] (includes 0), pairs +0.010 [-0.029, +0.037] (includes 0)
+    new paper (20 seeds): R2c 0.124 [0.016, 0.215], pairs 0.574; minus main R2c -0.055 [-0.107, +0.012] (includes 0), pairs -0.007 [-0.042, +0.024] (includes 0)
+CheMeleon fine-tuned
+    new paper and new compounds (20 seeds): R2c 0.153 [-0.122, 0.328], pairs 0.546; minus main R2c -0.005 [-0.151, +0.083] (includes 0), pairs -0.023 [-0.097, +0.039] (includes 0)
+    new paper (20 seeds): R2c 0.210 [-0.043, 0.401], pairs 0.561; minus main R2c +0.032 [-0.083, +0.117] (includes 0), pairs -0.019 [-0.083, +0.032] (includes 0)
+
+VALIDATION OF THE MOLECULE DESCRIPTION (val_desc.py; paper CV over the development rows, 5 folds over paper groups, 20 repetitions; scored inside cells; 95 % bootstrap of papers and repetitions; differences to the compact description paired). Rule fixed before the runs: the compact description stays unless an alternative is ahead on steel with a 95 % interval of the paired difference that excludes 0.
+  compact                                  steel R2c 0.119 [0.081, 0.160], pairs 0.617; nine families R2c 0.073
+  compact + CheMeleon PCA32                steel R2c 0.102 [0.065, 0.140], pairs 0.600; nine families R2c 0.060; minus compact R2c -0.017 [-0.036, +0.002] (touches 0)
+  CheMeleon PCA32                          steel R2c 0.068 [0.034, 0.105], pairs 0.579; nine families R2c 0.040; minus compact R2c -0.051 [-0.078, -0.024] (below 0)
+  Mordred                                  steel R2c 0.081 [0.033, 0.127], pairs 0.602; nine families R2c 0.042; minus compact R2c -0.039 [-0.075, -0.004] (touches 0)
+  compact + Mordred                        steel R2c 0.082 [0.036, 0.128], pairs 0.605; nine families R2c 0.044; minus compact R2c -0.037 [-0.073, -0.002] (touches 0)
+  full description (RDKit + Morgan)        steel R2c 0.125 [0.085, 0.167], pairs 0.621; nine families R2c 0.075; minus compact R2c +0.006 [-0.019, +0.030] (includes 0)
+  cell-centred target, compact + context   steel R2c 0.060 [0.034, 0.084], pairs 0.576; nine families R2c 0.061; minus compact R2c -0.059 [-0.087, -0.033] (below 0)
+  Decision: the compact description stays (no alternative ahead with an interval above 0)
+
+====================================================================================================
+Appendix: material description  [n_material_numbers.txt; n_material.py]
+====================================================================================================
+MATERIAL DESCRIPTION (n_material.py; paper CV over the development rows, 5 folds over paper groups, 20 repetitions; target ip_cap99.99_neg, build f51ccae9a5cf; 95 % bootstrap of papers and repetitions; differences to base+comp paired; an interval end within 0.01 of 0 'touches 0'; the base+comp steel interval is the one of t_cells.py, the same predictions). A cell holds one alloy, so the material input changes R2 inside cells only through its interactions with the molecule. Not run yet: none
+
+  base+comp          steel R2c 0.119 [0.081, 0.160], pairs 0.617, R2 0.217 | nine families R2c 0.073 [0.034, 0.116], pairs 0.572
+  family             steel R2c 0.096 [0.054, 0.140], pairs 0.604, R2 0.200 | nine families R2c 0.051 [0.011, 0.099], pairs 0.570
+  base               steel R2c 0.087 [0.045, 0.132], pairs 0.599, R2 0.195 | nine families R2c 0.039 [-0.001, 0.089], pairs 0.568
+  base+comp_stated   steel R2c 0.121 [0.082, 0.161], pairs 0.619, R2 0.217 | nine families R2c 0.076 [0.037, 0.118], pairs 0.575
+  base+comp_rounded  steel R2c 0.117 [0.080, 0.157], pairs 0.617, R2 0.220 | nine families R2c 0.069 [0.029, 0.114], pairs 0.570
+  family+comp        steel R2c 0.120 [0.081, 0.160], pairs 0.616, R2 0.218 | nine families R2c 0.077 [0.039, 0.118], pairs 0.576
+  none               steel R2c 0.076 [0.032, 0.122], pairs 0.599, R2 0.189 | nine families R2c 0.025 [-0.024, 0.081], pairs 0.557
+  base+block         steel R2c 0.088 [0.046, 0.133], pairs 0.602, R2 0.198 | nine families R2c 0.042 [0.002, 0.091], pairs 0.569
+  family             - base+comp: steel R2c -0.024 [-0.038, -0.009] (touches 0), pairs -0.013 [-0.026, +0.000] (touches 0); nine families R2c -0.021 [-0.036, -0.003] (touches 0), R2 -0.005 [-0.018, +0.008] (touches 0)
+  base               - base+comp: steel R2c -0.032 [-0.049, -0.017] (below 0), pairs -0.018 [-0.034, -0.004] (touches 0); nine families R2c -0.034 [-0.053, -0.012] (below 0), R2 -0.010 [-0.026, +0.006] (touches 0)
+  base+comp_stated   - base+comp: steel R2c +0.002 [-0.004, +0.007] (touches 0), pairs +0.001 [-0.005, +0.008] (touches 0); nine families R2c +0.003 [-0.003, +0.009] (touches 0), R2 -0.002 [-0.007, +0.003] (touches 0)
+  base+comp_rounded  - base+comp: steel R2c -0.002 [-0.008, +0.004] (touches 0), pairs +0.000 [-0.007, +0.008] (touches 0); nine families R2c -0.003 [-0.008, +0.003] (touches 0), R2 +0.001 [-0.004, +0.007] (touches 0)
+  family+comp        - base+comp: steel R2c +0.001 [-0.005, +0.007] (touches 0), pairs -0.001 [-0.009, +0.007] (touches 0); nine families R2c +0.005 [-0.001, +0.011] (touches 0), R2 -0.006 [-0.015, +0.002] (touches 0)
+  none               - base+comp: steel R2c -0.043 [-0.060, -0.027] (below 0), pairs -0.019 [-0.037, -0.003] (touches 0); nine families R2c -0.048 [-0.078, -0.014] (below 0), R2 -0.038 [-0.058, -0.019] (below 0)
+  base+block         - base+comp: steel R2c -0.032 [-0.048, -0.017] (below 0), pairs -0.016 [-0.031, -0.000] (touches 0); nine families R2c -0.031 [-0.048, -0.011] (below 0), R2 -0.002 [-0.018, +0.013] (includes 0)
+

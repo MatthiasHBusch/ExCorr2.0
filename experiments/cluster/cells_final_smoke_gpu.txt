@@ -1,0 +1,7 @@
+# smoke, GPU, --quick (cluster/make_cells_final.py, final run 2026-12-09): 6 cells. Comment lines are skipped.
+fm_run.py --split final --arm mlp_sar_tuned --quick
+fm_run.py --split final --arm dmpnn_tuned --quick --newcomp
+fm_run.py --split final --arm tabpfn_sar --quick
+m_chemeleon_ft.py --final --quick
+fm_finetune.py --alloy copper --enc dmpnn --quick
+fm_run.py --split final --arm tabpfn --quick --newcomp

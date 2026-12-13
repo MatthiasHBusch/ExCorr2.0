@@ -1,0 +1,35 @@
+RESULTS 1, value of the dataset, steel test set (10 papers; n_results1.py from g_compare.csv, g_compare_diff.csv, g_curve.csv, g_main.csv; target ip_cap99.99_neg, build f51ccae9a5cf). 95 % bootstrap of papers and seeds; differences ExCorr 2.0 minus arm paired. Reading: an interval end within 0.01 of 0 'touches 0' (the spread of an interval end over bootstrap seeds). Headline = new paper and new compounds.
+
+References: main model (ExCorr 2.0, compact) R2c headline 0.158 [0.002, 0.282], pairs 0.569; new paper 0.179 [0.028, 0.305], pairs 0.581. Conditions only: headline R2c 0.001, pairs 0.497; new paper -0.001, 0.498.
+
+ExCorr 1
+  released: kept           headline R2c 0.028 [-0.048, 0.076], pairs 0.548 | new paper R2c 0.036 [-0.050, 0.084], pairs 0.549
+    ExCorr 2.0 - this: headline R2c +0.130 [+0.022, +0.233] (above 0), pairs +0.021 [-0.018, +0.092] (includes 0) | new paper R2c +0.143 [+0.027, +0.255] (above 0), pairs +0.032 [-0.004, +0.095] (touches 0)
+  v1                       headline R2c 0.042 [-0.067, 0.106], pairs 0.534 | new paper R2c 0.042 [-0.083, 0.110], pairs 0.535
+    ExCorr 2.0 - this: headline R2c +0.116 [+0.003, +0.213] (touches 0), pairs +0.035 [+0.000, +0.080] (touches 0) | new paper R2c +0.137 [+0.032, +0.228] (above 0), pairs +0.045 [+0.013, +0.082] (above 0)
+  v2                       headline R2c 0.158 [0.006, 0.283], pairs 0.569 | new paper R2c 0.179 [0.031, 0.305], pairs 0.581
+  released                 headline R2c 0.028 [-0.117, 0.107], pairs 0.531 | new paper R2c 0.002 [-0.156, 0.100], pairs 0.517
+    ExCorr 2.0 - this: headline R2c +0.130 [+0.015, +0.226] (above 0), pairs +0.039 [-0.004, +0.084] (touches 0) | new paper R2c +0.177 [+0.026, +0.293] (above 0), pairs +0.063 [+0.007, +0.125] (touches 0)
+
+CORDATA
+  pairs: as published      headline R2c 0.034 [-0.127, 0.150], pairs 0.505 | new paper R2c 0.052 [-0.148, 0.207], pairs 0.504
+    ExCorr 2.0 - this: headline R2c +0.124 [+0.059, +0.200] (above 0), pairs +0.064 [+0.023, +0.110] (above 0) | new paper R2c +0.127 [+0.077, +0.207] (above 0), pairs +0.077 [+0.043, +0.115] (above 0)
+  pairs: corrected         headline R2c 0.017 [-0.114, 0.118], pairs 0.487 | new paper R2c 0.022 [-0.137, 0.137], pairs 0.495
+    ExCorr 2.0 - this: headline R2c +0.141 [+0.024, +0.234] (above 0), pairs +0.082 [+0.033, +0.134] (above 0) | new paper R2c +0.157 [+0.051, +0.252] (above 0), pairs +0.086 [+0.029, +0.144] (above 0)
+  v2                       headline R2c 0.158 [0.006, 0.284], pairs 0.569 | new paper R2c 0.179 [0.031, 0.306], pairs 0.581
+  cordata, all             headline R2c -0.033 [-0.187, 0.068], pairs 0.478 | new paper R2c -0.026 [-0.219, 0.107], pairs 0.482
+    ExCorr 2.0 - this: headline R2c +0.191 [+0.088, +0.292] (above 0), pairs +0.091 [+0.047, +0.145] (above 0) | new paper R2c +0.204 [+0.110, +0.300] (above 0), pairs +0.098 [+0.057, +0.141] (above 0)
+
+Gong et al.
+  pairs: as published      headline R2c 0.039 [-0.036, 0.096], pairs 0.563 | new paper R2c 0.039 [-0.031, 0.095], pairs 0.572
+    ExCorr 2.0 - this: headline R2c +0.121 [+0.008, +0.219] (touches 0), pairs +0.009 [-0.027, +0.060] (includes 0) | new paper R2c +0.139 [+0.031, +0.228] (above 0), pairs +0.008 [-0.037, +0.070] (includes 0)
+  pairs: corrected         headline R2c 0.098 [-0.022, 0.178], pairs 0.576 | new paper R2c 0.084 [-0.045, 0.172], pairs 0.565
+    ExCorr 2.0 - this: headline R2c +0.062 [-0.018, +0.132] (includes 0), pairs -0.004 [-0.049, +0.044] (includes 0) | new paper R2c +0.094 [+0.027, +0.165] (above 0), pairs +0.016 [-0.030, +0.072] (includes 0)
+  v2                       headline R2c 0.161 [0.000, 0.292], pairs 0.572 | new paper R2c 0.179 [0.031, 0.306], pairs 0.581
+  mendeley, all papers     headline R2c 0.039 [-0.035, 0.094], pairs 0.556 | new paper R2c 0.051 [-0.025, 0.105], pairs 0.559
+    ExCorr 2.0 - this: headline R2c +0.122 [+0.009, +0.229] (touches 0), pairs +0.016 [-0.014, +0.073] (includes 0) | new paper R2c +0.127 [+0.021, +0.229] (above 0), pairs +0.021 [-0.010, +0.080] (touches 0)
+
+Learning curve (D4; share of the 2,558 development paper groups, 20 nested draws; R2c [95 %], pairs):
+  new paper and new compounds: 0.05: 0.035 [-0.048, 0.089] / 0.555; 0.1: 0.059 [-0.024, 0.122] / 0.552; 0.2: 0.084 [-0.019, 0.163] / 0.565; 0.3: 0.092 [-0.034, 0.199] / 0.563; 0.5: 0.119 [-0.016, 0.228] / 0.571; 0.7: 0.145 [0.006, 0.258] / 0.574; 1: 0.158 [0.006, 0.282] / 0.569
+  new paper: 0.05: 0.027 [-0.055, 0.079] / 0.547; 0.1: 0.069 [-0.018, 0.134] / 0.555; 0.2: 0.090 [-0.026, 0.180] / 0.561; 0.3: 0.106 [-0.013, 0.201] / 0.568; 0.5: 0.132 [-0.008, 0.251] / 0.572; 0.7: 0.148 [0.007, 0.265] / 0.577; 1: 0.179 [0.031, 0.305] / 0.581
+  The course over the size is the result; steps between shares are not tested (headline minus new paper at each share: g_numbers.txt D4, every interval includes 0).

@@ -1,0 +1,5 @@
+# build f51ccae9a5cf (../data/excorr_v2_0.parquet); data.py fa6669b9869a (modified 2026-12-02 18:19); models.py 3eec5800e2c1 (modified 2026-11-27 20:14); run 2026-12-12 19:56
+levels: {'value_ok': 'column value_ok of the build', 'default_filter': 'column default_filter of the build (new meaning)', 'compound': 'compound_key', 'repeats': 'column repeats_values_of of the build'}
+[experiments] 56767 values, 2597 papers (2588 with a DOI), 4221 compounds, 4469 structures counted without stereo marks (4510 with the stereo forms apart), 2018 scaffold groups; IE median 78; 74 % on iron, 57 % in HCl; negative IE as printed 1368
+[default_filter] 57040 values, 2602 papers (2593 with a DOI), 4221 compounds, 4469 structures counted without stereo marks (4510 with the stereo forms apart), 2031 scaffold groups; IE median 78; 74 % on iron, 57 % in HCl; negative IE as printed 1372
+[value_ok] 58723 values, 2748 papers (2739 with a DOI), 4316 compounds, 4577 structures counted without stereo marks (4618 with the stereo forms apart), 2074 scaffold groups; IE median 78; 73 % on iron, 56 % in HCl; negative IE as printed 1408

@@ -1,0 +1,41 @@
+# tuned LightGBM, final (cluster/make_cells_final.py, final run 2026-12-09): 40 cells. Comment lines are skipped.
+fm_run.py --split final --arm lgbm_sar_tuned --rep 0 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 1 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 2 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 3 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 4 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 5 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 6 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 7 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 8 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 9 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 10 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 11 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 12 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 13 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 14 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 15 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 16 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 17 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 18 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 19 --newcomp
+fm_run.py --split final --arm lgbm_sar_tuned --rep 0
+fm_run.py --split final --arm lgbm_sar_tuned --rep 1
+fm_run.py --split final --arm lgbm_sar_tuned --rep 2
+fm_run.py --split final --arm lgbm_sar_tuned --rep 3
+fm_run.py --split final --arm lgbm_sar_tuned --rep 4
+fm_run.py --split final --arm lgbm_sar_tuned --rep 5
+fm_run.py --split final --arm lgbm_sar_tuned --rep 6
+fm_run.py --split final --arm lgbm_sar_tuned --rep 7
+fm_run.py --split final --arm lgbm_sar_tuned --rep 8
+fm_run.py --split final --arm lgbm_sar_tuned --rep 9
+fm_run.py --split final --arm lgbm_sar_tuned --rep 10
+fm_run.py --split final --arm lgbm_sar_tuned --rep 11
+fm_run.py --split final --arm lgbm_sar_tuned --rep 12
+fm_run.py --split final --arm lgbm_sar_tuned --rep 13
+fm_run.py --split final --arm lgbm_sar_tuned --rep 14
+fm_run.py --split final --arm lgbm_sar_tuned --rep 15
+fm_run.py --split final --arm lgbm_sar_tuned --rep 16
+fm_run.py --split final --arm lgbm_sar_tuned --rep 17
+fm_run.py --split final --arm lgbm_sar_tuned --rep 18
+fm_run.py --split final --arm lgbm_sar_tuned --rep 19
