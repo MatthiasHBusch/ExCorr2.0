@@ -46,11 +46,10 @@ negative values are accelerators.
 
 ## Licence and citation
 
-The content of this repository (the dataset, the documents, the protocols, the code and the results of
-the experiments) is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0); the full
+The content of this repository (the dataset, the documents, the preprint of the manuscript in `paper/`, the
+protocols, the code and the results of the experiments) is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0); the full
 text is in [`LICENSE`](LICENSE). The papers that the values were read from are not part of the repository and keep
 their own terms. The lists in `corrections/` quote, for the entries that differ, the values of the earlier
 collections; these collections keep their own terms.
-The manuscript in `paper/` is not covered by this licence; all rights remain with its authors.
 
 How to cite the dataset follows with the paper.
