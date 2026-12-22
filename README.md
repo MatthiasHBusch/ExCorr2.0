@@ -22,6 +22,7 @@ that is known or assumed (section 5b of the guide).
 | [`experiments/`](experiments) | the code and the results of the experiments of the paper |
 | [`corrections/`](corrections) | the entries of ExCorr 1.0, CORDATA and the collection of Gong et al. that differ from our reading of the papers, field by field, and the outcome of every entry |
 | [`protocols/`](protocols) | the written protocols and prompts that the readings followed |
+| [`paper/`](paper) | the manuscript as a preprint: [the PDF](paper/ExCorr2.0_preprint_2026-12-14.pdf) built from the source that was submitted to arXiv on 14 December 2026 |
 | [`build/`](build) | the code that builds the dataset from the readings. It documents the rules; the readings themselves hold text of the papers and are not distributed, so the dataset cannot be rebuilt from the repository alone |
 
 The [ExCorr Workbench](https://github.com/MatthiasHBusch/ExCorrWorkbench) is a local application to browse, filter
@@ -50,5 +51,6 @@ the experiments) is licensed under the Creative Commons Attribution 4.0 Internat
 text is in [`LICENSE`](LICENSE). The papers that the values were read from are not part of the repository and keep
 their own terms. The lists in `corrections/` quote, for the entries that differ, the values of the earlier
 collections; these collections keep their own terms.
+The manuscript in `paper/` is not covered by this licence; all rights remain with its authors.
 
 How to cite the dataset follows with the paper.
